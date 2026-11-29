@@ -28,6 +28,8 @@ DEPS = {'onnxruntime':'1.20.1','flatbuffers':'24.3.25','coloredlogs':'15.0.1',
         'humanfriendly':'10.0','packaging':'24.2','protobuf':'5.29.5','sympy':'1.13.3','mpmath':'1.3.0'}
 INPUT_VARIANT = 'source_yuv_nearest_even'
 OFFICIAL_MODELS = {
+    '8d736683': ('model-frd', '87fe86ca0813c099efddf9173ba503be2e40ea4c5362c36812a44141f4cb07d4', 792430559),
+    '6b5b705f': ('model-frd', 'ceb38c593005b3338aee4ca057d5ad9ee64c58f8fdba0b41641a9d4cc6c36e36', 792467570),
     'md-v3': ('auto', pins.MODEL_SHA, 768750198),
     'light-speed': ('model-frd', '6274eb4a3f3eb7ad1ab341d222bbba2ba709b06645dbbd15ac4971d6cb22ab21', 792305602),
     'light-speed-2': ('model-frd', '909a140019050a9d7f00db22dd4f4085928d2af9474a82244672ddab964f95a8', 768749892),

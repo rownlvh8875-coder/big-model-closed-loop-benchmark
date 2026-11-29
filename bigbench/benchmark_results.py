@@ -16,6 +16,8 @@ from .native_longitudinal import DeterministicLeadTimeline
 from .sdk3_radius45 import TIGHT_FULL_S_CASES
 
 MODELS = {
+    '8d736683': '87fe86ca0813c099efddf9173ba503be2e40ea4c5362c36812a44141f4cb07d4',
+    '6b5b705f': 'ceb38c593005b3338aee4ca057d5ad9ee64c58f8fdba0b41641a9d4cc6c36e36',
     'md-v3': '35976b11be3904eb78e32f7dc55a6abf8e9433ac5aa391a1998f1e9ce001b199',
     'light-speed': '6274eb4a3f3eb7ad1ab341d222bbba2ba709b06645dbbd15ac4971d6cb22ab21',
     'light-speed-2': '909a140019050a9d7f00db22dd4f4085928d2af9474a82244672ddab964f95a8',
