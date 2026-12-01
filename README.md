@@ -2,13 +2,15 @@
 
 **대형 주행모델의 종·횡방향 판단을 비교하기 위한 순수 가상 폐루프 연구 프로젝트**
 
-## 현재 비교판 (2026-11-25)
+## 현재 비교판 (2026-12-01)
 
-동결 Linux SDK3의 MetaDrive에서 공식 ONNX 네 모델(md-v3, Light Speed 2, Fairy Tale, Light Speed)을 비교합니다. 55 m 고정 속도 Full-S, 45 m·55 m 통합 Full-S, 진입·진출 램프, 종방향 결과를 보존된 원본으로 재현할 수 있습니다.
+동결 Linux SDK3·MetaDrive에서 공식 대형 주행 모델 10종을 동일한 19조건으로 비교했습니다. 평가 v2.0은 S자 12조건, 진입·진출 램프 4조건, 종방향 3조건을 반영합니다. 점수는 해당 가상 도로·카메라·배점에 적용됩니다.
 
-[네 모델의 실행 결과와 점수](docs/evidence/sdk3-model-comparison-20261125/README.md) · [한국어 입문 PDF](docs/evidence/sdk3-model-comparison-20261125/guide-ko.pdf) · [공개 모델 12개 시험 현황](docs/evidence/sdk3-model-comparison-20261125/model-inventory.csv)
+- [평가 v2.0 전체 순위와 배점](docs/evidence/sdk3-evaluation-v2-20261201/README.md)
+- [실사풍 장면과 시험 설명 PDF](docs/evidence/sdk3-evaluation-v2-20261201/model-evaluation-v2-ko.pdf) · [Excel 전체 순위와 조건별 채점](docs/evidence/sdk3-evaluation-v2-20261201/model-scorecard-v2.xlsx)
+- [시험 실행과 결과 재현](docs/SDK3_BENCHMARK_COMPARISON.md) · [이전 네 모델의 원본 비교판](docs/evidence/sdk3-model-comparison-20261125/README.md) · [공개 모델 목록](docs/evidence/sdk3-model-comparison-20261125/model-inventory.csv)
 
-CARLA 교차검증은 선택 항목이며 현재 미실행입니다. Windows 공식 모델 실행과 실측 광학·센서 NV12는 각각 별도 검증 범위입니다. [비교판 사용 및 재현](docs/SDK3_BENCHMARK_COMPARISON.md) · [외부 검증 준비](docs/remaining-validation-handoff.md)
+CARLA 교차검증, Windows 공식 모델 실행, 실측 광학 및 센서 NV12는 별도 검증 범위입니다. [외부 검증 준비](docs/remaining-validation-handoff.md)
 
 > **초기 진행 기록 (2026-11-09):** MD-V3·Light Speed 2·Light Speed **공식 ONNX 3종 실행 기술검증 성공**. MetaDrive 실제 3D S자·진입/진출 램프 영상↔차선 좌표 정합성 진단 성공. **전체 S자 완주, 실제 광학 동등성 및 모델 주행성능 순위는 미검증.** [7단계 진행 기록](docs/ROADMAP_7_STAGES.md).
 
@@ -80,4 +82,4 @@ MetaDrive는 별도 렌더링 의존성, Xvfb 및 공식 자산이 필요하며,
 - [MetaDrive](https://github.com/metadriverse/metadrive)
 - [CARLA](https://github.com/carla-simulator/carla)
 
-> **최종 프로젝트 목적은 대형모델 판단을 가상도로에서 독립적으로 비교하는 것이며, 현재 기준으로 주행모델 간 확정적인 안전성·성능 순위는 제공하지 않습니다.**
+> **프로젝트의 순위는 등록된 가상 주행 조건의 결과입니다. 실제 도로와 차량의 안전성은 별도 검증 범위입니다.**

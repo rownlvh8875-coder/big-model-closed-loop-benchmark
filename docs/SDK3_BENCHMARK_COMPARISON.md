@@ -4,6 +4,8 @@
 
 ## 범위와 결과 열기
 
+완료된 19조건의 대형 모델 10종 순위와 v2.0 배점은 [최신 한국어 비교판](evidence/sdk3-evaluation-v2-20261201/README.md)에 있습니다. 아래 실행 규약에는 기준 모델과 추가 등록 모델을 재현하는 방법을 담았습니다. 마지막 두 원본 실행에 사용한 MD retrained(`8d736683`)와 `6b5b705f`의 공식 체크포인트 명세는 `model_specs/`에 보존합니다.
+
 현재 비교판은 동결 Linux SDK3 MetaDrive의 full-S, 진입·진출 램프, 종방향을 다룹니다. 보존된 결과는 같은 폴더의 `index.html`과 `comparison.json`으로 확인합니다. 보고서를 다시 만들 때는 원본 실행 기록을 읽어 검증합니다.
 
 CARLA 교차검증은 선택 항목이며 미실행입니다. Windows 공식 모델과 실측 광학·센서 NV12는 [별도 검증 범위](remaining-validation-handoff.md)입니다.
