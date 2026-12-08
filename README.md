@@ -2,15 +2,15 @@
 
 **대형 주행모델의 종·횡방향 판단을 비교하기 위한 순수 가상 폐루프 연구 프로젝트**
 
-## 현재 비교판 (2026-12-01)
+## 현재 연구 종합 (2026-12-08)
 
-동결 Linux SDK3·MetaDrive에서 공식 대형 주행 모델 10종을 동일한 19조건으로 비교했습니다. 평가 v2.0은 S자 12조건, 진입·진출 램프 4조건, 종방향 3조건을 반영합니다. 점수는 해당 가상 도로·카메라·배점에 적용됩니다.
+동결 Linux SDK3·MetaDrive의 19조건에서 공통 대형 모델 11개와 별도 참고 모델 3개의 주행 결과를 정리했습니다. 평가 v2.0은 S자 40점, 램프 25점, 종방향 35점입니다.
 
-- [평가 v2.0 전체 순위와 배점](docs/evidence/sdk3-evaluation-v2-20261201/README.md)
-- [실사풍 장면과 시험 설명 PDF](docs/evidence/sdk3-evaluation-v2-20261201/model-evaluation-v2-ko.pdf) · [Excel 전체 순위와 조건별 채점](docs/evidence/sdk3-evaluation-v2-20261201/model-scorecard-v2.xlsx)
-- [시험 실행과 결과 재현](docs/SDK3_BENCHMARK_COMPARISON.md) · [이전 네 모델의 원본 비교판](docs/evidence/sdk3-model-comparison-20261125/README.md) · [공개 모델 목록](docs/evidence/sdk3-model-comparison-20261125/model-inventory.csv)
+- [연구 진행 기록과 최신 순위](docs/evidence/sdk3-research-closeout-20261208/README.md)
+- [14개 모델 상세 PDF](docs/evidence/sdk3-research-closeout-20261208/model-evaluation-model-profiles-ko.pdf) · [시험 요약 PDF](docs/evidence/sdk3-research-closeout-20261208/model-evaluation-overview-ko.pdf) · [Excel 점수표](docs/evidence/sdk3-research-closeout-20261208/model-scorecard-v2-20261208.xlsx)
+- [시험 실행과 결과 재현](docs/SDK3_BENCHMARK_COMPARISON.md) · [이전 네 모델의 원본 비교판](docs/evidence/sdk3-model-comparison-20261125/README.md) · [공식 모델 목록 스냅샷](docs/evidence/sdk3-research-closeout-20261208/official-catalog-coverage.json)
 
-CARLA 교차검증, Windows 공식 모델 실행, 실측 광학 및 센서 NV12는 별도 검증 범위입니다. [외부 검증 준비](docs/remaining-validation-handoff.md)
+CD210은 별도 소형 참고 평가에서 19조건 검증을 마쳤습니다. N16은 경로 안내 없는 모드로 평가했습니다. CARLA 교차검증, Windows 공식 모델 주행, 실측 광학과 센서 NV12는 [별도 검증 범위](docs/remaining-validation-handoff.md)입니다.
 
 > **초기 진행 기록 (2026-11-09):** MD-V3·Light Speed 2·Light Speed **공식 ONNX 3종 실행 기술검증 성공**. MetaDrive 실제 3D S자·진입/진출 램프 영상↔차선 좌표 정합성 진단 성공. **전체 S자 완주, 실제 광학 동등성 및 모델 주행성능 순위는 미검증.** [7단계 진행 기록](docs/ROADMAP_7_STAGES.md).
 
@@ -18,7 +18,7 @@ CARLA 교차검증, Windows 공식 모델 실행, 실측 광학 및 센서 NV12�
 
 - **실차 테스트를 수행하지 않습니다.** 실제 차량 CAN, Params 설정 변경, 실도로 주행·튜닝을 개발하지 않습니다.
 - **차종별 물리 성능 제외:** 싼타페·쏘렌토 등 EPS, 타이어, 토크, 차량 구동계는 시뮬레이션 결과에 사용하지 않습니다.
-- **CD210 제외:** 대형 ONNX 실행 실패 시 CD210이나 소형 모델로 폴백하지 않습니다.
+- **공통 순위의 모델 고정:** 대형 모델은 등록된 자체 가중치로 실행합니다. CD210과 Cheddar는 별도 소형 참고 평가에 실었습니다.
 - **Carrot 보정 제외:** 모델 고유 판단과 당근 MPC·경로오프셋·제어기 튜닝을 혼합하지 않습니다.
 - **공통 이상적 운동학:** 곡률·가속도에 따른 가상 위치/속도 변화만 계산합니다. 특정 차량의 주행 반응을 모사하지 않습니다.
 - **공개 데이터 원칙:** 개인 실주행 로그/영상·기기 식별정보는 이 공개 저장소에 올리지 않습니다.
