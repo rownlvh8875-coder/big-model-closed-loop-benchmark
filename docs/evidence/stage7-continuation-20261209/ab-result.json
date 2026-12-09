@@ -1,0 +1,7046 @@
+{
+  "scope": "prescribed_pose_camera_only_sdk3_llvmpipe",
+  "seed": 20261110,
+  "scenario": "s_curve_left_right",
+  "reference_sha256": "93fc180b15fafb4c8904fa902583935be96e0bc92cacb53d401106946b5d17af",
+  "poses": [
+    {
+      "t": 0.0,
+      "x": 65.4052721645879,
+      "y": 0.26625325426066837,
+      "heading": 0.09843656981248028,
+      "speed": 8.0
+    },
+    {
+      "t": 0.05,
+      "x": 65.80339919353325,
+      "y": 0.3049167877664134,
+      "heading": 0.09518339598435528,
+      "speed": 8.0
+    },
+    {
+      "t": 0.1,
+      "x": 66.20164818374124,
+      "y": 0.3423031729663885,
+      "heading": 0.09202177489060528,
+      "speed": 8.0
+    },
+    {
+      "t": 0.15000000000000002,
+      "x": 66.60001173073563,
+      "y": 0.37844849667571645,
+      "heading": 0.08895170653123029,
+      "speed": 8.0
+    },
+    {
+      "t": 0.2,
+      "x": 66.99849022477417,
+      "y": 0.41330376584374756,
+      "heading": 0.08554594481248029,
+      "speed": 8.0
+    },
+    {
+      "t": 0.25,
+      "x": 67.39707141016059,
+      "y": 0.4469644054091843,
+      "heading": 0.08295652830857404,
+      "speed": 8.0
+    },
+    {
+      "t": 0.3,
+      "x": 67.79573787289344,
+      "y": 0.47959953206867456,
+      "heading": 0.08040068114060529,
+      "speed": 8.0
+    }
+  ],
+  "native_processes": 4,
+  "verified_images": 56,
+  "official_model_processes": 0,
+  "onnx_inferences": 0,
+  "identities": {
+    "off-0": {
+      "pid": 10,
+      "process_uuid": "f612d6dce7c842df82de979bedf63ee9",
+      "mode": "off",
+      "driver": {
+        "vendor": "Mesa",
+        "renderer": "llvmpipe (LLVM 20.1.2, 256 bits)",
+        "version": "4.5 (Compatibility Profile) Mesa 25.2.8-0ubuntu0.24.04.4"
+      },
+      "container": "db27d5d7997ff4940c04f38a8c1c649bf408779fff643f9ed36a287e4891979b",
+      "nonce": "604d6299ef0496f70c3dbcfd5fcd56b2",
+      "historical_prefix_hash_matches": 0,
+      "historical_prefix_images": 12
+    },
+    "candidate-off-0": {
+      "pid": 10,
+      "process_uuid": "ca6dd86cb04b4b92bdc86ced38703b07",
+      "mode": "candidate-off",
+      "driver": {
+        "vendor": "Mesa",
+        "renderer": "llvmpipe (LLVM 20.1.2, 256 bits)",
+        "version": "4.5 (Compatibility Profile) Mesa 25.2.8-0ubuntu0.24.04.4"
+      },
+      "container": "3f1df53c3d6c15a65520c66b899c9504181a0301e1d9ca17f77396c157001432",
+      "nonce": "2c931bdf25479e223ca2cec15fec49f9",
+      "historical_prefix_hash_matches": 0,
+      "historical_prefix_images": 12
+    },
+    "candidate-off-1": {
+      "pid": 10,
+      "process_uuid": "25b961eb46a3423681ed438b266fe9cf",
+      "mode": "candidate-off",
+      "driver": {
+        "vendor": "Mesa",
+        "renderer": "llvmpipe (LLVM 20.1.2, 256 bits)",
+        "version": "4.5 (Compatibility Profile) Mesa 25.2.8-0ubuntu0.24.04.4"
+      },
+      "container": "ee03ac786e46f1b777d23a471fd8edc4da8f53da517f5f6192791419d692206e",
+      "nonce": "1fd239233ff5337739d0df3f2d824382",
+      "historical_prefix_hash_matches": 0,
+      "historical_prefix_images": 12
+    },
+    "off-1": {
+      "pid": 10,
+      "process_uuid": "17db2c897ff9439dbd159c66169ac2d2",
+      "mode": "off",
+      "driver": {
+        "vendor": "Mesa",
+        "renderer": "llvmpipe (LLVM 20.1.2, 256 bits)",
+        "version": "4.5 (Compatibility Profile) Mesa 25.2.8-0ubuntu0.24.04.4"
+      },
+      "container": "54f784caea812468175db137bc0d320b26c52b9df247e8c9f724253697356c38",
+      "nonce": "88d62411bcc18333b36d5e32a52ffe98",
+      "historical_prefix_hash_matches": 0,
+      "historical_prefix_images": 12
+    }
+  },
+  "target": {
+    "step": 7,
+    "camera": "road",
+    "xy": [
+      596,
+      494
+    ]
+  },
+  "comparisons": [
+    {
+      "left": "off-0",
+      "right": "candidate-off-0",
+      "within_arm": false,
+      "images": [
+        {
+          "step": 1,
+          "camera": "road",
+          "target_rgb": null,
+          "changed_rgb_sample": [
+            {
+              "xy": [
+                254,
+                363
+              ],
+              "left": [
+                192,
+                183,
+                130
+              ],
+              "right": [
+                196,
+                185,
+                91
+              ]
+            }
+          ],
+          "changed_pixels_outside_target": 1,
+          "bit_exact": false,
+          "changed_pixel_count": 1,
+          "total_pixels": 582256,
+          "changed_channel_values": 3,
+          "changed_channels_rgb": [
+            1,
+            1,
+            1
+          ],
+          "maximum_absolute_channel_delta": 39,
+          "bounding_box_xyxy_inclusive": [
+            254,
+            363,
+            254,
+            363
+          ],
+          "first_12_changed_xy": [
+            [
+              254,
+              363
+            ]
+          ],
+          "changed_pixel_counts_grid_4x4_top_left_to_bottom_right": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "changed_mask_is_not_a_shadow_or_lane_semantic_segmentation": true
+        },
+        {
+          "step": 1,
+          "camera": "wide",
+          "target_rgb": null,
+          "changed_rgb_sample": [
+            {
+              "xy": [
+                544,
+                352
+              ],
+              "left": [
+                97,
+                100,
+                61
+              ],
+              "right": [
+                83,
+                90,
+                26
+              ]
+            }
+          ],
+          "changed_pixels_outside_target": 1,
+          "bit_exact": false,
+          "changed_pixel_count": 1,
+          "total_pixels": 582256,
+          "changed_channel_values": 3,
+          "changed_channels_rgb": [
+            1,
+            1,
+            1
+          ],
+          "maximum_absolute_channel_delta": 35,
+          "bounding_box_xyxy_inclusive": [
+            544,
+            352,
+            544,
+            352
+          ],
+          "first_12_changed_xy": [
+            [
+              544,
+              352
+            ]
+          ],
+          "changed_pixel_counts_grid_4x4_top_left_to_bottom_right": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "changed_mask_is_not_a_shadow_or_lane_semantic_segmentation": true
+        },
+        {
+          "step": 2,
+          "camera": "road",
+          "target_rgb": null,
+          "changed_rgb_sample": [],
+          "changed_pixels_outside_target": 0,
+          "bit_exact": true,
+          "changed_pixel_count": 0,
+          "total_pixels": 582256,
+          "changed_channel_values": 0,
+          "changed_channels_rgb": [
+            0,
+            0,
+            0
+          ],
+          "maximum_absolute_channel_delta": 0,
+          "bounding_box_xyxy_inclusive": null,
+          "first_12_changed_xy": [],
+          "changed_pixel_counts_grid_4x4_top_left_to_bottom_right": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "changed_mask_is_not_a_shadow_or_lane_semantic_segmentation": true
+        },
+        {
+          "step": 2,
+          "camera": "wide",
+          "target_rgb": null,
+          "changed_rgb_sample": [],
+          "changed_pixels_outside_target": 0,
+          "bit_exact": true,
+          "changed_pixel_count": 0,
+          "total_pixels": 582256,
+          "changed_channel_values": 0,
+          "changed_channels_rgb": [
+            0,
+            0,
+            0
+          ],
+          "maximum_absolute_channel_delta": 0,
+          "bounding_box_xyxy_inclusive": null,
+          "first_12_changed_xy": [],
+          "changed_pixel_counts_grid_4x4_top_left_to_bottom_right": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "changed_mask_is_not_a_shadow_or_lane_semantic_segmentation": true
+        },
+        {
+          "step": 3,
+          "camera": "road",
+          "target_rgb": null,
+          "changed_rgb_sample": [
+            {
+              "xy": [
+                21,
+                345
+              ],
+              "left": [
+                189,
+                180,
+                128
+              ],
+              "right": [
+                194,
+                183,
+                88
+              ]
+            },
+            {
+              "xy": [
+                241,
+                365
+              ],
+              "left": [
+                180,
+                175,
+                169
+              ],
+              "right": [
+                172,
+                169,
+                156
+              ]
+            },
+            {
+              "xy": [
+                577,
+                457
+              ],
+              "left": [
+                118,
+                115,
+                99
+              ],
+              "right": [
+                110,
+                110,
+                85
+              ]
+            },
+            {
+              "xy": [
+                600,
+                467
+              ],
+              "left": [
+                96,
+                99,
+                60
+              ],
+              "right": [
+                78,
+                86,
+                25
+              ]
+            },
+            {
+              "xy": [
+                684,
+                506
+              ],
+              "left": [
+                123,
+                119,
+                103
+              ],
+              "right": [
+                111,
+                109,
+                86
+              ]
+            },
+            {
+              "xy": [
+                832,
+                582
+              ],
+              "left": [
+                89,
+                87,
+                69
+              ],
+              "right": [
+                88,
+                89,
+                59
+              ]
+            },
+            {
+              "xy": [
+                866,
+                602
+              ],
+              "left": [
+                112,
+                113,
+                85
+              ],
+              "right": [
+                98,
+                105,
+                59
+              ]
+            }
+          ],
+          "changed_pixels_outside_target": 7,
+          "bit_exact": false,
+          "changed_pixel_count": 7,
+          "total_pixels": 582256,
+          "changed_channel_values": 21,
+          "changed_channels_rgb": [
+            7,
+            7,
+            7
+          ],
+          "maximum_absolute_channel_delta": 40,
+          "bounding_box_xyxy_inclusive": [
+            21,
+            345,
+            866,
+            602
+          ],
+          "first_12_changed_xy": [
+            [
+              21,
+              345
+            ],
+            [
+              241,
+              365
+            ],
+            [
+              577,
+              457
+            ],
+            [
+              600,
+              467
+            ],
+            [
+              684,
+              506
+            ],
+            [
+              832,
+              582
+            ],
+            [
+              866,
+              602
+            ]
+          ],
+          "changed_pixel_counts_grid_4x4_top_left_to_bottom_right": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              3,
+              2
+            ]
+          ],
+          "changed_mask_is_not_a_shadow_or_lane_semantic_segmentation": true
+        },
+        {
+          "step": 3,
+          "camera": "wide",
+          "target_rgb": null,
+          "changed_rgb_sample": [],
+          "changed_pixels_outside_target": 0,
+          "bit_exact": true,
+          "changed_pixel_count": 0,
+          "total_pixels": 582256,
+          "changed_channel_values": 0,
+          "changed_channels_rgb": [
+            0,
+            0,
+            0
+          ],
+          "maximum_absolute_channel_delta": 0,
+          "bounding_box_xyxy_inclusive": null,
+          "first_12_changed_xy": [],
+          "changed_pixel_counts_grid_4x4_top_left_to_bottom_right": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "changed_mask_is_not_a_shadow_or_lane_semantic_segmentation": true
+        },
+        {
+          "step": 4,
+          "camera": "road",
+          "target_rgb": null,
+          "changed_rgb_sample": [
+            {
+              "xy": [
+                84,
+                350
+              ],
+              "left": [
+                180,
+                175,
+                169
+              ],
+              "right": [
+                173,
+                169,
+                156
+              ]
+            },
+            {
+              "xy": [
+                704,
+                524
+              ],
+              "left": [
+                113,
+                113,
+                92
+              ],
+              "right": [
+                100,
+                102,
+                68
+              ]
+            },
+            {
+              "xy": [
+                768,
+                557
+              ],
+              "left": [
+                103,
+                102,
+                77
+              ],
+              "right": [
+                92,
+                94,
+                57
+              ]
+            }
+          ],
+          "changed_pixels_outside_target": 3,
+          "bit_exact": false,
+          "changed_pixel_count": 3,
+          "total_pixels": 582256,
+          "changed_channel_values": 9,
+          "changed_channels_rgb": [
+            3,
+            3,
+            3
+          ],
+          "maximum_absolute_channel_delta": 24,
+          "bounding_box_xyxy_inclusive": [
+            84,
+            350,
+            768,
+            557
+          ],
+          "first_12_changed_xy": [
+            [
+              84,
+              350
+            ],
+            [
+              704,
+              524
+            ],
+            [
+              768,
+              557
+            ]
+          ],
+          "changed_pixel_counts_grid_4x4_top_left_to_bottom_right": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              1
+            ]
+          ],
+          "changed_mask_is_not_a_shadow_or_lane_semantic_segmentation": true
+        },
+        {
+          "step": 4,
+          "camera": "wide",
+          "target_rgb": null,
+          "changed_rgb_sample": [],
+          "changed_pixels_outside_target": 0,
+          "bit_exact": true,
+          "changed_pixel_count": 0,
+          "total_pixels": 582256,
+          "changed_channel_values": 0,
+          "changed_channels_rgb": [
+            0,
+            0,
+            0
+          ],
+          "maximum_absolute_channel_delta": 0,
+          "bounding_box_xyxy_inclusive": null,
+          "first_12_changed_xy": [],
+          "changed_pixel_counts_grid_4x4_top_left_to_bottom_right": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "changed_mask_is_not_a_shadow_or_lane_semantic_segmentation": true
+        },
+        {
+          "step": 5,
+          "camera": "road",
+          "target_rgb": null,
+          "changed_rgb_sample": [
+            {
+              "xy": [
+                343,
+                390
+              ],
+              "left": [
+                162,
+                160,
+                135
+              ],
+              "right": [
+                152,
+                153,
+                111
+              ]
+            },
+            {
+              "xy": [
+                476,
+                430
+              ],
+              "left": [
+                100,
+                101,
+                69
+              ],
+              "right": [
+                84,
+                87,
+                34
+              ]
+            }
+          ],
+          "changed_pixels_outside_target": 2,
+          "bit_exact": false,
+          "changed_pixel_count": 2,
+          "total_pixels": 582256,
+          "changed_channel_values": 6,
+          "changed_channels_rgb": [
+            2,
+            2,
+            2
+          ],
+          "maximum_absolute_channel_delta": 35,
+          "bounding_box_xyxy_inclusive": [
+            343,
+            390,
+            476,
+            430
+          ],
+          "first_12_changed_xy": [
+            [
+              343,
+              390
+            ],
+            [
+              476,
+              430
+            ]
+          ],
+          "changed_pixel_counts_grid_4x4_top_left_to_bottom_right": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "changed_mask_is_not_a_shadow_or_lane_semantic_segmentation": true
+        },
+        {
+          "step": 5,
+          "camera": "wide",
+          "target_rgb": null,
+          "changed_rgb_sample": [],
+          "changed_pixels_outside_target": 0,
+          "bit_exact": true,
+          "changed_pixel_count": 0,
+          "total_pixels": 582256,
+          "changed_channel_values": 0,
+          "changed_channels_rgb": [
+            0,
+            0,
+            0
+          ],
+          "maximum_absolute_channel_delta": 0,
+          "bounding_box_xyxy_inclusive": null,
+          "first_12_changed_xy": [],
+          "changed_pixel_counts_grid_4x4_top_left_to_bottom_right": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "changed_mask_is_not_a_shadow_or_lane_semantic_segmentation": true
+        },
+        {
+          "step": 6,
+          "camera": "road",
+          "target_rgb": null,
+          "changed_rgb_sample": [
+            {
+              "xy": [
+                657,
+                515
+              ],
+              "left": [
+                138,
+                136,
+                130
+              ],
+              "right": [
+                129,
+                127,
+                114
+              ]
+            },
+            {
+              "xy": [
+                660,
+                517
+              ],
+              "left": [
+                124,
+                122,
+                107
+              ],
+              "right": [
+                113,
+                113,
+                90
+              ]
+            },
+            {
+              "xy": [
+                679,
+                527
+              ],
+              "left": [
+                134,
+                130,
+                122
+              ],
+              "right": [
+                124,
+                122,
+                108
+              ]
+            },
+            {
+              "xy": [
+                682,
+                529
+              ],
+              "left": [
+                128,
+                127,
+                115
+              ],
+              "right": [
+                117,
+                117,
+                97
+              ]
+            }
+          ],
+          "changed_pixels_outside_target": 4,
+          "bit_exact": false,
+          "changed_pixel_count": 4,
+          "total_pixels": 582256,
+          "changed_channel_values": 12,
+          "changed_channels_rgb": [
+            4,
+            4,
+            4
+          ],
+          "maximum_absolute_channel_delta": 18,
+          "bounding_box_xyxy_inclusive": [
+            657,
+            515,
+            682,
+            529
+          ],
+          "first_12_changed_xy": [
+            [
+              657,
+              515
+            ],
+            [
+              660,
+              517
+            ],
+            [
+              679,
+              527
+            ],
+            [
+              682,
+              529
+            ]
+          ],
+          "changed_pixel_counts_grid_4x4_top_left_to_bottom_right": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              4,
+              0
+            ]
+          ],
+          "changed_mask_is_not_a_shadow_or_lane_semantic_segmentation": true
+        },
+        {
+          "step": 6,
+          "camera": "wide",
+          "target_rgb": null,
+          "changed_rgb_sample": [
+            {
+              "xy": [
+                656,
+                429
+              ],
+              "left": [
+                83,
+                83,
+                39
+              ],
+              "right": [
+                80,
+                82,
+                18
+              ]
+            }
+          ],
+          "changed_pixels_outside_target": 1,
+          "bit_exact": false,
+          "changed_pixel_count": 1,
+          "total_pixels": 582256,
+          "changed_channel_values": 3,
+          "changed_channels_rgb": [
+            1,
+            1,
+            1
+          ],
+          "maximum_absolute_channel_delta": 21,
+          "bounding_box_xyxy_inclusive": [
+            656,
+            429,
+            656,
+            429
+          ],
+          "first_12_changed_xy": [
+            [
+              656,
+              429
+            ]
+          ],
+          "changed_pixel_counts_grid_4x4_top_left_to_bottom_right": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "changed_mask_is_not_a_shadow_or_lane_semantic_segmentation": true
+        },
+        {
+          "step": 7,
+          "camera": "road",
+          "target_rgb": [
+            [
+              136,
+              126,
+              70
+            ],
+            [
+              136,
+              126,
+              70
+            ]
+          ],
+          "changed_rgb_sample": [
+            {
+              "xy": [
+                196,
+                368
+              ],
+              "left": [
+                162,
+                162,
+                141
+              ],
+              "right": [
+                151,
+                154,
+                115
+              ]
+            },
+            {
+              "xy": [
+                611,
+                501
+              ],
+              "left": [
+                124,
+                121,
+                106
+              ],
+              "right": [
+                113,
+                112,
+                87
+              ]
+            },
+            {
+              "xy": [
+                737,
+                569
+              ],
+              "left": [
+                101,
+                102,
+                66
+              ],
+              "right": [
+                91,
+                95,
+                40
+              ]
+            }
+          ],
+          "changed_pixels_outside_target": 3,
+          "bit_exact": false,
+          "changed_pixel_count": 3,
+          "total_pixels": 582256,
+          "changed_channel_values": 9,
+          "changed_channels_rgb": [
+            3,
+            3,
+            3
+          ],
+          "maximum_absolute_channel_delta": 26,
+          "bounding_box_xyxy_inclusive": [
+            196,
+            368,
+            737,
+            569
+          ],
+          "first_12_changed_xy": [
+            [
+              196,
+              368
+            ],
+            [
+              611,
+              501
+            ],
+            [
+              737,
+              569
+            ]
+          ],
+          "changed_pixel_counts_grid_4x4_top_left_to_bottom_right": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              1
+            ]
+          ],
+          "changed_mask_is_not_a_shadow_or_lane_semantic_segmentation": true
+        },
+        {
+          "step": 7,
+          "camera": "wide",
+          "target_rgb": null,
+          "changed_rgb_sample": [
+            {
+              "xy": [
+                63,
+                337
+              ],
+              "left": [
+                190,
+                178,
+                51
+              ],
+              "right": [
+                199,
+                187,
+                0
+              ]
+            },
+            {
+              "xy": [
+                604,
+                399
+              ],
+              "left": [
+                111,
+                110,
+                84
+              ],
+              "right": [
+                99,
+                101,
+                60
+              ]
+            }
+          ],
+          "changed_pixels_outside_target": 2,
+          "bit_exact": false,
+          "changed_pixel_count": 2,
+          "total_pixels": 582256,
+          "changed_channel_values": 6,
+          "changed_channels_rgb": [
+            2,
+            2,
+            2
+          ],
+          "maximum_absolute_channel_delta": 51,
+          "bounding_box_xyxy_inclusive": [
+            63,
+            337,
+            604,
+            399
+          ],
+          "first_12_changed_xy": [
+            [
+              63,
+              337
+            ],
+            [
+              604,
+              399
+            ]
+          ],
+          "changed_pixel_counts_grid_4x4_top_left_to_bottom_right": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "changed_mask_is_not_a_shadow_or_lane_semantic_segmentation": true
+        }
+      ],
+      "exact_images": 5,
+      "changed_pixels_outside_target": 24
+    },
+    {
+      "left": "off-0",
+      "right": "candidate-off-1",
+      "within_arm": false,
+      "images": [
+        {
+          "step": 1,
+          "camera": "road",
+          "target_rgb": null,
+          "changed_rgb_sample": [
+            {
+              "xy": [
+                254,
+                363
+              ],
+              "left": [
+                192,
+                183,
+                130
+              ],
+              "right": [
+                196,
+                185,
+                91
+              ]
+            }
+          ],
+          "changed_pixels_outside_target": 1,
+          "bit_exact": false,
+          "changed_pixel_count": 1,
+          "total_pixels": 582256,
+          "changed_channel_values": 3,
+          "changed_channels_rgb": [
+            1,
+            1,
+            1
+          ],
+          "maximum_absolute_channel_delta": 39,
+          "bounding_box_xyxy_inclusive": [
+            254,
+            363,
+            254,
+            363
+          ],
+          "first_12_changed_xy": [
+            [
+              254,
+              363
+            ]
+          ],
+          "changed_pixel_counts_grid_4x4_top_left_to_bottom_right": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "changed_mask_is_not_a_shadow_or_lane_semantic_segmentation": true
+        },
+        {
+          "step": 1,
+          "camera": "wide",
+          "target_rgb": null,
+          "changed_rgb_sample": [
+            {
+              "xy": [
+                544,
+                352
+              ],
+              "left": [
+                97,
+                100,
+                61
+              ],
+              "right": [
+                83,
+                90,
+                26
+              ]
+            }
+          ],
+          "changed_pixels_outside_target": 1,
+          "bit_exact": false,
+          "changed_pixel_count": 1,
+          "total_pixels": 582256,
+          "changed_channel_values": 3,
+          "changed_channels_rgb": [
+            1,
+            1,
+            1
+          ],
+          "maximum_absolute_channel_delta": 35,
+          "bounding_box_xyxy_inclusive": [
+            544,
+            352,
+            544,
+            352
+          ],
+          "first_12_changed_xy": [
+            [
+              544,
+              352
+            ]
+          ],
+          "changed_pixel_counts_grid_4x4_top_left_to_bottom_right": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "changed_mask_is_not_a_shadow_or_lane_semantic_segmentation": true
+        },
+        {
+          "step": 2,
+          "camera": "road",
+          "target_rgb": null,
+          "changed_rgb_sample": [],
+          "changed_pixels_outside_target": 0,
+          "bit_exact": true,
+          "changed_pixel_count": 0,
+          "total_pixels": 582256,
+          "changed_channel_values": 0,
+          "changed_channels_rgb": [
+            0,
+            0,
+            0
+          ],
+          "maximum_absolute_channel_delta": 0,
+          "bounding_box_xyxy_inclusive": null,
+          "first_12_changed_xy": [],
+          "changed_pixel_counts_grid_4x4_top_left_to_bottom_right": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "changed_mask_is_not_a_shadow_or_lane_semantic_segmentation": true
+        },
+        {
+          "step": 2,
+          "camera": "wide",
+          "target_rgb": null,
+          "changed_rgb_sample": [],
+          "changed_pixels_outside_target": 0,
+          "bit_exact": true,
+          "changed_pixel_count": 0,
+          "total_pixels": 582256,
+          "changed_channel_values": 0,
+          "changed_channels_rgb": [
+            0,
+            0,
+            0
+          ],
+          "maximum_absolute_channel_delta": 0,
+          "bounding_box_xyxy_inclusive": null,
+          "first_12_changed_xy": [],
+          "changed_pixel_counts_grid_4x4_top_left_to_bottom_right": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "changed_mask_is_not_a_shadow_or_lane_semantic_segmentation": true
+        },
+        {
+          "step": 3,
+          "camera": "road",
+          "target_rgb": null,
+          "changed_rgb_sample": [
+            {
+              "xy": [
+                21,
+                345
+              ],
+              "left": [
+                189,
+                180,
+                128
+              ],
+              "right": [
+                194,
+                183,
+                88
+              ]
+            },
+            {
+              "xy": [
+                241,
+                365
+              ],
+              "left": [
+                180,
+                175,
+                169
+              ],
+              "right": [
+                172,
+                169,
+                156
+              ]
+            },
+            {
+              "xy": [
+                577,
+                457
+              ],
+              "left": [
+                118,
+                115,
+                99
+              ],
+              "right": [
+                110,
+                110,
+                85
+              ]
+            },
+            {
+              "xy": [
+                600,
+                467
+              ],
+              "left": [
+                96,
+                99,
+                60
+              ],
+              "right": [
+                78,
+                86,
+                25
+              ]
+            },
+            {
+              "xy": [
+                684,
+                506
+              ],
+              "left": [
+                123,
+                119,
+                103
+              ],
+              "right": [
+                111,
+                109,
+                86
+              ]
+            },
+            {
+              "xy": [
+                832,
+                582
+              ],
+              "left": [
+                89,
+                87,
+                69
+              ],
+              "right": [
+                88,
+                89,
+                59
+              ]
+            },
+            {
+              "xy": [
+                866,
+                602
+              ],
+              "left": [
+                112,
+                113,
+                85
+              ],
+              "right": [
+                98,
+                105,
+                59
+              ]
+            }
+          ],
+          "changed_pixels_outside_target": 7,
+          "bit_exact": false,
+          "changed_pixel_count": 7,
+          "total_pixels": 582256,
+          "changed_channel_values": 21,
+          "changed_channels_rgb": [
+            7,
+            7,
+            7
+          ],
+          "maximum_absolute_channel_delta": 40,
+          "bounding_box_xyxy_inclusive": [
+            21,
+            345,
+            866,
+            602
+          ],
+          "first_12_changed_xy": [
+            [
+              21,
+              345
+            ],
+            [
+              241,
+              365
+            ],
+            [
+              577,
+              457
+            ],
+            [
+              600,
+              467
+            ],
+            [
+              684,
+              506
+            ],
+            [
+              832,
+              582
+            ],
+            [
+              866,
+              602
+            ]
+          ],
+          "changed_pixel_counts_grid_4x4_top_left_to_bottom_right": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              3,
+              2
+            ]
+          ],
+          "changed_mask_is_not_a_shadow_or_lane_semantic_segmentation": true
+        },
+        {
+          "step": 3,
+          "camera": "wide",
+          "target_rgb": null,
+          "changed_rgb_sample": [],
+          "changed_pixels_outside_target": 0,
+          "bit_exact": true,
+          "changed_pixel_count": 0,
+          "total_pixels": 582256,
+          "changed_channel_values": 0,
+          "changed_channels_rgb": [
+            0,
+            0,
+            0
+          ],
+          "maximum_absolute_channel_delta": 0,
+          "bounding_box_xyxy_inclusive": null,
+          "first_12_changed_xy": [],
+          "changed_pixel_counts_grid_4x4_top_left_to_bottom_right": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "changed_mask_is_not_a_shadow_or_lane_semantic_segmentation": true
+        },
+        {
+          "step": 4,
+          "camera": "road",
+          "target_rgb": null,
+          "changed_rgb_sample": [
+            {
+              "xy": [
+                84,
+                350
+              ],
+              "left": [
+                180,
+                175,
+                169
+              ],
+              "right": [
+                173,
+                169,
+                156
+              ]
+            },
+            {
+              "xy": [
+                704,
+                524
+              ],
+              "left": [
+                113,
+                113,
+                92
+              ],
+              "right": [
+                100,
+                102,
+                68
+              ]
+            },
+            {
+              "xy": [
+                768,
+                557
+              ],
+              "left": [
+                103,
+                102,
+                77
+              ],
+              "right": [
+                92,
+                94,
+                57
+              ]
+            }
+          ],
+          "changed_pixels_outside_target": 3,
+          "bit_exact": false,
+          "changed_pixel_count": 3,
+          "total_pixels": 582256,
+          "changed_channel_values": 9,
+          "changed_channels_rgb": [
+            3,
+            3,
+            3
+          ],
+          "maximum_absolute_channel_delta": 24,
+          "bounding_box_xyxy_inclusive": [
+            84,
+            350,
+            768,
+            557
+          ],
+          "first_12_changed_xy": [
+            [
+              84,
+              350
+            ],
+            [
+              704,
+              524
+            ],
+            [
+              768,
+              557
+            ]
+          ],
+          "changed_pixel_counts_grid_4x4_top_left_to_bottom_right": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              1
+            ]
+          ],
+          "changed_mask_is_not_a_shadow_or_lane_semantic_segmentation": true
+        },
+        {
+          "step": 4,
+          "camera": "wide",
+          "target_rgb": null,
+          "changed_rgb_sample": [],
+          "changed_pixels_outside_target": 0,
+          "bit_exact": true,
+          "changed_pixel_count": 0,
+          "total_pixels": 582256,
+          "changed_channel_values": 0,
+          "changed_channels_rgb": [
+            0,
+            0,
+            0
+          ],
+          "maximum_absolute_channel_delta": 0,
+          "bounding_box_xyxy_inclusive": null,
+          "first_12_changed_xy": [],
+          "changed_pixel_counts_grid_4x4_top_left_to_bottom_right": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "changed_mask_is_not_a_shadow_or_lane_semantic_segmentation": true
+        },
+        {
+          "step": 5,
+          "camera": "road",
+          "target_rgb": null,
+          "changed_rgb_sample": [
+            {
+              "xy": [
+                343,
+                390
+              ],
+              "left": [
+                162,
+                160,
+                135
+              ],
+              "right": [
+                152,
+                153,
+                111
+              ]
+            },
+            {
+              "xy": [
+                476,
+                430
+              ],
+              "left": [
+                100,
+                101,
+                69
+              ],
+              "right": [
+                84,
+                87,
+                34
+              ]
+            }
+          ],
+          "changed_pixels_outside_target": 2,
+          "bit_exact": false,
+          "changed_pixel_count": 2,
+          "total_pixels": 582256,
+          "changed_channel_values": 6,
+          "changed_channels_rgb": [
+            2,
+            2,
+            2
+          ],
+          "maximum_absolute_channel_delta": 35,
+          "bounding_box_xyxy_inclusive": [
+            343,
+            390,
+            476,
+            430
+          ],
+          "first_12_changed_xy": [
+            [
+              343,
+              390
+            ],
+            [
+              476,
+              430
+            ]
+          ],
+          "changed_pixel_counts_grid_4x4_top_left_to_bottom_right": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "changed_mask_is_not_a_shadow_or_lane_semantic_segmentation": true
+        },
+        {
+          "step": 5,
+          "camera": "wide",
+          "target_rgb": null,
+          "changed_rgb_sample": [],
+          "changed_pixels_outside_target": 0,
+          "bit_exact": true,
+          "changed_pixel_count": 0,
+          "total_pixels": 582256,
+          "changed_channel_values": 0,
+          "changed_channels_rgb": [
+            0,
+            0,
+            0
+          ],
+          "maximum_absolute_channel_delta": 0,
+          "bounding_box_xyxy_inclusive": null,
+          "first_12_changed_xy": [],
+          "changed_pixel_counts_grid_4x4_top_left_to_bottom_right": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "changed_mask_is_not_a_shadow_or_lane_semantic_segmentation": true
+        },
+        {
+          "step": 6,
+          "camera": "road",
+          "target_rgb": null,
+          "changed_rgb_sample": [
+            {
+              "xy": [
+                657,
+                515
+              ],
+              "left": [
+                138,
+                136,
+                130
+              ],
+              "right": [
+                129,
+                127,
+                114
+              ]
+            },
+            {
+              "xy": [
+                660,
+                517
+              ],
+              "left": [
+                124,
+                122,
+                107
+              ],
+              "right": [
+                113,
+                113,
+                90
+              ]
+            },
+            {
+              "xy": [
+                679,
+                527
+              ],
+              "left": [
+                134,
+                130,
+                122
+              ],
+              "right": [
+                124,
+                122,
+                108
+              ]
+            },
+            {
+              "xy": [
+                682,
+                529
+              ],
+              "left": [
+                128,
+                127,
+                115
+              ],
+              "right": [
+                117,
+                117,
+                97
+              ]
+            }
+          ],
+          "changed_pixels_outside_target": 4,
+          "bit_exact": false,
+          "changed_pixel_count": 4,
+          "total_pixels": 582256,
+          "changed_channel_values": 12,
+          "changed_channels_rgb": [
+            4,
+            4,
+            4
+          ],
+          "maximum_absolute_channel_delta": 18,
+          "bounding_box_xyxy_inclusive": [
+            657,
+            515,
+            682,
+            529
+          ],
+          "first_12_changed_xy": [
+            [
+              657,
+              515
+            ],
+            [
+              660,
+              517
+            ],
+            [
+              679,
+              527
+            ],
+            [
+              682,
+              529
+            ]
+          ],
+          "changed_pixel_counts_grid_4x4_top_left_to_bottom_right": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              4,
+              0
+            ]
+          ],
+          "changed_mask_is_not_a_shadow_or_lane_semantic_segmentation": true
+        },
+        {
+          "step": 6,
+          "camera": "wide",
+          "target_rgb": null,
+          "changed_rgb_sample": [
+            {
+              "xy": [
+                656,
+                429
+              ],
+              "left": [
+                83,
+                83,
+                39
+              ],
+              "right": [
+                80,
+                82,
+                18
+              ]
+            }
+          ],
+          "changed_pixels_outside_target": 1,
+          "bit_exact": false,
+          "changed_pixel_count": 1,
+          "total_pixels": 582256,
+          "changed_channel_values": 3,
+          "changed_channels_rgb": [
+            1,
+            1,
+            1
+          ],
+          "maximum_absolute_channel_delta": 21,
+          "bounding_box_xyxy_inclusive": [
+            656,
+            429,
+            656,
+            429
+          ],
+          "first_12_changed_xy": [
+            [
+              656,
+              429
+            ]
+          ],
+          "changed_pixel_counts_grid_4x4_top_left_to_bottom_right": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "changed_mask_is_not_a_shadow_or_lane_semantic_segmentation": true
+        },
+        {
+          "step": 7,
+          "camera": "road",
+          "target_rgb": [
+            [
+              136,
+              126,
+              70
+            ],
+            [
+              136,
+              126,
+              70
+            ]
+          ],
+          "changed_rgb_sample": [
+            {
+              "xy": [
+                196,
+                368
+              ],
+              "left": [
+                162,
+                162,
+                141
+              ],
+              "right": [
+                151,
+                154,
+                115
+              ]
+            },
+            {
+              "xy": [
+                611,
+                501
+              ],
+              "left": [
+                124,
+                121,
+                106
+              ],
+              "right": [
+                113,
+                112,
+                87
+              ]
+            },
+            {
+              "xy": [
+                737,
+                569
+              ],
+              "left": [
+                101,
+                102,
+                66
+              ],
+              "right": [
+                91,
+                95,
+                40
+              ]
+            }
+          ],
+          "changed_pixels_outside_target": 3,
+          "bit_exact": false,
+          "changed_pixel_count": 3,
+          "total_pixels": 582256,
+          "changed_channel_values": 9,
+          "changed_channels_rgb": [
+            3,
+            3,
+            3
+          ],
+          "maximum_absolute_channel_delta": 26,
+          "bounding_box_xyxy_inclusive": [
+            196,
+            368,
+            737,
+            569
+          ],
+          "first_12_changed_xy": [
+            [
+              196,
+              368
+            ],
+            [
+              611,
+              501
+            ],
+            [
+              737,
+              569
+            ]
+          ],
+          "changed_pixel_counts_grid_4x4_top_left_to_bottom_right": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              1
+            ]
+          ],
+          "changed_mask_is_not_a_shadow_or_lane_semantic_segmentation": true
+        },
+        {
+          "step": 7,
+          "camera": "wide",
+          "target_rgb": null,
+          "changed_rgb_sample": [
+            {
+              "xy": [
+                63,
+                337
+              ],
+              "left": [
+                190,
+                178,
+                51
+              ],
+              "right": [
+                199,
+                187,
+                0
+              ]
+            },
+            {
+              "xy": [
+                604,
+                399
+              ],
+              "left": [
+                111,
+                110,
+                84
+              ],
+              "right": [
+                99,
+                101,
+                60
+              ]
+            }
+          ],
+          "changed_pixels_outside_target": 2,
+          "bit_exact": false,
+          "changed_pixel_count": 2,
+          "total_pixels": 582256,
+          "changed_channel_values": 6,
+          "changed_channels_rgb": [
+            2,
+            2,
+            2
+          ],
+          "maximum_absolute_channel_delta": 51,
+          "bounding_box_xyxy_inclusive": [
+            63,
+            337,
+            604,
+            399
+          ],
+          "first_12_changed_xy": [
+            [
+              63,
+              337
+            ],
+            [
+              604,
+              399
+            ]
+          ],
+          "changed_pixel_counts_grid_4x4_top_left_to_bottom_right": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "changed_mask_is_not_a_shadow_or_lane_semantic_segmentation": true
+        }
+      ],
+      "exact_images": 5,
+      "changed_pixels_outside_target": 24
+    },
+    {
+      "left": "off-0",
+      "right": "off-1",
+      "within_arm": true,
+      "images": [
+        {
+          "step": 1,
+          "camera": "road",
+          "target_rgb": null,
+          "changed_rgb_sample": [],
+          "changed_pixels_outside_target": 0,
+          "bit_exact": true,
+          "changed_pixel_count": 0,
+          "total_pixels": 582256,
+          "changed_channel_values": 0,
+          "changed_channels_rgb": [
+            0,
+            0,
+            0
+          ],
+          "maximum_absolute_channel_delta": 0,
+          "bounding_box_xyxy_inclusive": null,
+          "first_12_changed_xy": [],
+          "changed_pixel_counts_grid_4x4_top_left_to_bottom_right": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "changed_mask_is_not_a_shadow_or_lane_semantic_segmentation": true
+        },
+        {
+          "step": 1,
+          "camera": "wide",
+          "target_rgb": null,
+          "changed_rgb_sample": [],
+          "changed_pixels_outside_target": 0,
+          "bit_exact": true,
+          "changed_pixel_count": 0,
+          "total_pixels": 582256,
+          "changed_channel_values": 0,
+          "changed_channels_rgb": [
+            0,
+            0,
+            0
+          ],
+          "maximum_absolute_channel_delta": 0,
+          "bounding_box_xyxy_inclusive": null,
+          "first_12_changed_xy": [],
+          "changed_pixel_counts_grid_4x4_top_left_to_bottom_right": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "changed_mask_is_not_a_shadow_or_lane_semantic_segmentation": true
+        },
+        {
+          "step": 2,
+          "camera": "road",
+          "target_rgb": null,
+          "changed_rgb_sample": [],
+          "changed_pixels_outside_target": 0,
+          "bit_exact": true,
+          "changed_pixel_count": 0,
+          "total_pixels": 582256,
+          "changed_channel_values": 0,
+          "changed_channels_rgb": [
+            0,
+            0,
+            0
+          ],
+          "maximum_absolute_channel_delta": 0,
+          "bounding_box_xyxy_inclusive": null,
+          "first_12_changed_xy": [],
+          "changed_pixel_counts_grid_4x4_top_left_to_bottom_right": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "changed_mask_is_not_a_shadow_or_lane_semantic_segmentation": true
+        },
+        {
+          "step": 2,
+          "camera": "wide",
+          "target_rgb": null,
+          "changed_rgb_sample": [],
+          "changed_pixels_outside_target": 0,
+          "bit_exact": true,
+          "changed_pixel_count": 0,
+          "total_pixels": 582256,
+          "changed_channel_values": 0,
+          "changed_channels_rgb": [
+            0,
+            0,
+            0
+          ],
+          "maximum_absolute_channel_delta": 0,
+          "bounding_box_xyxy_inclusive": null,
+          "first_12_changed_xy": [],
+          "changed_pixel_counts_grid_4x4_top_left_to_bottom_right": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "changed_mask_is_not_a_shadow_or_lane_semantic_segmentation": true
+        },
+        {
+          "step": 3,
+          "camera": "road",
+          "target_rgb": null,
+          "changed_rgb_sample": [],
+          "changed_pixels_outside_target": 0,
+          "bit_exact": true,
+          "changed_pixel_count": 0,
+          "total_pixels": 582256,
+          "changed_channel_values": 0,
+          "changed_channels_rgb": [
+            0,
+            0,
+            0
+          ],
+          "maximum_absolute_channel_delta": 0,
+          "bounding_box_xyxy_inclusive": null,
+          "first_12_changed_xy": [],
+          "changed_pixel_counts_grid_4x4_top_left_to_bottom_right": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "changed_mask_is_not_a_shadow_or_lane_semantic_segmentation": true
+        },
+        {
+          "step": 3,
+          "camera": "wide",
+          "target_rgb": null,
+          "changed_rgb_sample": [],
+          "changed_pixels_outside_target": 0,
+          "bit_exact": true,
+          "changed_pixel_count": 0,
+          "total_pixels": 582256,
+          "changed_channel_values": 0,
+          "changed_channels_rgb": [
+            0,
+            0,
+            0
+          ],
+          "maximum_absolute_channel_delta": 0,
+          "bounding_box_xyxy_inclusive": null,
+          "first_12_changed_xy": [],
+          "changed_pixel_counts_grid_4x4_top_left_to_bottom_right": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "changed_mask_is_not_a_shadow_or_lane_semantic_segmentation": true
+        },
+        {
+          "step": 4,
+          "camera": "road",
+          "target_rgb": null,
+          "changed_rgb_sample": [],
+          "changed_pixels_outside_target": 0,
+          "bit_exact": true,
+          "changed_pixel_count": 0,
+          "total_pixels": 582256,
+          "changed_channel_values": 0,
+          "changed_channels_rgb": [
+            0,
+            0,
+            0
+          ],
+          "maximum_absolute_channel_delta": 0,
+          "bounding_box_xyxy_inclusive": null,
+          "first_12_changed_xy": [],
+          "changed_pixel_counts_grid_4x4_top_left_to_bottom_right": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "changed_mask_is_not_a_shadow_or_lane_semantic_segmentation": true
+        },
+        {
+          "step": 4,
+          "camera": "wide",
+          "target_rgb": null,
+          "changed_rgb_sample": [],
+          "changed_pixels_outside_target": 0,
+          "bit_exact": true,
+          "changed_pixel_count": 0,
+          "total_pixels": 582256,
+          "changed_channel_values": 0,
+          "changed_channels_rgb": [
+            0,
+            0,
+            0
+          ],
+          "maximum_absolute_channel_delta": 0,
+          "bounding_box_xyxy_inclusive": null,
+          "first_12_changed_xy": [],
+          "changed_pixel_counts_grid_4x4_top_left_to_bottom_right": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "changed_mask_is_not_a_shadow_or_lane_semantic_segmentation": true
+        },
+        {
+          "step": 5,
+          "camera": "road",
+          "target_rgb": null,
+          "changed_rgb_sample": [],
+          "changed_pixels_outside_target": 0,
+          "bit_exact": true,
+          "changed_pixel_count": 0,
+          "total_pixels": 582256,
+          "changed_channel_values": 0,
+          "changed_channels_rgb": [
+            0,
+            0,
+            0
+          ],
+          "maximum_absolute_channel_delta": 0,
+          "bounding_box_xyxy_inclusive": null,
+          "first_12_changed_xy": [],
+          "changed_pixel_counts_grid_4x4_top_left_to_bottom_right": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "changed_mask_is_not_a_shadow_or_lane_semantic_segmentation": true
+        },
+        {
+          "step": 5,
+          "camera": "wide",
+          "target_rgb": null,
+          "changed_rgb_sample": [],
+          "changed_pixels_outside_target": 0,
+          "bit_exact": true,
+          "changed_pixel_count": 0,
+          "total_pixels": 582256,
+          "changed_channel_values": 0,
+          "changed_channels_rgb": [
+            0,
+            0,
+            0
+          ],
+          "maximum_absolute_channel_delta": 0,
+          "bounding_box_xyxy_inclusive": null,
+          "first_12_changed_xy": [],
+          "changed_pixel_counts_grid_4x4_top_left_to_bottom_right": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "changed_mask_is_not_a_shadow_or_lane_semantic_segmentation": true
+        },
+        {
+          "step": 6,
+          "camera": "road",
+          "target_rgb": null,
+          "changed_rgb_sample": [],
+          "changed_pixels_outside_target": 0,
+          "bit_exact": true,
+          "changed_pixel_count": 0,
+          "total_pixels": 582256,
+          "changed_channel_values": 0,
+          "changed_channels_rgb": [
+            0,
+            0,
+            0
+          ],
+          "maximum_absolute_channel_delta": 0,
+          "bounding_box_xyxy_inclusive": null,
+          "first_12_changed_xy": [],
+          "changed_pixel_counts_grid_4x4_top_left_to_bottom_right": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "changed_mask_is_not_a_shadow_or_lane_semantic_segmentation": true
+        },
+        {
+          "step": 6,
+          "camera": "wide",
+          "target_rgb": null,
+          "changed_rgb_sample": [],
+          "changed_pixels_outside_target": 0,
+          "bit_exact": true,
+          "changed_pixel_count": 0,
+          "total_pixels": 582256,
+          "changed_channel_values": 0,
+          "changed_channels_rgb": [
+            0,
+            0,
+            0
+          ],
+          "maximum_absolute_channel_delta": 0,
+          "bounding_box_xyxy_inclusive": null,
+          "first_12_changed_xy": [],
+          "changed_pixel_counts_grid_4x4_top_left_to_bottom_right": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "changed_mask_is_not_a_shadow_or_lane_semantic_segmentation": true
+        },
+        {
+          "step": 7,
+          "camera": "road",
+          "target_rgb": [
+            [
+              136,
+              126,
+              70
+            ],
+            [
+              136,
+              126,
+              70
+            ]
+          ],
+          "changed_rgb_sample": [],
+          "changed_pixels_outside_target": 0,
+          "bit_exact": true,
+          "changed_pixel_count": 0,
+          "total_pixels": 582256,
+          "changed_channel_values": 0,
+          "changed_channels_rgb": [
+            0,
+            0,
+            0
+          ],
+          "maximum_absolute_channel_delta": 0,
+          "bounding_box_xyxy_inclusive": null,
+          "first_12_changed_xy": [],
+          "changed_pixel_counts_grid_4x4_top_left_to_bottom_right": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "changed_mask_is_not_a_shadow_or_lane_semantic_segmentation": true
+        },
+        {
+          "step": 7,
+          "camera": "wide",
+          "target_rgb": null,
+          "changed_rgb_sample": [],
+          "changed_pixels_outside_target": 0,
+          "bit_exact": true,
+          "changed_pixel_count": 0,
+          "total_pixels": 582256,
+          "changed_channel_values": 0,
+          "changed_channels_rgb": [
+            0,
+            0,
+            0
+          ],
+          "maximum_absolute_channel_delta": 0,
+          "bounding_box_xyxy_inclusive": null,
+          "first_12_changed_xy": [],
+          "changed_pixel_counts_grid_4x4_top_left_to_bottom_right": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "changed_mask_is_not_a_shadow_or_lane_semantic_segmentation": true
+        }
+      ],
+      "exact_images": 14,
+      "changed_pixels_outside_target": 0
+    },
+    {
+      "left": "candidate-off-0",
+      "right": "candidate-off-1",
+      "within_arm": true,
+      "images": [
+        {
+          "step": 1,
+          "camera": "road",
+          "target_rgb": null,
+          "changed_rgb_sample": [],
+          "changed_pixels_outside_target": 0,
+          "bit_exact": true,
+          "changed_pixel_count": 0,
+          "total_pixels": 582256,
+          "changed_channel_values": 0,
+          "changed_channels_rgb": [
+            0,
+            0,
+            0
+          ],
+          "maximum_absolute_channel_delta": 0,
+          "bounding_box_xyxy_inclusive": null,
+          "first_12_changed_xy": [],
+          "changed_pixel_counts_grid_4x4_top_left_to_bottom_right": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "changed_mask_is_not_a_shadow_or_lane_semantic_segmentation": true
+        },
+        {
+          "step": 1,
+          "camera": "wide",
+          "target_rgb": null,
+          "changed_rgb_sample": [],
+          "changed_pixels_outside_target": 0,
+          "bit_exact": true,
+          "changed_pixel_count": 0,
+          "total_pixels": 582256,
+          "changed_channel_values": 0,
+          "changed_channels_rgb": [
+            0,
+            0,
+            0
+          ],
+          "maximum_absolute_channel_delta": 0,
+          "bounding_box_xyxy_inclusive": null,
+          "first_12_changed_xy": [],
+          "changed_pixel_counts_grid_4x4_top_left_to_bottom_right": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "changed_mask_is_not_a_shadow_or_lane_semantic_segmentation": true
+        },
+        {
+          "step": 2,
+          "camera": "road",
+          "target_rgb": null,
+          "changed_rgb_sample": [],
+          "changed_pixels_outside_target": 0,
+          "bit_exact": true,
+          "changed_pixel_count": 0,
+          "total_pixels": 582256,
+          "changed_channel_values": 0,
+          "changed_channels_rgb": [
+            0,
+            0,
+            0
+          ],
+          "maximum_absolute_channel_delta": 0,
+          "bounding_box_xyxy_inclusive": null,
+          "first_12_changed_xy": [],
+          "changed_pixel_counts_grid_4x4_top_left_to_bottom_right": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "changed_mask_is_not_a_shadow_or_lane_semantic_segmentation": true
+        },
+        {
+          "step": 2,
+          "camera": "wide",
+          "target_rgb": null,
+          "changed_rgb_sample": [],
+          "changed_pixels_outside_target": 0,
+          "bit_exact": true,
+          "changed_pixel_count": 0,
+          "total_pixels": 582256,
+          "changed_channel_values": 0,
+          "changed_channels_rgb": [
+            0,
+            0,
+            0
+          ],
+          "maximum_absolute_channel_delta": 0,
+          "bounding_box_xyxy_inclusive": null,
+          "first_12_changed_xy": [],
+          "changed_pixel_counts_grid_4x4_top_left_to_bottom_right": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "changed_mask_is_not_a_shadow_or_lane_semantic_segmentation": true
+        },
+        {
+          "step": 3,
+          "camera": "road",
+          "target_rgb": null,
+          "changed_rgb_sample": [],
+          "changed_pixels_outside_target": 0,
+          "bit_exact": true,
+          "changed_pixel_count": 0,
+          "total_pixels": 582256,
+          "changed_channel_values": 0,
+          "changed_channels_rgb": [
+            0,
+            0,
+            0
+          ],
+          "maximum_absolute_channel_delta": 0,
+          "bounding_box_xyxy_inclusive": null,
+          "first_12_changed_xy": [],
+          "changed_pixel_counts_grid_4x4_top_left_to_bottom_right": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "changed_mask_is_not_a_shadow_or_lane_semantic_segmentation": true
+        },
+        {
+          "step": 3,
+          "camera": "wide",
+          "target_rgb": null,
+          "changed_rgb_sample": [],
+          "changed_pixels_outside_target": 0,
+          "bit_exact": true,
+          "changed_pixel_count": 0,
+          "total_pixels": 582256,
+          "changed_channel_values": 0,
+          "changed_channels_rgb": [
+            0,
+            0,
+            0
+          ],
+          "maximum_absolute_channel_delta": 0,
+          "bounding_box_xyxy_inclusive": null,
+          "first_12_changed_xy": [],
+          "changed_pixel_counts_grid_4x4_top_left_to_bottom_right": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "changed_mask_is_not_a_shadow_or_lane_semantic_segmentation": true
+        },
+        {
+          "step": 4,
+          "camera": "road",
+          "target_rgb": null,
+          "changed_rgb_sample": [],
+          "changed_pixels_outside_target": 0,
+          "bit_exact": true,
+          "changed_pixel_count": 0,
+          "total_pixels": 582256,
+          "changed_channel_values": 0,
+          "changed_channels_rgb": [
+            0,
+            0,
+            0
+          ],
+          "maximum_absolute_channel_delta": 0,
+          "bounding_box_xyxy_inclusive": null,
+          "first_12_changed_xy": [],
+          "changed_pixel_counts_grid_4x4_top_left_to_bottom_right": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "changed_mask_is_not_a_shadow_or_lane_semantic_segmentation": true
+        },
+        {
+          "step": 4,
+          "camera": "wide",
+          "target_rgb": null,
+          "changed_rgb_sample": [],
+          "changed_pixels_outside_target": 0,
+          "bit_exact": true,
+          "changed_pixel_count": 0,
+          "total_pixels": 582256,
+          "changed_channel_values": 0,
+          "changed_channels_rgb": [
+            0,
+            0,
+            0
+          ],
+          "maximum_absolute_channel_delta": 0,
+          "bounding_box_xyxy_inclusive": null,
+          "first_12_changed_xy": [],
+          "changed_pixel_counts_grid_4x4_top_left_to_bottom_right": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "changed_mask_is_not_a_shadow_or_lane_semantic_segmentation": true
+        },
+        {
+          "step": 5,
+          "camera": "road",
+          "target_rgb": null,
+          "changed_rgb_sample": [],
+          "changed_pixels_outside_target": 0,
+          "bit_exact": true,
+          "changed_pixel_count": 0,
+          "total_pixels": 582256,
+          "changed_channel_values": 0,
+          "changed_channels_rgb": [
+            0,
+            0,
+            0
+          ],
+          "maximum_absolute_channel_delta": 0,
+          "bounding_box_xyxy_inclusive": null,
+          "first_12_changed_xy": [],
+          "changed_pixel_counts_grid_4x4_top_left_to_bottom_right": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "changed_mask_is_not_a_shadow_or_lane_semantic_segmentation": true
+        },
+        {
+          "step": 5,
+          "camera": "wide",
+          "target_rgb": null,
+          "changed_rgb_sample": [],
+          "changed_pixels_outside_target": 0,
+          "bit_exact": true,
+          "changed_pixel_count": 0,
+          "total_pixels": 582256,
+          "changed_channel_values": 0,
+          "changed_channels_rgb": [
+            0,
+            0,
+            0
+          ],
+          "maximum_absolute_channel_delta": 0,
+          "bounding_box_xyxy_inclusive": null,
+          "first_12_changed_xy": [],
+          "changed_pixel_counts_grid_4x4_top_left_to_bottom_right": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "changed_mask_is_not_a_shadow_or_lane_semantic_segmentation": true
+        },
+        {
+          "step": 6,
+          "camera": "road",
+          "target_rgb": null,
+          "changed_rgb_sample": [],
+          "changed_pixels_outside_target": 0,
+          "bit_exact": true,
+          "changed_pixel_count": 0,
+          "total_pixels": 582256,
+          "changed_channel_values": 0,
+          "changed_channels_rgb": [
+            0,
+            0,
+            0
+          ],
+          "maximum_absolute_channel_delta": 0,
+          "bounding_box_xyxy_inclusive": null,
+          "first_12_changed_xy": [],
+          "changed_pixel_counts_grid_4x4_top_left_to_bottom_right": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "changed_mask_is_not_a_shadow_or_lane_semantic_segmentation": true
+        },
+        {
+          "step": 6,
+          "camera": "wide",
+          "target_rgb": null,
+          "changed_rgb_sample": [],
+          "changed_pixels_outside_target": 0,
+          "bit_exact": true,
+          "changed_pixel_count": 0,
+          "total_pixels": 582256,
+          "changed_channel_values": 0,
+          "changed_channels_rgb": [
+            0,
+            0,
+            0
+          ],
+          "maximum_absolute_channel_delta": 0,
+          "bounding_box_xyxy_inclusive": null,
+          "first_12_changed_xy": [],
+          "changed_pixel_counts_grid_4x4_top_left_to_bottom_right": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "changed_mask_is_not_a_shadow_or_lane_semantic_segmentation": true
+        },
+        {
+          "step": 7,
+          "camera": "road",
+          "target_rgb": [
+            [
+              136,
+              126,
+              70
+            ],
+            [
+              136,
+              126,
+              70
+            ]
+          ],
+          "changed_rgb_sample": [],
+          "changed_pixels_outside_target": 0,
+          "bit_exact": true,
+          "changed_pixel_count": 0,
+          "total_pixels": 582256,
+          "changed_channel_values": 0,
+          "changed_channels_rgb": [
+            0,
+            0,
+            0
+          ],
+          "maximum_absolute_channel_delta": 0,
+          "bounding_box_xyxy_inclusive": null,
+          "first_12_changed_xy": [],
+          "changed_pixel_counts_grid_4x4_top_left_to_bottom_right": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "changed_mask_is_not_a_shadow_or_lane_semantic_segmentation": true
+        },
+        {
+          "step": 7,
+          "camera": "wide",
+          "target_rgb": null,
+          "changed_rgb_sample": [],
+          "changed_pixels_outside_target": 0,
+          "bit_exact": true,
+          "changed_pixel_count": 0,
+          "total_pixels": 582256,
+          "changed_channel_values": 0,
+          "changed_channels_rgb": [
+            0,
+            0,
+            0
+          ],
+          "maximum_absolute_channel_delta": 0,
+          "bounding_box_xyxy_inclusive": null,
+          "first_12_changed_xy": [],
+          "changed_pixel_counts_grid_4x4_top_left_to_bottom_right": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "changed_mask_is_not_a_shadow_or_lane_semantic_segmentation": true
+        }
+      ],
+      "exact_images": 14,
+      "changed_pixels_outside_target": 0
+    },
+    {
+      "left": "candidate-off-0",
+      "right": "off-1",
+      "within_arm": false,
+      "images": [
+        {
+          "step": 1,
+          "camera": "road",
+          "target_rgb": null,
+          "changed_rgb_sample": [
+            {
+              "xy": [
+                254,
+                363
+              ],
+              "left": [
+                196,
+                185,
+                91
+              ],
+              "right": [
+                192,
+                183,
+                130
+              ]
+            }
+          ],
+          "changed_pixels_outside_target": 1,
+          "bit_exact": false,
+          "changed_pixel_count": 1,
+          "total_pixels": 582256,
+          "changed_channel_values": 3,
+          "changed_channels_rgb": [
+            1,
+            1,
+            1
+          ],
+          "maximum_absolute_channel_delta": 39,
+          "bounding_box_xyxy_inclusive": [
+            254,
+            363,
+            254,
+            363
+          ],
+          "first_12_changed_xy": [
+            [
+              254,
+              363
+            ]
+          ],
+          "changed_pixel_counts_grid_4x4_top_left_to_bottom_right": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "changed_mask_is_not_a_shadow_or_lane_semantic_segmentation": true
+        },
+        {
+          "step": 1,
+          "camera": "wide",
+          "target_rgb": null,
+          "changed_rgb_sample": [
+            {
+              "xy": [
+                544,
+                352
+              ],
+              "left": [
+                83,
+                90,
+                26
+              ],
+              "right": [
+                97,
+                100,
+                61
+              ]
+            }
+          ],
+          "changed_pixels_outside_target": 1,
+          "bit_exact": false,
+          "changed_pixel_count": 1,
+          "total_pixels": 582256,
+          "changed_channel_values": 3,
+          "changed_channels_rgb": [
+            1,
+            1,
+            1
+          ],
+          "maximum_absolute_channel_delta": 35,
+          "bounding_box_xyxy_inclusive": [
+            544,
+            352,
+            544,
+            352
+          ],
+          "first_12_changed_xy": [
+            [
+              544,
+              352
+            ]
+          ],
+          "changed_pixel_counts_grid_4x4_top_left_to_bottom_right": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "changed_mask_is_not_a_shadow_or_lane_semantic_segmentation": true
+        },
+        {
+          "step": 2,
+          "camera": "road",
+          "target_rgb": null,
+          "changed_rgb_sample": [],
+          "changed_pixels_outside_target": 0,
+          "bit_exact": true,
+          "changed_pixel_count": 0,
+          "total_pixels": 582256,
+          "changed_channel_values": 0,
+          "changed_channels_rgb": [
+            0,
+            0,
+            0
+          ],
+          "maximum_absolute_channel_delta": 0,
+          "bounding_box_xyxy_inclusive": null,
+          "first_12_changed_xy": [],
+          "changed_pixel_counts_grid_4x4_top_left_to_bottom_right": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "changed_mask_is_not_a_shadow_or_lane_semantic_segmentation": true
+        },
+        {
+          "step": 2,
+          "camera": "wide",
+          "target_rgb": null,
+          "changed_rgb_sample": [],
+          "changed_pixels_outside_target": 0,
+          "bit_exact": true,
+          "changed_pixel_count": 0,
+          "total_pixels": 582256,
+          "changed_channel_values": 0,
+          "changed_channels_rgb": [
+            0,
+            0,
+            0
+          ],
+          "maximum_absolute_channel_delta": 0,
+          "bounding_box_xyxy_inclusive": null,
+          "first_12_changed_xy": [],
+          "changed_pixel_counts_grid_4x4_top_left_to_bottom_right": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "changed_mask_is_not_a_shadow_or_lane_semantic_segmentation": true
+        },
+        {
+          "step": 3,
+          "camera": "road",
+          "target_rgb": null,
+          "changed_rgb_sample": [
+            {
+              "xy": [
+                21,
+                345
+              ],
+              "left": [
+                194,
+                183,
+                88
+              ],
+              "right": [
+                189,
+                180,
+                128
+              ]
+            },
+            {
+              "xy": [
+                241,
+                365
+              ],
+              "left": [
+                172,
+                169,
+                156
+              ],
+              "right": [
+                180,
+                175,
+                169
+              ]
+            },
+            {
+              "xy": [
+                577,
+                457
+              ],
+              "left": [
+                110,
+                110,
+                85
+              ],
+              "right": [
+                118,
+                115,
+                99
+              ]
+            },
+            {
+              "xy": [
+                600,
+                467
+              ],
+              "left": [
+                78,
+                86,
+                25
+              ],
+              "right": [
+                96,
+                99,
+                60
+              ]
+            },
+            {
+              "xy": [
+                684,
+                506
+              ],
+              "left": [
+                111,
+                109,
+                86
+              ],
+              "right": [
+                123,
+                119,
+                103
+              ]
+            },
+            {
+              "xy": [
+                832,
+                582
+              ],
+              "left": [
+                88,
+                89,
+                59
+              ],
+              "right": [
+                89,
+                87,
+                69
+              ]
+            },
+            {
+              "xy": [
+                866,
+                602
+              ],
+              "left": [
+                98,
+                105,
+                59
+              ],
+              "right": [
+                112,
+                113,
+                85
+              ]
+            }
+          ],
+          "changed_pixels_outside_target": 7,
+          "bit_exact": false,
+          "changed_pixel_count": 7,
+          "total_pixels": 582256,
+          "changed_channel_values": 21,
+          "changed_channels_rgb": [
+            7,
+            7,
+            7
+          ],
+          "maximum_absolute_channel_delta": 40,
+          "bounding_box_xyxy_inclusive": [
+            21,
+            345,
+            866,
+            602
+          ],
+          "first_12_changed_xy": [
+            [
+              21,
+              345
+            ],
+            [
+              241,
+              365
+            ],
+            [
+              577,
+              457
+            ],
+            [
+              600,
+              467
+            ],
+            [
+              684,
+              506
+            ],
+            [
+              832,
+              582
+            ],
+            [
+              866,
+              602
+            ]
+          ],
+          "changed_pixel_counts_grid_4x4_top_left_to_bottom_right": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              3,
+              2
+            ]
+          ],
+          "changed_mask_is_not_a_shadow_or_lane_semantic_segmentation": true
+        },
+        {
+          "step": 3,
+          "camera": "wide",
+          "target_rgb": null,
+          "changed_rgb_sample": [],
+          "changed_pixels_outside_target": 0,
+          "bit_exact": true,
+          "changed_pixel_count": 0,
+          "total_pixels": 582256,
+          "changed_channel_values": 0,
+          "changed_channels_rgb": [
+            0,
+            0,
+            0
+          ],
+          "maximum_absolute_channel_delta": 0,
+          "bounding_box_xyxy_inclusive": null,
+          "first_12_changed_xy": [],
+          "changed_pixel_counts_grid_4x4_top_left_to_bottom_right": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "changed_mask_is_not_a_shadow_or_lane_semantic_segmentation": true
+        },
+        {
+          "step": 4,
+          "camera": "road",
+          "target_rgb": null,
+          "changed_rgb_sample": [
+            {
+              "xy": [
+                84,
+                350
+              ],
+              "left": [
+                173,
+                169,
+                156
+              ],
+              "right": [
+                180,
+                175,
+                169
+              ]
+            },
+            {
+              "xy": [
+                704,
+                524
+              ],
+              "left": [
+                100,
+                102,
+                68
+              ],
+              "right": [
+                113,
+                113,
+                92
+              ]
+            },
+            {
+              "xy": [
+                768,
+                557
+              ],
+              "left": [
+                92,
+                94,
+                57
+              ],
+              "right": [
+                103,
+                102,
+                77
+              ]
+            }
+          ],
+          "changed_pixels_outside_target": 3,
+          "bit_exact": false,
+          "changed_pixel_count": 3,
+          "total_pixels": 582256,
+          "changed_channel_values": 9,
+          "changed_channels_rgb": [
+            3,
+            3,
+            3
+          ],
+          "maximum_absolute_channel_delta": 24,
+          "bounding_box_xyxy_inclusive": [
+            84,
+            350,
+            768,
+            557
+          ],
+          "first_12_changed_xy": [
+            [
+              84,
+              350
+            ],
+            [
+              704,
+              524
+            ],
+            [
+              768,
+              557
+            ]
+          ],
+          "changed_pixel_counts_grid_4x4_top_left_to_bottom_right": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              1
+            ]
+          ],
+          "changed_mask_is_not_a_shadow_or_lane_semantic_segmentation": true
+        },
+        {
+          "step": 4,
+          "camera": "wide",
+          "target_rgb": null,
+          "changed_rgb_sample": [],
+          "changed_pixels_outside_target": 0,
+          "bit_exact": true,
+          "changed_pixel_count": 0,
+          "total_pixels": 582256,
+          "changed_channel_values": 0,
+          "changed_channels_rgb": [
+            0,
+            0,
+            0
+          ],
+          "maximum_absolute_channel_delta": 0,
+          "bounding_box_xyxy_inclusive": null,
+          "first_12_changed_xy": [],
+          "changed_pixel_counts_grid_4x4_top_left_to_bottom_right": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "changed_mask_is_not_a_shadow_or_lane_semantic_segmentation": true
+        },
+        {
+          "step": 5,
+          "camera": "road",
+          "target_rgb": null,
+          "changed_rgb_sample": [
+            {
+              "xy": [
+                343,
+                390
+              ],
+              "left": [
+                152,
+                153,
+                111
+              ],
+              "right": [
+                162,
+                160,
+                135
+              ]
+            },
+            {
+              "xy": [
+                476,
+                430
+              ],
+              "left": [
+                84,
+                87,
+                34
+              ],
+              "right": [
+                100,
+                101,
+                69
+              ]
+            }
+          ],
+          "changed_pixels_outside_target": 2,
+          "bit_exact": false,
+          "changed_pixel_count": 2,
+          "total_pixels": 582256,
+          "changed_channel_values": 6,
+          "changed_channels_rgb": [
+            2,
+            2,
+            2
+          ],
+          "maximum_absolute_channel_delta": 35,
+          "bounding_box_xyxy_inclusive": [
+            343,
+            390,
+            476,
+            430
+          ],
+          "first_12_changed_xy": [
+            [
+              343,
+              390
+            ],
+            [
+              476,
+              430
+            ]
+          ],
+          "changed_pixel_counts_grid_4x4_top_left_to_bottom_right": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "changed_mask_is_not_a_shadow_or_lane_semantic_segmentation": true
+        },
+        {
+          "step": 5,
+          "camera": "wide",
+          "target_rgb": null,
+          "changed_rgb_sample": [],
+          "changed_pixels_outside_target": 0,
+          "bit_exact": true,
+          "changed_pixel_count": 0,
+          "total_pixels": 582256,
+          "changed_channel_values": 0,
+          "changed_channels_rgb": [
+            0,
+            0,
+            0
+          ],
+          "maximum_absolute_channel_delta": 0,
+          "bounding_box_xyxy_inclusive": null,
+          "first_12_changed_xy": [],
+          "changed_pixel_counts_grid_4x4_top_left_to_bottom_right": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "changed_mask_is_not_a_shadow_or_lane_semantic_segmentation": true
+        },
+        {
+          "step": 6,
+          "camera": "road",
+          "target_rgb": null,
+          "changed_rgb_sample": [
+            {
+              "xy": [
+                657,
+                515
+              ],
+              "left": [
+                129,
+                127,
+                114
+              ],
+              "right": [
+                138,
+                136,
+                130
+              ]
+            },
+            {
+              "xy": [
+                660,
+                517
+              ],
+              "left": [
+                113,
+                113,
+                90
+              ],
+              "right": [
+                124,
+                122,
+                107
+              ]
+            },
+            {
+              "xy": [
+                679,
+                527
+              ],
+              "left": [
+                124,
+                122,
+                108
+              ],
+              "right": [
+                134,
+                130,
+                122
+              ]
+            },
+            {
+              "xy": [
+                682,
+                529
+              ],
+              "left": [
+                117,
+                117,
+                97
+              ],
+              "right": [
+                128,
+                127,
+                115
+              ]
+            }
+          ],
+          "changed_pixels_outside_target": 4,
+          "bit_exact": false,
+          "changed_pixel_count": 4,
+          "total_pixels": 582256,
+          "changed_channel_values": 12,
+          "changed_channels_rgb": [
+            4,
+            4,
+            4
+          ],
+          "maximum_absolute_channel_delta": 18,
+          "bounding_box_xyxy_inclusive": [
+            657,
+            515,
+            682,
+            529
+          ],
+          "first_12_changed_xy": [
+            [
+              657,
+              515
+            ],
+            [
+              660,
+              517
+            ],
+            [
+              679,
+              527
+            ],
+            [
+              682,
+              529
+            ]
+          ],
+          "changed_pixel_counts_grid_4x4_top_left_to_bottom_right": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              4,
+              0
+            ]
+          ],
+          "changed_mask_is_not_a_shadow_or_lane_semantic_segmentation": true
+        },
+        {
+          "step": 6,
+          "camera": "wide",
+          "target_rgb": null,
+          "changed_rgb_sample": [
+            {
+              "xy": [
+                656,
+                429
+              ],
+              "left": [
+                80,
+                82,
+                18
+              ],
+              "right": [
+                83,
+                83,
+                39
+              ]
+            }
+          ],
+          "changed_pixels_outside_target": 1,
+          "bit_exact": false,
+          "changed_pixel_count": 1,
+          "total_pixels": 582256,
+          "changed_channel_values": 3,
+          "changed_channels_rgb": [
+            1,
+            1,
+            1
+          ],
+          "maximum_absolute_channel_delta": 21,
+          "bounding_box_xyxy_inclusive": [
+            656,
+            429,
+            656,
+            429
+          ],
+          "first_12_changed_xy": [
+            [
+              656,
+              429
+            ]
+          ],
+          "changed_pixel_counts_grid_4x4_top_left_to_bottom_right": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "changed_mask_is_not_a_shadow_or_lane_semantic_segmentation": true
+        },
+        {
+          "step": 7,
+          "camera": "road",
+          "target_rgb": [
+            [
+              136,
+              126,
+              70
+            ],
+            [
+              136,
+              126,
+              70
+            ]
+          ],
+          "changed_rgb_sample": [
+            {
+              "xy": [
+                196,
+                368
+              ],
+              "left": [
+                151,
+                154,
+                115
+              ],
+              "right": [
+                162,
+                162,
+                141
+              ]
+            },
+            {
+              "xy": [
+                611,
+                501
+              ],
+              "left": [
+                113,
+                112,
+                87
+              ],
+              "right": [
+                124,
+                121,
+                106
+              ]
+            },
+            {
+              "xy": [
+                737,
+                569
+              ],
+              "left": [
+                91,
+                95,
+                40
+              ],
+              "right": [
+                101,
+                102,
+                66
+              ]
+            }
+          ],
+          "changed_pixels_outside_target": 3,
+          "bit_exact": false,
+          "changed_pixel_count": 3,
+          "total_pixels": 582256,
+          "changed_channel_values": 9,
+          "changed_channels_rgb": [
+            3,
+            3,
+            3
+          ],
+          "maximum_absolute_channel_delta": 26,
+          "bounding_box_xyxy_inclusive": [
+            196,
+            368,
+            737,
+            569
+          ],
+          "first_12_changed_xy": [
+            [
+              196,
+              368
+            ],
+            [
+              611,
+              501
+            ],
+            [
+              737,
+              569
+            ]
+          ],
+          "changed_pixel_counts_grid_4x4_top_left_to_bottom_right": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              1
+            ]
+          ],
+          "changed_mask_is_not_a_shadow_or_lane_semantic_segmentation": true
+        },
+        {
+          "step": 7,
+          "camera": "wide",
+          "target_rgb": null,
+          "changed_rgb_sample": [
+            {
+              "xy": [
+                63,
+                337
+              ],
+              "left": [
+                199,
+                187,
+                0
+              ],
+              "right": [
+                190,
+                178,
+                51
+              ]
+            },
+            {
+              "xy": [
+                604,
+                399
+              ],
+              "left": [
+                99,
+                101,
+                60
+              ],
+              "right": [
+                111,
+                110,
+                84
+              ]
+            }
+          ],
+          "changed_pixels_outside_target": 2,
+          "bit_exact": false,
+          "changed_pixel_count": 2,
+          "total_pixels": 582256,
+          "changed_channel_values": 6,
+          "changed_channels_rgb": [
+            2,
+            2,
+            2
+          ],
+          "maximum_absolute_channel_delta": 51,
+          "bounding_box_xyxy_inclusive": [
+            63,
+            337,
+            604,
+            399
+          ],
+          "first_12_changed_xy": [
+            [
+              63,
+              337
+            ],
+            [
+              604,
+              399
+            ]
+          ],
+          "changed_pixel_counts_grid_4x4_top_left_to_bottom_right": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "changed_mask_is_not_a_shadow_or_lane_semantic_segmentation": true
+        }
+      ],
+      "exact_images": 5,
+      "changed_pixels_outside_target": 24
+    },
+    {
+      "left": "candidate-off-1",
+      "right": "off-1",
+      "within_arm": false,
+      "images": [
+        {
+          "step": 1,
+          "camera": "road",
+          "target_rgb": null,
+          "changed_rgb_sample": [
+            {
+              "xy": [
+                254,
+                363
+              ],
+              "left": [
+                196,
+                185,
+                91
+              ],
+              "right": [
+                192,
+                183,
+                130
+              ]
+            }
+          ],
+          "changed_pixels_outside_target": 1,
+          "bit_exact": false,
+          "changed_pixel_count": 1,
+          "total_pixels": 582256,
+          "changed_channel_values": 3,
+          "changed_channels_rgb": [
+            1,
+            1,
+            1
+          ],
+          "maximum_absolute_channel_delta": 39,
+          "bounding_box_xyxy_inclusive": [
+            254,
+            363,
+            254,
+            363
+          ],
+          "first_12_changed_xy": [
+            [
+              254,
+              363
+            ]
+          ],
+          "changed_pixel_counts_grid_4x4_top_left_to_bottom_right": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "changed_mask_is_not_a_shadow_or_lane_semantic_segmentation": true
+        },
+        {
+          "step": 1,
+          "camera": "wide",
+          "target_rgb": null,
+          "changed_rgb_sample": [
+            {
+              "xy": [
+                544,
+                352
+              ],
+              "left": [
+                83,
+                90,
+                26
+              ],
+              "right": [
+                97,
+                100,
+                61
+              ]
+            }
+          ],
+          "changed_pixels_outside_target": 1,
+          "bit_exact": false,
+          "changed_pixel_count": 1,
+          "total_pixels": 582256,
+          "changed_channel_values": 3,
+          "changed_channels_rgb": [
+            1,
+            1,
+            1
+          ],
+          "maximum_absolute_channel_delta": 35,
+          "bounding_box_xyxy_inclusive": [
+            544,
+            352,
+            544,
+            352
+          ],
+          "first_12_changed_xy": [
+            [
+              544,
+              352
+            ]
+          ],
+          "changed_pixel_counts_grid_4x4_top_left_to_bottom_right": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "changed_mask_is_not_a_shadow_or_lane_semantic_segmentation": true
+        },
+        {
+          "step": 2,
+          "camera": "road",
+          "target_rgb": null,
+          "changed_rgb_sample": [],
+          "changed_pixels_outside_target": 0,
+          "bit_exact": true,
+          "changed_pixel_count": 0,
+          "total_pixels": 582256,
+          "changed_channel_values": 0,
+          "changed_channels_rgb": [
+            0,
+            0,
+            0
+          ],
+          "maximum_absolute_channel_delta": 0,
+          "bounding_box_xyxy_inclusive": null,
+          "first_12_changed_xy": [],
+          "changed_pixel_counts_grid_4x4_top_left_to_bottom_right": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "changed_mask_is_not_a_shadow_or_lane_semantic_segmentation": true
+        },
+        {
+          "step": 2,
+          "camera": "wide",
+          "target_rgb": null,
+          "changed_rgb_sample": [],
+          "changed_pixels_outside_target": 0,
+          "bit_exact": true,
+          "changed_pixel_count": 0,
+          "total_pixels": 582256,
+          "changed_channel_values": 0,
+          "changed_channels_rgb": [
+            0,
+            0,
+            0
+          ],
+          "maximum_absolute_channel_delta": 0,
+          "bounding_box_xyxy_inclusive": null,
+          "first_12_changed_xy": [],
+          "changed_pixel_counts_grid_4x4_top_left_to_bottom_right": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "changed_mask_is_not_a_shadow_or_lane_semantic_segmentation": true
+        },
+        {
+          "step": 3,
+          "camera": "road",
+          "target_rgb": null,
+          "changed_rgb_sample": [
+            {
+              "xy": [
+                21,
+                345
+              ],
+              "left": [
+                194,
+                183,
+                88
+              ],
+              "right": [
+                189,
+                180,
+                128
+              ]
+            },
+            {
+              "xy": [
+                241,
+                365
+              ],
+              "left": [
+                172,
+                169,
+                156
+              ],
+              "right": [
+                180,
+                175,
+                169
+              ]
+            },
+            {
+              "xy": [
+                577,
+                457
+              ],
+              "left": [
+                110,
+                110,
+                85
+              ],
+              "right": [
+                118,
+                115,
+                99
+              ]
+            },
+            {
+              "xy": [
+                600,
+                467
+              ],
+              "left": [
+                78,
+                86,
+                25
+              ],
+              "right": [
+                96,
+                99,
+                60
+              ]
+            },
+            {
+              "xy": [
+                684,
+                506
+              ],
+              "left": [
+                111,
+                109,
+                86
+              ],
+              "right": [
+                123,
+                119,
+                103
+              ]
+            },
+            {
+              "xy": [
+                832,
+                582
+              ],
+              "left": [
+                88,
+                89,
+                59
+              ],
+              "right": [
+                89,
+                87,
+                69
+              ]
+            },
+            {
+              "xy": [
+                866,
+                602
+              ],
+              "left": [
+                98,
+                105,
+                59
+              ],
+              "right": [
+                112,
+                113,
+                85
+              ]
+            }
+          ],
+          "changed_pixels_outside_target": 7,
+          "bit_exact": false,
+          "changed_pixel_count": 7,
+          "total_pixels": 582256,
+          "changed_channel_values": 21,
+          "changed_channels_rgb": [
+            7,
+            7,
+            7
+          ],
+          "maximum_absolute_channel_delta": 40,
+          "bounding_box_xyxy_inclusive": [
+            21,
+            345,
+            866,
+            602
+          ],
+          "first_12_changed_xy": [
+            [
+              21,
+              345
+            ],
+            [
+              241,
+              365
+            ],
+            [
+              577,
+              457
+            ],
+            [
+              600,
+              467
+            ],
+            [
+              684,
+              506
+            ],
+            [
+              832,
+              582
+            ],
+            [
+              866,
+              602
+            ]
+          ],
+          "changed_pixel_counts_grid_4x4_top_left_to_bottom_right": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              3,
+              2
+            ]
+          ],
+          "changed_mask_is_not_a_shadow_or_lane_semantic_segmentation": true
+        },
+        {
+          "step": 3,
+          "camera": "wide",
+          "target_rgb": null,
+          "changed_rgb_sample": [],
+          "changed_pixels_outside_target": 0,
+          "bit_exact": true,
+          "changed_pixel_count": 0,
+          "total_pixels": 582256,
+          "changed_channel_values": 0,
+          "changed_channels_rgb": [
+            0,
+            0,
+            0
+          ],
+          "maximum_absolute_channel_delta": 0,
+          "bounding_box_xyxy_inclusive": null,
+          "first_12_changed_xy": [],
+          "changed_pixel_counts_grid_4x4_top_left_to_bottom_right": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "changed_mask_is_not_a_shadow_or_lane_semantic_segmentation": true
+        },
+        {
+          "step": 4,
+          "camera": "road",
+          "target_rgb": null,
+          "changed_rgb_sample": [
+            {
+              "xy": [
+                84,
+                350
+              ],
+              "left": [
+                173,
+                169,
+                156
+              ],
+              "right": [
+                180,
+                175,
+                169
+              ]
+            },
+            {
+              "xy": [
+                704,
+                524
+              ],
+              "left": [
+                100,
+                102,
+                68
+              ],
+              "right": [
+                113,
+                113,
+                92
+              ]
+            },
+            {
+              "xy": [
+                768,
+                557
+              ],
+              "left": [
+                92,
+                94,
+                57
+              ],
+              "right": [
+                103,
+                102,
+                77
+              ]
+            }
+          ],
+          "changed_pixels_outside_target": 3,
+          "bit_exact": false,
+          "changed_pixel_count": 3,
+          "total_pixels": 582256,
+          "changed_channel_values": 9,
+          "changed_channels_rgb": [
+            3,
+            3,
+            3
+          ],
+          "maximum_absolute_channel_delta": 24,
+          "bounding_box_xyxy_inclusive": [
+            84,
+            350,
+            768,
+            557
+          ],
+          "first_12_changed_xy": [
+            [
+              84,
+              350
+            ],
+            [
+              704,
+              524
+            ],
+            [
+              768,
+              557
+            ]
+          ],
+          "changed_pixel_counts_grid_4x4_top_left_to_bottom_right": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              1
+            ]
+          ],
+          "changed_mask_is_not_a_shadow_or_lane_semantic_segmentation": true
+        },
+        {
+          "step": 4,
+          "camera": "wide",
+          "target_rgb": null,
+          "changed_rgb_sample": [],
+          "changed_pixels_outside_target": 0,
+          "bit_exact": true,
+          "changed_pixel_count": 0,
+          "total_pixels": 582256,
+          "changed_channel_values": 0,
+          "changed_channels_rgb": [
+            0,
+            0,
+            0
+          ],
+          "maximum_absolute_channel_delta": 0,
+          "bounding_box_xyxy_inclusive": null,
+          "first_12_changed_xy": [],
+          "changed_pixel_counts_grid_4x4_top_left_to_bottom_right": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "changed_mask_is_not_a_shadow_or_lane_semantic_segmentation": true
+        },
+        {
+          "step": 5,
+          "camera": "road",
+          "target_rgb": null,
+          "changed_rgb_sample": [
+            {
+              "xy": [
+                343,
+                390
+              ],
+              "left": [
+                152,
+                153,
+                111
+              ],
+              "right": [
+                162,
+                160,
+                135
+              ]
+            },
+            {
+              "xy": [
+                476,
+                430
+              ],
+              "left": [
+                84,
+                87,
+                34
+              ],
+              "right": [
+                100,
+                101,
+                69
+              ]
+            }
+          ],
+          "changed_pixels_outside_target": 2,
+          "bit_exact": false,
+          "changed_pixel_count": 2,
+          "total_pixels": 582256,
+          "changed_channel_values": 6,
+          "changed_channels_rgb": [
+            2,
+            2,
+            2
+          ],
+          "maximum_absolute_channel_delta": 35,
+          "bounding_box_xyxy_inclusive": [
+            343,
+            390,
+            476,
+            430
+          ],
+          "first_12_changed_xy": [
+            [
+              343,
+              390
+            ],
+            [
+              476,
+              430
+            ]
+          ],
+          "changed_pixel_counts_grid_4x4_top_left_to_bottom_right": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "changed_mask_is_not_a_shadow_or_lane_semantic_segmentation": true
+        },
+        {
+          "step": 5,
+          "camera": "wide",
+          "target_rgb": null,
+          "changed_rgb_sample": [],
+          "changed_pixels_outside_target": 0,
+          "bit_exact": true,
+          "changed_pixel_count": 0,
+          "total_pixels": 582256,
+          "changed_channel_values": 0,
+          "changed_channels_rgb": [
+            0,
+            0,
+            0
+          ],
+          "maximum_absolute_channel_delta": 0,
+          "bounding_box_xyxy_inclusive": null,
+          "first_12_changed_xy": [],
+          "changed_pixel_counts_grid_4x4_top_left_to_bottom_right": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "changed_mask_is_not_a_shadow_or_lane_semantic_segmentation": true
+        },
+        {
+          "step": 6,
+          "camera": "road",
+          "target_rgb": null,
+          "changed_rgb_sample": [
+            {
+              "xy": [
+                657,
+                515
+              ],
+              "left": [
+                129,
+                127,
+                114
+              ],
+              "right": [
+                138,
+                136,
+                130
+              ]
+            },
+            {
+              "xy": [
+                660,
+                517
+              ],
+              "left": [
+                113,
+                113,
+                90
+              ],
+              "right": [
+                124,
+                122,
+                107
+              ]
+            },
+            {
+              "xy": [
+                679,
+                527
+              ],
+              "left": [
+                124,
+                122,
+                108
+              ],
+              "right": [
+                134,
+                130,
+                122
+              ]
+            },
+            {
+              "xy": [
+                682,
+                529
+              ],
+              "left": [
+                117,
+                117,
+                97
+              ],
+              "right": [
+                128,
+                127,
+                115
+              ]
+            }
+          ],
+          "changed_pixels_outside_target": 4,
+          "bit_exact": false,
+          "changed_pixel_count": 4,
+          "total_pixels": 582256,
+          "changed_channel_values": 12,
+          "changed_channels_rgb": [
+            4,
+            4,
+            4
+          ],
+          "maximum_absolute_channel_delta": 18,
+          "bounding_box_xyxy_inclusive": [
+            657,
+            515,
+            682,
+            529
+          ],
+          "first_12_changed_xy": [
+            [
+              657,
+              515
+            ],
+            [
+              660,
+              517
+            ],
+            [
+              679,
+              527
+            ],
+            [
+              682,
+              529
+            ]
+          ],
+          "changed_pixel_counts_grid_4x4_top_left_to_bottom_right": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              4,
+              0
+            ]
+          ],
+          "changed_mask_is_not_a_shadow_or_lane_semantic_segmentation": true
+        },
+        {
+          "step": 6,
+          "camera": "wide",
+          "target_rgb": null,
+          "changed_rgb_sample": [
+            {
+              "xy": [
+                656,
+                429
+              ],
+              "left": [
+                80,
+                82,
+                18
+              ],
+              "right": [
+                83,
+                83,
+                39
+              ]
+            }
+          ],
+          "changed_pixels_outside_target": 1,
+          "bit_exact": false,
+          "changed_pixel_count": 1,
+          "total_pixels": 582256,
+          "changed_channel_values": 3,
+          "changed_channels_rgb": [
+            1,
+            1,
+            1
+          ],
+          "maximum_absolute_channel_delta": 21,
+          "bounding_box_xyxy_inclusive": [
+            656,
+            429,
+            656,
+            429
+          ],
+          "first_12_changed_xy": [
+            [
+              656,
+              429
+            ]
+          ],
+          "changed_pixel_counts_grid_4x4_top_left_to_bottom_right": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "changed_mask_is_not_a_shadow_or_lane_semantic_segmentation": true
+        },
+        {
+          "step": 7,
+          "camera": "road",
+          "target_rgb": [
+            [
+              136,
+              126,
+              70
+            ],
+            [
+              136,
+              126,
+              70
+            ]
+          ],
+          "changed_rgb_sample": [
+            {
+              "xy": [
+                196,
+                368
+              ],
+              "left": [
+                151,
+                154,
+                115
+              ],
+              "right": [
+                162,
+                162,
+                141
+              ]
+            },
+            {
+              "xy": [
+                611,
+                501
+              ],
+              "left": [
+                113,
+                112,
+                87
+              ],
+              "right": [
+                124,
+                121,
+                106
+              ]
+            },
+            {
+              "xy": [
+                737,
+                569
+              ],
+              "left": [
+                91,
+                95,
+                40
+              ],
+              "right": [
+                101,
+                102,
+                66
+              ]
+            }
+          ],
+          "changed_pixels_outside_target": 3,
+          "bit_exact": false,
+          "changed_pixel_count": 3,
+          "total_pixels": 582256,
+          "changed_channel_values": 9,
+          "changed_channels_rgb": [
+            3,
+            3,
+            3
+          ],
+          "maximum_absolute_channel_delta": 26,
+          "bounding_box_xyxy_inclusive": [
+            196,
+            368,
+            737,
+            569
+          ],
+          "first_12_changed_xy": [
+            [
+              196,
+              368
+            ],
+            [
+              611,
+              501
+            ],
+            [
+              737,
+              569
+            ]
+          ],
+          "changed_pixel_counts_grid_4x4_top_left_to_bottom_right": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              1
+            ]
+          ],
+          "changed_mask_is_not_a_shadow_or_lane_semantic_segmentation": true
+        },
+        {
+          "step": 7,
+          "camera": "wide",
+          "target_rgb": null,
+          "changed_rgb_sample": [
+            {
+              "xy": [
+                63,
+                337
+              ],
+              "left": [
+                199,
+                187,
+                0
+              ],
+              "right": [
+                190,
+                178,
+                51
+              ]
+            },
+            {
+              "xy": [
+                604,
+                399
+              ],
+              "left": [
+                99,
+                101,
+                60
+              ],
+              "right": [
+                111,
+                110,
+                84
+              ]
+            }
+          ],
+          "changed_pixels_outside_target": 2,
+          "bit_exact": false,
+          "changed_pixel_count": 2,
+          "total_pixels": 582256,
+          "changed_channel_values": 6,
+          "changed_channels_rgb": [
+            2,
+            2,
+            2
+          ],
+          "maximum_absolute_channel_delta": 51,
+          "bounding_box_xyxy_inclusive": [
+            63,
+            337,
+            604,
+            399
+          ],
+          "first_12_changed_xy": [
+            [
+              63,
+              337
+            ],
+            [
+              604,
+              399
+            ]
+          ],
+          "changed_pixel_counts_grid_4x4_top_left_to_bottom_right": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "changed_mask_is_not_a_shadow_or_lane_semantic_segmentation": true
+        }
+      ],
+      "exact_images": 5,
+      "changed_pixels_outside_target": 24
+    }
+  ],
+  "reconstructed_inputs": {
+    "scope": "offline_conversion_with_retained_probe_intrinsics",
+    "actual_onnx_feed_observed": false,
+    "libraries": {
+      "numpy": "2.4.6",
+      "opencv": "5.0.0"
+    },
+    "lens_receipt_sha256": "f03af27fd116769621ce1b6ffb1fc9286c8dd08a8085c8db719372189eac2add",
+    "comparisons": [
+      {
+        "left": "off-0",
+        "right": "candidate-off-0",
+        "steps": [
+          {
+            "step": 1,
+            "canvas_exact": {
+              "road": false,
+              "wide": false
+            },
+            "tensor_sha256": [
+              "00d53bed22dc6aace92d420f9ff1d78233379316e99fcf2fa9781df56bca609d",
+              "67f711b0816dd3d2b03c6907d8ac1741c433a2da7834c2cc8f98bfad6b1eeede"
+            ],
+            "changed_tensor_elements": 14,
+            "changed_tensor_elements_by_camera": {
+              "road": 0,
+              "wide": 14
+            },
+            "peak_tensor_element_delta": 9
+          },
+          {
+            "step": 2,
+            "canvas_exact": {
+              "road": true,
+              "wide": true
+            },
+            "tensor_sha256": [
+              "189fe0253d2310e45956913f2d953b355fbb8a6cc4fea3d98dc8cdf0c632fc8f",
+              "189fe0253d2310e45956913f2d953b355fbb8a6cc4fea3d98dc8cdf0c632fc8f"
+            ],
+            "changed_tensor_elements": 0,
+            "changed_tensor_elements_by_camera": {
+              "road": 0,
+              "wide": 0
+            },
+            "peak_tensor_element_delta": 0
+          },
+          {
+            "step": 3,
+            "canvas_exact": {
+              "road": false,
+              "wide": true
+            },
+            "tensor_sha256": [
+              "01928e3dd52581765b4bf84e1e7c33f5f8f6ae06ad0e1cf55dcb4a7686500e0a",
+              "dc0eef106b3dbcde2861a63df7c565f1e89402779bf5118dbdba640b22fc22a9"
+            ],
+            "changed_tensor_elements": 5,
+            "changed_tensor_elements_by_camera": {
+              "road": 5,
+              "wide": 0
+            },
+            "peak_tensor_element_delta": 12
+          },
+          {
+            "step": 4,
+            "canvas_exact": {
+              "road": false,
+              "wide": true
+            },
+            "tensor_sha256": [
+              "b366debb38b2b0d26af45b588e9a955fb924ed8d04436286e7fd095b2b8e634c",
+              "4fcb51f59233f4464f4b1f3299388b052d97274bd81bc3eb3b6c5b8799f23740"
+            ],
+            "changed_tensor_elements": 5,
+            "changed_tensor_elements_by_camera": {
+              "road": 5,
+              "wide": 0
+            },
+            "peak_tensor_element_delta": 3
+          },
+          {
+            "step": 5,
+            "canvas_exact": {
+              "road": false,
+              "wide": true
+            },
+            "tensor_sha256": [
+              "775d35f0ab9eec8e1c48c665c42e361cabdbb883ec098dc7138fcfd34412aa3d",
+              "1e83e0a3c89668716f2bb9f348f74b6a5495b61cd54b643597565d12397659aa"
+            ],
+            "changed_tensor_elements": 8,
+            "changed_tensor_elements_by_camera": {
+              "road": 8,
+              "wide": 0
+            },
+            "peak_tensor_element_delta": 4
+          },
+          {
+            "step": 6,
+            "canvas_exact": {
+              "road": false,
+              "wide": true
+            },
+            "tensor_sha256": [
+              "5725e868bc2cfde75e011da7f427a2381c8b8169320675382105c0645883ad32",
+              "5c4190cd165f6ed4ec00f0265a3011597258b43147e092e8572e5f3e24e1634c"
+            ],
+            "changed_tensor_elements": 9,
+            "changed_tensor_elements_by_camera": {
+              "road": 9,
+              "wide": 0
+            },
+            "peak_tensor_element_delta": 4
+          },
+          {
+            "step": 7,
+            "canvas_exact": {
+              "road": false,
+              "wide": true
+            },
+            "tensor_sha256": [
+              "5e5efb44be97707d199483855f6bd8d8dabfb01ffc56c39023cb133a5ac78661",
+              "49f80511bc52acf5df1e4894538795acfe1142acaa42bbde36bacc173f927bb1"
+            ],
+            "changed_tensor_elements": 5,
+            "changed_tensor_elements_by_camera": {
+              "road": 5,
+              "wide": 0
+            },
+            "peak_tensor_element_delta": 4
+          }
+        ]
+      },
+      {
+        "left": "off-0",
+        "right": "candidate-off-1",
+        "steps": [
+          {
+            "step": 1,
+            "canvas_exact": {
+              "road": false,
+              "wide": false
+            },
+            "tensor_sha256": [
+              "00d53bed22dc6aace92d420f9ff1d78233379316e99fcf2fa9781df56bca609d",
+              "67f711b0816dd3d2b03c6907d8ac1741c433a2da7834c2cc8f98bfad6b1eeede"
+            ],
+            "changed_tensor_elements": 14,
+            "changed_tensor_elements_by_camera": {
+              "road": 0,
+              "wide": 14
+            },
+            "peak_tensor_element_delta": 9
+          },
+          {
+            "step": 2,
+            "canvas_exact": {
+              "road": true,
+              "wide": true
+            },
+            "tensor_sha256": [
+              "189fe0253d2310e45956913f2d953b355fbb8a6cc4fea3d98dc8cdf0c632fc8f",
+              "189fe0253d2310e45956913f2d953b355fbb8a6cc4fea3d98dc8cdf0c632fc8f"
+            ],
+            "changed_tensor_elements": 0,
+            "changed_tensor_elements_by_camera": {
+              "road": 0,
+              "wide": 0
+            },
+            "peak_tensor_element_delta": 0
+          },
+          {
+            "step": 3,
+            "canvas_exact": {
+              "road": false,
+              "wide": true
+            },
+            "tensor_sha256": [
+              "01928e3dd52581765b4bf84e1e7c33f5f8f6ae06ad0e1cf55dcb4a7686500e0a",
+              "dc0eef106b3dbcde2861a63df7c565f1e89402779bf5118dbdba640b22fc22a9"
+            ],
+            "changed_tensor_elements": 5,
+            "changed_tensor_elements_by_camera": {
+              "road": 5,
+              "wide": 0
+            },
+            "peak_tensor_element_delta": 12
+          },
+          {
+            "step": 4,
+            "canvas_exact": {
+              "road": false,
+              "wide": true
+            },
+            "tensor_sha256": [
+              "b366debb38b2b0d26af45b588e9a955fb924ed8d04436286e7fd095b2b8e634c",
+              "4fcb51f59233f4464f4b1f3299388b052d97274bd81bc3eb3b6c5b8799f23740"
+            ],
+            "changed_tensor_elements": 5,
+            "changed_tensor_elements_by_camera": {
+              "road": 5,
+              "wide": 0
+            },
+            "peak_tensor_element_delta": 3
+          },
+          {
+            "step": 5,
+            "canvas_exact": {
+              "road": false,
+              "wide": true
+            },
+            "tensor_sha256": [
+              "775d35f0ab9eec8e1c48c665c42e361cabdbb883ec098dc7138fcfd34412aa3d",
+              "1e83e0a3c89668716f2bb9f348f74b6a5495b61cd54b643597565d12397659aa"
+            ],
+            "changed_tensor_elements": 8,
+            "changed_tensor_elements_by_camera": {
+              "road": 8,
+              "wide": 0
+            },
+            "peak_tensor_element_delta": 4
+          },
+          {
+            "step": 6,
+            "canvas_exact": {
+              "road": false,
+              "wide": true
+            },
+            "tensor_sha256": [
+              "5725e868bc2cfde75e011da7f427a2381c8b8169320675382105c0645883ad32",
+              "5c4190cd165f6ed4ec00f0265a3011597258b43147e092e8572e5f3e24e1634c"
+            ],
+            "changed_tensor_elements": 9,
+            "changed_tensor_elements_by_camera": {
+              "road": 9,
+              "wide": 0
+            },
+            "peak_tensor_element_delta": 4
+          },
+          {
+            "step": 7,
+            "canvas_exact": {
+              "road": false,
+              "wide": true
+            },
+            "tensor_sha256": [
+              "5e5efb44be97707d199483855f6bd8d8dabfb01ffc56c39023cb133a5ac78661",
+              "49f80511bc52acf5df1e4894538795acfe1142acaa42bbde36bacc173f927bb1"
+            ],
+            "changed_tensor_elements": 5,
+            "changed_tensor_elements_by_camera": {
+              "road": 5,
+              "wide": 0
+            },
+            "peak_tensor_element_delta": 4
+          }
+        ]
+      },
+      {
+        "left": "off-0",
+        "right": "off-1",
+        "steps": [
+          {
+            "step": 1,
+            "canvas_exact": {
+              "road": true,
+              "wide": true
+            },
+            "tensor_sha256": [
+              "00d53bed22dc6aace92d420f9ff1d78233379316e99fcf2fa9781df56bca609d",
+              "00d53bed22dc6aace92d420f9ff1d78233379316e99fcf2fa9781df56bca609d"
+            ],
+            "changed_tensor_elements": 0,
+            "changed_tensor_elements_by_camera": {
+              "road": 0,
+              "wide": 0
+            },
+            "peak_tensor_element_delta": 0
+          },
+          {
+            "step": 2,
+            "canvas_exact": {
+              "road": true,
+              "wide": true
+            },
+            "tensor_sha256": [
+              "189fe0253d2310e45956913f2d953b355fbb8a6cc4fea3d98dc8cdf0c632fc8f",
+              "189fe0253d2310e45956913f2d953b355fbb8a6cc4fea3d98dc8cdf0c632fc8f"
+            ],
+            "changed_tensor_elements": 0,
+            "changed_tensor_elements_by_camera": {
+              "road": 0,
+              "wide": 0
+            },
+            "peak_tensor_element_delta": 0
+          },
+          {
+            "step": 3,
+            "canvas_exact": {
+              "road": true,
+              "wide": true
+            },
+            "tensor_sha256": [
+              "01928e3dd52581765b4bf84e1e7c33f5f8f6ae06ad0e1cf55dcb4a7686500e0a",
+              "01928e3dd52581765b4bf84e1e7c33f5f8f6ae06ad0e1cf55dcb4a7686500e0a"
+            ],
+            "changed_tensor_elements": 0,
+            "changed_tensor_elements_by_camera": {
+              "road": 0,
+              "wide": 0
+            },
+            "peak_tensor_element_delta": 0
+          },
+          {
+            "step": 4,
+            "canvas_exact": {
+              "road": true,
+              "wide": true
+            },
+            "tensor_sha256": [
+              "b366debb38b2b0d26af45b588e9a955fb924ed8d04436286e7fd095b2b8e634c",
+              "b366debb38b2b0d26af45b588e9a955fb924ed8d04436286e7fd095b2b8e634c"
+            ],
+            "changed_tensor_elements": 0,
+            "changed_tensor_elements_by_camera": {
+              "road": 0,
+              "wide": 0
+            },
+            "peak_tensor_element_delta": 0
+          },
+          {
+            "step": 5,
+            "canvas_exact": {
+              "road": true,
+              "wide": true
+            },
+            "tensor_sha256": [
+              "775d35f0ab9eec8e1c48c665c42e361cabdbb883ec098dc7138fcfd34412aa3d",
+              "775d35f0ab9eec8e1c48c665c42e361cabdbb883ec098dc7138fcfd34412aa3d"
+            ],
+            "changed_tensor_elements": 0,
+            "changed_tensor_elements_by_camera": {
+              "road": 0,
+              "wide": 0
+            },
+            "peak_tensor_element_delta": 0
+          },
+          {
+            "step": 6,
+            "canvas_exact": {
+              "road": true,
+              "wide": true
+            },
+            "tensor_sha256": [
+              "5725e868bc2cfde75e011da7f427a2381c8b8169320675382105c0645883ad32",
+              "5725e868bc2cfde75e011da7f427a2381c8b8169320675382105c0645883ad32"
+            ],
+            "changed_tensor_elements": 0,
+            "changed_tensor_elements_by_camera": {
+              "road": 0,
+              "wide": 0
+            },
+            "peak_tensor_element_delta": 0
+          },
+          {
+            "step": 7,
+            "canvas_exact": {
+              "road": true,
+              "wide": true
+            },
+            "tensor_sha256": [
+              "5e5efb44be97707d199483855f6bd8d8dabfb01ffc56c39023cb133a5ac78661",
+              "5e5efb44be97707d199483855f6bd8d8dabfb01ffc56c39023cb133a5ac78661"
+            ],
+            "changed_tensor_elements": 0,
+            "changed_tensor_elements_by_camera": {
+              "road": 0,
+              "wide": 0
+            },
+            "peak_tensor_element_delta": 0
+          }
+        ]
+      },
+      {
+        "left": "candidate-off-0",
+        "right": "candidate-off-1",
+        "steps": [
+          {
+            "step": 1,
+            "canvas_exact": {
+              "road": true,
+              "wide": true
+            },
+            "tensor_sha256": [
+              "67f711b0816dd3d2b03c6907d8ac1741c433a2da7834c2cc8f98bfad6b1eeede",
+              "67f711b0816dd3d2b03c6907d8ac1741c433a2da7834c2cc8f98bfad6b1eeede"
+            ],
+            "changed_tensor_elements": 0,
+            "changed_tensor_elements_by_camera": {
+              "road": 0,
+              "wide": 0
+            },
+            "peak_tensor_element_delta": 0
+          },
+          {
+            "step": 2,
+            "canvas_exact": {
+              "road": true,
+              "wide": true
+            },
+            "tensor_sha256": [
+              "189fe0253d2310e45956913f2d953b355fbb8a6cc4fea3d98dc8cdf0c632fc8f",
+              "189fe0253d2310e45956913f2d953b355fbb8a6cc4fea3d98dc8cdf0c632fc8f"
+            ],
+            "changed_tensor_elements": 0,
+            "changed_tensor_elements_by_camera": {
+              "road": 0,
+              "wide": 0
+            },
+            "peak_tensor_element_delta": 0
+          },
+          {
+            "step": 3,
+            "canvas_exact": {
+              "road": true,
+              "wide": true
+            },
+            "tensor_sha256": [
+              "dc0eef106b3dbcde2861a63df7c565f1e89402779bf5118dbdba640b22fc22a9",
+              "dc0eef106b3dbcde2861a63df7c565f1e89402779bf5118dbdba640b22fc22a9"
+            ],
+            "changed_tensor_elements": 0,
+            "changed_tensor_elements_by_camera": {
+              "road": 0,
+              "wide": 0
+            },
+            "peak_tensor_element_delta": 0
+          },
+          {
+            "step": 4,
+            "canvas_exact": {
+              "road": true,
+              "wide": true
+            },
+            "tensor_sha256": [
+              "4fcb51f59233f4464f4b1f3299388b052d97274bd81bc3eb3b6c5b8799f23740",
+              "4fcb51f59233f4464f4b1f3299388b052d97274bd81bc3eb3b6c5b8799f23740"
+            ],
+            "changed_tensor_elements": 0,
+            "changed_tensor_elements_by_camera": {
+              "road": 0,
+              "wide": 0
+            },
+            "peak_tensor_element_delta": 0
+          },
+          {
+            "step": 5,
+            "canvas_exact": {
+              "road": true,
+              "wide": true
+            },
+            "tensor_sha256": [
+              "1e83e0a3c89668716f2bb9f348f74b6a5495b61cd54b643597565d12397659aa",
+              "1e83e0a3c89668716f2bb9f348f74b6a5495b61cd54b643597565d12397659aa"
+            ],
+            "changed_tensor_elements": 0,
+            "changed_tensor_elements_by_camera": {
+              "road": 0,
+              "wide": 0
+            },
+            "peak_tensor_element_delta": 0
+          },
+          {
+            "step": 6,
+            "canvas_exact": {
+              "road": true,
+              "wide": true
+            },
+            "tensor_sha256": [
+              "5c4190cd165f6ed4ec00f0265a3011597258b43147e092e8572e5f3e24e1634c",
+              "5c4190cd165f6ed4ec00f0265a3011597258b43147e092e8572e5f3e24e1634c"
+            ],
+            "changed_tensor_elements": 0,
+            "changed_tensor_elements_by_camera": {
+              "road": 0,
+              "wide": 0
+            },
+            "peak_tensor_element_delta": 0
+          },
+          {
+            "step": 7,
+            "canvas_exact": {
+              "road": true,
+              "wide": true
+            },
+            "tensor_sha256": [
+              "49f80511bc52acf5df1e4894538795acfe1142acaa42bbde36bacc173f927bb1",
+              "49f80511bc52acf5df1e4894538795acfe1142acaa42bbde36bacc173f927bb1"
+            ],
+            "changed_tensor_elements": 0,
+            "changed_tensor_elements_by_camera": {
+              "road": 0,
+              "wide": 0
+            },
+            "peak_tensor_element_delta": 0
+          }
+        ]
+      },
+      {
+        "left": "candidate-off-0",
+        "right": "off-1",
+        "steps": [
+          {
+            "step": 1,
+            "canvas_exact": {
+              "road": false,
+              "wide": false
+            },
+            "tensor_sha256": [
+              "67f711b0816dd3d2b03c6907d8ac1741c433a2da7834c2cc8f98bfad6b1eeede",
+              "00d53bed22dc6aace92d420f9ff1d78233379316e99fcf2fa9781df56bca609d"
+            ],
+            "changed_tensor_elements": 14,
+            "changed_tensor_elements_by_camera": {
+              "road": 0,
+              "wide": 14
+            },
+            "peak_tensor_element_delta": 9
+          },
+          {
+            "step": 2,
+            "canvas_exact": {
+              "road": true,
+              "wide": true
+            },
+            "tensor_sha256": [
+              "189fe0253d2310e45956913f2d953b355fbb8a6cc4fea3d98dc8cdf0c632fc8f",
+              "189fe0253d2310e45956913f2d953b355fbb8a6cc4fea3d98dc8cdf0c632fc8f"
+            ],
+            "changed_tensor_elements": 0,
+            "changed_tensor_elements_by_camera": {
+              "road": 0,
+              "wide": 0
+            },
+            "peak_tensor_element_delta": 0
+          },
+          {
+            "step": 3,
+            "canvas_exact": {
+              "road": false,
+              "wide": true
+            },
+            "tensor_sha256": [
+              "dc0eef106b3dbcde2861a63df7c565f1e89402779bf5118dbdba640b22fc22a9",
+              "01928e3dd52581765b4bf84e1e7c33f5f8f6ae06ad0e1cf55dcb4a7686500e0a"
+            ],
+            "changed_tensor_elements": 5,
+            "changed_tensor_elements_by_camera": {
+              "road": 5,
+              "wide": 0
+            },
+            "peak_tensor_element_delta": 12
+          },
+          {
+            "step": 4,
+            "canvas_exact": {
+              "road": false,
+              "wide": true
+            },
+            "tensor_sha256": [
+              "4fcb51f59233f4464f4b1f3299388b052d97274bd81bc3eb3b6c5b8799f23740",
+              "b366debb38b2b0d26af45b588e9a955fb924ed8d04436286e7fd095b2b8e634c"
+            ],
+            "changed_tensor_elements": 5,
+            "changed_tensor_elements_by_camera": {
+              "road": 5,
+              "wide": 0
+            },
+            "peak_tensor_element_delta": 3
+          },
+          {
+            "step": 5,
+            "canvas_exact": {
+              "road": false,
+              "wide": true
+            },
+            "tensor_sha256": [
+              "1e83e0a3c89668716f2bb9f348f74b6a5495b61cd54b643597565d12397659aa",
+              "775d35f0ab9eec8e1c48c665c42e361cabdbb883ec098dc7138fcfd34412aa3d"
+            ],
+            "changed_tensor_elements": 8,
+            "changed_tensor_elements_by_camera": {
+              "road": 8,
+              "wide": 0
+            },
+            "peak_tensor_element_delta": 4
+          },
+          {
+            "step": 6,
+            "canvas_exact": {
+              "road": false,
+              "wide": true
+            },
+            "tensor_sha256": [
+              "5c4190cd165f6ed4ec00f0265a3011597258b43147e092e8572e5f3e24e1634c",
+              "5725e868bc2cfde75e011da7f427a2381c8b8169320675382105c0645883ad32"
+            ],
+            "changed_tensor_elements": 9,
+            "changed_tensor_elements_by_camera": {
+              "road": 9,
+              "wide": 0
+            },
+            "peak_tensor_element_delta": 4
+          },
+          {
+            "step": 7,
+            "canvas_exact": {
+              "road": false,
+              "wide": true
+            },
+            "tensor_sha256": [
+              "49f80511bc52acf5df1e4894538795acfe1142acaa42bbde36bacc173f927bb1",
+              "5e5efb44be97707d199483855f6bd8d8dabfb01ffc56c39023cb133a5ac78661"
+            ],
+            "changed_tensor_elements": 5,
+            "changed_tensor_elements_by_camera": {
+              "road": 5,
+              "wide": 0
+            },
+            "peak_tensor_element_delta": 4
+          }
+        ]
+      },
+      {
+        "left": "candidate-off-1",
+        "right": "off-1",
+        "steps": [
+          {
+            "step": 1,
+            "canvas_exact": {
+              "road": false,
+              "wide": false
+            },
+            "tensor_sha256": [
+              "67f711b0816dd3d2b03c6907d8ac1741c433a2da7834c2cc8f98bfad6b1eeede",
+              "00d53bed22dc6aace92d420f9ff1d78233379316e99fcf2fa9781df56bca609d"
+            ],
+            "changed_tensor_elements": 14,
+            "changed_tensor_elements_by_camera": {
+              "road": 0,
+              "wide": 14
+            },
+            "peak_tensor_element_delta": 9
+          },
+          {
+            "step": 2,
+            "canvas_exact": {
+              "road": true,
+              "wide": true
+            },
+            "tensor_sha256": [
+              "189fe0253d2310e45956913f2d953b355fbb8a6cc4fea3d98dc8cdf0c632fc8f",
+              "189fe0253d2310e45956913f2d953b355fbb8a6cc4fea3d98dc8cdf0c632fc8f"
+            ],
+            "changed_tensor_elements": 0,
+            "changed_tensor_elements_by_camera": {
+              "road": 0,
+              "wide": 0
+            },
+            "peak_tensor_element_delta": 0
+          },
+          {
+            "step": 3,
+            "canvas_exact": {
+              "road": false,
+              "wide": true
+            },
+            "tensor_sha256": [
+              "dc0eef106b3dbcde2861a63df7c565f1e89402779bf5118dbdba640b22fc22a9",
+              "01928e3dd52581765b4bf84e1e7c33f5f8f6ae06ad0e1cf55dcb4a7686500e0a"
+            ],
+            "changed_tensor_elements": 5,
+            "changed_tensor_elements_by_camera": {
+              "road": 5,
+              "wide": 0
+            },
+            "peak_tensor_element_delta": 12
+          },
+          {
+            "step": 4,
+            "canvas_exact": {
+              "road": false,
+              "wide": true
+            },
+            "tensor_sha256": [
+              "4fcb51f59233f4464f4b1f3299388b052d97274bd81bc3eb3b6c5b8799f23740",
+              "b366debb38b2b0d26af45b588e9a955fb924ed8d04436286e7fd095b2b8e634c"
+            ],
+            "changed_tensor_elements": 5,
+            "changed_tensor_elements_by_camera": {
+              "road": 5,
+              "wide": 0
+            },
+            "peak_tensor_element_delta": 3
+          },
+          {
+            "step": 5,
+            "canvas_exact": {
+              "road": false,
+              "wide": true
+            },
+            "tensor_sha256": [
+              "1e83e0a3c89668716f2bb9f348f74b6a5495b61cd54b643597565d12397659aa",
+              "775d35f0ab9eec8e1c48c665c42e361cabdbb883ec098dc7138fcfd34412aa3d"
+            ],
+            "changed_tensor_elements": 8,
+            "changed_tensor_elements_by_camera": {
+              "road": 8,
+              "wide": 0
+            },
+            "peak_tensor_element_delta": 4
+          },
+          {
+            "step": 6,
+            "canvas_exact": {
+              "road": false,
+              "wide": true
+            },
+            "tensor_sha256": [
+              "5c4190cd165f6ed4ec00f0265a3011597258b43147e092e8572e5f3e24e1634c",
+              "5725e868bc2cfde75e011da7f427a2381c8b8169320675382105c0645883ad32"
+            ],
+            "changed_tensor_elements": 9,
+            "changed_tensor_elements_by_camera": {
+              "road": 9,
+              "wide": 0
+            },
+            "peak_tensor_element_delta": 4
+          },
+          {
+            "step": 7,
+            "canvas_exact": {
+              "road": false,
+              "wide": true
+            },
+            "tensor_sha256": [
+              "49f80511bc52acf5df1e4894538795acfe1142acaa42bbde36bacc173f927bb1",
+              "5e5efb44be97707d199483855f6bd8d8dabfb01ffc56c39023cb133a5ac78661"
+            ],
+            "changed_tensor_elements": 5,
+            "changed_tensor_elements_by_camera": {
+              "road": 5,
+              "wide": 0
+            },
+            "peak_tensor_element_delta": 4
+          }
+        ]
+      }
+    ]
+  }
+}

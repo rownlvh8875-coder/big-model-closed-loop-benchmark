@@ -1,0 +1,16 @@
+{
+  "question": "Does the admitted RGB terrain priority candidate change delivered RGB outside the previously identified Road pixel, for the same seven camera poses under llvmpipe?",
+  "scope": "new Cloud, frozen SDK3, one seed/scene, prescribed camera poses, no model",
+  "source_commit": "5821708355f4abfd97004f0c08231ad36c366c52",
+  "image": "sha256:b9d673de93f1857e4dfa5ed6a48330d568ef96fce7f3cc975f0c688877e6e26e",
+  "sdk_sha256": "27cd80fb1c06feaa7da8b5658cce918d1e3ab71c304a0c0ce42e30688ac008f3",
+  "reference_sha256": "93fc180b15fafb4c8904fa902583935be96e0bc92cacb53d401106946b5d17af",
+  "run_order": ["off-0", "candidate-off-0", "candidate-off-1", "off-1"],
+  "step": 7,
+  "camera": "road",
+  "target_xy": [596, 494],
+  "compare": "two within-arm and four between-arm comparisons over every complete RGB pair; altered target does not excuse any other difference",
+  "model_processes": 0,
+  "onnx_inferences": 0,
+  "max_seconds_per_container": 660
+}

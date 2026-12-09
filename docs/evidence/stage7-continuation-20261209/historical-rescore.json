@@ -1,0 +1,216 @@
+{
+  "sdk3_unmodified": {
+    "cases": [
+      {
+        "seed": 20261109,
+        "scenario": "s_curve_left_right",
+        "passed": true,
+        "first_diverging_step": null,
+        "first_boundary": null,
+        "first_differing_fields": [],
+        "counts": {
+          "source_road_rgb_sha256": 12,
+          "source_wide_rgb_sha256": 12,
+          "road_frame_sha256": 12,
+          "wide_frame_sha256": 12,
+          "new_img_sha256": 12,
+          "raw_action_sha256": 12,
+          "state_after_step_sha256": 12
+        },
+        "receipts": {
+          "docs/evidence/panda-sdk3-final-condition-04/actual04/bundle/models/seed-20261109/s_curve_left_right/pair/run-0/run.json": "28ee83406668384429bb5f8acc3bf93ab0e76fe5a02aa2cdf897cc64db0c6c26",
+          "docs/evidence/panda-sdk3-final-condition-04/actual04/bundle/models/seed-20261109/s_curve_left_right/pair/run-1/run.json": "90267ce332cebfd59cbcac8bcaae7db8c2a346d9558b91ec57171500773077cb"
+        }
+      },
+      {
+        "seed": 20261109,
+        "scenario": "s_curve_right_left",
+        "passed": true,
+        "first_diverging_step": null,
+        "first_boundary": null,
+        "first_differing_fields": [],
+        "counts": {
+          "source_road_rgb_sha256": 12,
+          "source_wide_rgb_sha256": 12,
+          "road_frame_sha256": 12,
+          "wide_frame_sha256": 12,
+          "new_img_sha256": 12,
+          "raw_action_sha256": 12,
+          "state_after_step_sha256": 12
+        },
+        "receipts": {
+          "docs/evidence/panda-sdk3-final-condition-04/actual04/bundle/models/seed-20261109/s_curve_right_left/pair/run-0/run.json": "5ea1a4ba793995a086dd785c55af868ef9f222e3bb0790bf9d768838e66aceec",
+          "docs/evidence/panda-sdk3-final-condition-04/actual04/bundle/models/seed-20261109/s_curve_right_left/pair/run-1/run.json": "d9f848feaff1d2f5e064dafe1df5ae09a7bed2db739b89b3a9f07d3d8b23990b"
+        }
+      },
+      {
+        "seed": 20261110,
+        "scenario": "s_curve_left_right",
+        "passed": false,
+        "first_diverging_step": 7,
+        "first_boundary": "NATIVE_964x604_RGB",
+        "first_differing_fields": [
+          "world_x_m",
+          "world_y_m",
+          "heading_rad",
+          "source_road_rgb_sha256",
+          "desired_curvature_1pm",
+          "desired_acceleration_mps2",
+          "road_frame_sha256",
+          "new_img_sha256",
+          "raw_model_action",
+          "raw_action_sha256",
+          "state_after_step_sha256"
+        ],
+        "counts": {
+          "source_road_rgb_sha256": 6,
+          "source_wide_rgb_sha256": 7,
+          "road_frame_sha256": 6,
+          "wide_frame_sha256": 7,
+          "new_img_sha256": 6,
+          "raw_action_sha256": 6,
+          "state_after_step_sha256": 6
+        },
+        "receipts": {
+          "docs/evidence/panda-sdk3-final-condition-04/actual04/bundle/models/seed-20261110/s_curve_left_right/pair/run-0/run.json": "142d1f899b2a1ce3f66f0f37f06acb88c4e76f8bd372e39818520281872fe758",
+          "docs/evidence/panda-sdk3-final-condition-04/actual04/bundle/models/seed-20261110/s_curve_left_right/pair/run-1/run.json": "1df28c10f64cd3491296a0e755a3c21bc6d9b2c79a57a69ea8d24bd30615629b"
+        }
+      },
+      {
+        "seed": 20261110,
+        "scenario": "s_curve_right_left",
+        "passed": true,
+        "first_diverging_step": null,
+        "first_boundary": null,
+        "first_differing_fields": [],
+        "counts": {
+          "source_road_rgb_sha256": 12,
+          "source_wide_rgb_sha256": 12,
+          "road_frame_sha256": 12,
+          "wide_frame_sha256": 12,
+          "new_img_sha256": 12,
+          "raw_action_sha256": 12,
+          "state_after_step_sha256": 12
+        },
+        "receipts": {
+          "docs/evidence/panda-sdk3-final-condition-04/actual04/bundle/models/seed-20261110/s_curve_right_left/pair/run-0/run.json": "dd2b0487fb4b20b2163526f20f3a810acca6a7923e3b179d66de8296f3bce547",
+          "docs/evidence/panda-sdk3-final-condition-04/actual04/bundle/models/seed-20261110/s_curve_right_left/pair/run-1/run.json": "49688a819e796de2e7441b514b192bf935b6acfa3c12d5f980c92393b4b28ac8"
+        }
+      }
+    ],
+    "strict_passed": 3,
+    "distinct_historical_processes": 8,
+    "historical_steps": 96,
+    "pair_step_denominator": 48,
+    "matching_steps": {
+      "source_road_rgb_sha256": 42,
+      "source_wide_rgb_sha256": 43,
+      "road_frame_sha256": 42,
+      "wide_frame_sha256": 43,
+      "new_img_sha256": 42,
+      "raw_action_sha256": 42,
+      "state_after_step_sha256": 42
+    }
+  },
+  "sdk3_terrain_priority": {
+    "cases": [
+      {
+        "seed": 20261109,
+        "scenario": "s_curve_left_right",
+        "passed": true,
+        "first_diverging_step": null,
+        "first_boundary": null,
+        "first_differing_fields": [],
+        "counts": {
+          "source_road_rgb_sha256": 12,
+          "source_wide_rgb_sha256": 12,
+          "road_frame_sha256": 12,
+          "wide_frame_sha256": 12,
+          "new_img_sha256": 12,
+          "raw_action_sha256": 12,
+          "state_after_step_sha256": 12
+        },
+        "receipts": {
+          "docs/evidence/sdk3-renderer-completion-01/official-model-cohort-01/20261109-s_curve_left_right/pair/run-0/run.json": "26f3a669130e5f1391ee7a3e1f9d859697d52ced5a9d4d501d20e7848902d86e",
+          "docs/evidence/sdk3-renderer-completion-01/official-model-cohort-01/20261109-s_curve_left_right/pair/run-1/run.json": "126e453696b309850442a1d532c1e896473f5c1670b4b3a0c92cbf266ad06dce"
+        }
+      },
+      {
+        "seed": 20261109,
+        "scenario": "s_curve_right_left",
+        "passed": true,
+        "first_diverging_step": null,
+        "first_boundary": null,
+        "first_differing_fields": [],
+        "counts": {
+          "source_road_rgb_sha256": 12,
+          "source_wide_rgb_sha256": 12,
+          "road_frame_sha256": 12,
+          "wide_frame_sha256": 12,
+          "new_img_sha256": 12,
+          "raw_action_sha256": 12,
+          "state_after_step_sha256": 12
+        },
+        "receipts": {
+          "docs/evidence/sdk3-renderer-completion-01/official-model-cohort-01/20261109-s_curve_right_left/pair/run-0/run.json": "8ece3653874a5efc5930758b68cf81a48809e46501510babd46ebe0010569ab9",
+          "docs/evidence/sdk3-renderer-completion-01/official-model-cohort-01/20261109-s_curve_right_left/pair/run-1/run.json": "d32edda6e035778ae4d774a07c801af5521aa30750e2a29538f2857402c86df7"
+        }
+      },
+      {
+        "seed": 20261110,
+        "scenario": "s_curve_left_right",
+        "passed": true,
+        "first_diverging_step": null,
+        "first_boundary": null,
+        "first_differing_fields": [],
+        "counts": {
+          "source_road_rgb_sha256": 12,
+          "source_wide_rgb_sha256": 12,
+          "road_frame_sha256": 12,
+          "wide_frame_sha256": 12,
+          "new_img_sha256": 12,
+          "raw_action_sha256": 12,
+          "state_after_step_sha256": 12
+        },
+        "receipts": {
+          "docs/evidence/sdk3-renderer-completion-01/official-model-cohort-01/20261110-s_curve_left_right/pair/run-0/run.json": "6ec672b2b389b07da8883bae186c03e7160c2195ad9dba32aefed33d0df3ece9",
+          "docs/evidence/sdk3-renderer-completion-01/official-model-cohort-01/20261110-s_curve_left_right/pair/run-1/run.json": "2d79596ab6125c0ccfec814116578180d2384ffdc75d4f5d56f7826fe5abc845"
+        }
+      },
+      {
+        "seed": 20261110,
+        "scenario": "s_curve_right_left",
+        "passed": true,
+        "first_diverging_step": null,
+        "first_boundary": null,
+        "first_differing_fields": [],
+        "counts": {
+          "source_road_rgb_sha256": 12,
+          "source_wide_rgb_sha256": 12,
+          "road_frame_sha256": 12,
+          "wide_frame_sha256": 12,
+          "new_img_sha256": 12,
+          "raw_action_sha256": 12,
+          "state_after_step_sha256": 12
+        },
+        "receipts": {
+          "docs/evidence/sdk3-renderer-completion-01/official-model-cohort-01/20261110-s_curve_right_left/pair/run-0/run.json": "728a7df34bab52270dbcfcf7c1091925d63b711bee38ef681f1592d2c1b2e4ce",
+          "docs/evidence/sdk3-renderer-completion-01/official-model-cohort-01/20261110-s_curve_right_left/pair/run-1/run.json": "038e31b9dd438db89606e2e1ae49b9d9750f0740fefcbb287162d55fb65f9f2e"
+        }
+      }
+    ],
+    "strict_passed": 4,
+    "distinct_historical_processes": 8,
+    "historical_steps": 96,
+    "pair_step_denominator": 48,
+    "matching_steps": {
+      "source_road_rgb_sha256": 48,
+      "source_wide_rgb_sha256": 48,
+      "road_frame_sha256": 48,
+      "wide_frame_sha256": 48,
+      "new_img_sha256": 48,
+      "raw_action_sha256": 48,
+      "state_after_step_sha256": 48
+    }
+  }
+}

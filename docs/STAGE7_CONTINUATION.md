@@ -1,5 +1,71 @@
 # Stage 7 continuation — verified results, renderer cause still open
 
+## 2026-12-09 KST · 원본과 후속 재현성 기록 대조
+
+시작 기준은 `main`과 연구 릴리스 `v1.0.0`의 `5821708355f4abfd97004f0c08231ad36c366c52`입니다. 이 문서 아래의 체크포인트는 당시 기록입니다.
+
+### PR #15와 Actions 원본 보존 범위
+
+PR #15는 검증한 최종 HEAD `f1dc88d476942de05f913cbc828a5fa5912e78a3`에서 기존 `main`에 `0c678facbf72c269c2453f472e64d8192b70d675`로 2026-11-11 KST에 병합됐습니다. 현재 API에서 최종 HEAD의 체크 9개 성공을 확인했습니다. 당시 병합 직전 기록에는 미해결 리뷰 없음과 원본 ZIP 검산이 남아 있습니다. 실행 `42927840424`의 HEAD는 그보다 앞선 `8a69c334dd6ca1dff20b13e5873368383c2b8da2`입니다. 네이티브 4개 작업과 독립 집계 1개가 성공했습니다. [PR #15 최종 검증](https://github.com/rownlvh8875-coder/big-model-closed-loop-benchmark/pull/15#issuecomment-6783307935) · [Actions 42927840424](https://github.com/rownlvh8875-coder/big-model-closed-loop-benchmark/actions/runs/42927840424)
+
+병합 전 ZIP 5개의 크기·SHA-256, 서로 다른 네이티브 프로세스 32개와 독립 집계의 일치를 확인했습니다. 현재 Actions API는 이 실행과 `42924910245`에 아티팩트 0개를 반환하고, 각 집계 아티팩트 `13816160190`과 `13813004995`의 ID 조회는 HTTP 404입니다. 그래서 이번에는 저장소에 보존된 집계·픽셀 기록과 GitHub 작업 상태를 대조했습니다. [당시 ZIP 10개 해시와 25개 변경 픽셀](STAGE7_RGB_SCHEDULER_FINDINGS.md)
+
+| 고정 자세 실험 42927840424 | 원본 Road / Wide RGB | 변환 Road / Wide RGB | I420 |
+| --- | --- | --- | --- |
+| 순차 촬영 · PSSM 원본 | 33/40 · 34/40 | 33/40 · 36/40 | 29/40 |
+| 두 카메라 묶음 촬영 · PSSM 원본 | 40/40 · 40/40 | 40/40 · 40/40 | 40/40 |
+| 순차 촬영 · PSSM 태스크 제거 | 40/40 · 40/40 | 40/40 · 40/40 | 40/40 |
+| 두 카메라 묶음 촬영 · PSSM 태스크 제거 | 40/40 · 40/40 | 40/40 · 40/40 | 40/40 |
+
+32개 프로세스는 고정 자세 렌더링 시험이며 ONNX 추론은 0회였습니다. 묶음 촬영은 태스크 진행 순서를 바꿨고, PSSM 태스크 제거는 렌더러 개입입니다. 원본 ONNX를 실행한 `42924910245`는 별도 8개 공식 모델 프로세스, 96스텝, 엄격 반복 0/4입니다. 네 조건의 원본 RGB 최초 차이는 2스텝의 Wide 1픽셀 / Road 8픽셀 / Wide 3픽셀 / Road 13픽셀이고, I420 최초 차이는 각각 6/2/6/2스텝입니다. 계측 없는 원본 재검증 `42900493535`에서도 0/4였으며, 최초 차이는 2/3/2/2스텝입니다. [RGB 원본 관측](STAGE7_ORIGINAL_RGB_PIXEL_PROBE.md) · [계측 없는 원본](STAGE7_ORIGINAL_MDV3_RECHECK.md)
+
+### 깊이 경합의 확인 범위와 기존 공식 시험 검산
+
+후속 무수정 SDK3 행렬의 20261110 좌→우에서 직전 6스텝의 카메라·행동·상태가 일치했습니다. 7스텝에는 같은 진입 자세에서 Road 원본 RGB 한 픽셀이 먼저 갈라졌고, 그 스텝의 변환 Road RGB·I420 입력·행동·재귀 상태도 달라졌습니다. Wide 원본은 8스텝에서 처음 갈라졌습니다. 행동 적용 뒤의 7스텝 위치 차이는 7스텝 영상의 선행 원인으로 사용하지 않습니다. [원본 관측군과 대조군](STAGE7_SDK3_RGB_FORENSICS_RESULT.md)
+
+Mesa softpipe의 후속 단일 픽셀 진단에서 Road 7스텝 `(596, 494)`의 지형과 도로 구조물의 D24 깊이 표현이 동일했습니다. 원래 `GL_LESS`에서 해당 깊이 한 점을 분리하자 28개 이미지의 대조에서 이 한 점만 `[167, 163, 158]`에서 `[199, 187, 0]`으로 바뀌었습니다. 이 실험은 해당 픽셀의 깊이 경합을 확인했습니다. 초기 25개 변경 픽셀 전체의 인과관계, 물리 GPU, 다른 MSAA 샘플 수와 계측 없는 원래 드로우 순서 전체는 검증 범위에 포함되지 않습니다. [한 픽셀 실험 원본 요약](evidence/sdk3-renderer-completion-01/depth-mechanism-03/target-depth-cause.json)
+
+저장소의 양쪽 실행 JSON 16개에서 기존 정확 비교기를 다시 실행했습니다. 아래 분모 48은 네 조건의 12스텝을 쌍으로 비교한 수입니다. 각 행은 서로 다른 기존 시험의 독립 프로세스 8개·96회 추론을 나타냅니다.
+
+| 공식 MD-V3 기존 시험 | 원본 Road / Wide | 변환 Road / Wide | 실제 `new_img` | 행동 / 재귀 | 엄격 반복 |
+| --- | --- | --- | --- | --- | --- |
+| 무수정 SDK3 softpipe | 42/48 · 43/48 | 42/48 · 43/48 | 42/48 | 42/48 · 42/48 | 3/4 FAIL |
+| 지형 그리기 우선 후보 softpipe · 44115577232 | 48/48 · 48/48 | 48/48 · 48/48 | 48/48 | 48/48 · 48/48 | 4/4 PASS |
+
+후보는 두 RGB 카메라의 지형 태그 그리기 순서를 바꾼 별도 실행입니다. 후보의 Actions `44115577232`는 실제 작업 4/4 성공입니다. Cloud의 직접 ZIP 요청은 HTTP 403이었고, 공식 GitHub 연결 경로로 원본 ZIP 4개를 수신했습니다. 현재 API의 크기·SHA-256과 일치하는지 확인한 뒤 원본 실행·종료·소유권 기록을 대조하고 기존 검증기로 8개 프로세스·96회 추론·엄격 4/4를 재계산했습니다. [후보 공식 시험](evidence/sdk3-renderer-completion-01/official-model-cohort-01/README.md) · [수신 ZIP 검증](evidence/stage7-continuation-20261209/candidate-zip-verification.json) · [두 코호트 검산](evidence/stage7-continuation-20261209/historical-rescore.json)
+
+확대 시험은 범위별로 다릅니다. [별도 Both+unsorted 후보 확대](STAGE7_MDV3_WORLD_FRAME_EXPANSION.md)는 카메라 위치·램프·160스텝에서 12/12였습니다. [지형 우선 후보 Full-S](evidence/four-validation-20261118/README.md)는 반복성 4/4, 경로 완주 0/4, 8개 프로세스·554회 추론입니다. 가상 카메라 기하와 원본 이미지의 변환 정합성을 확인했으며, 실측 광학·해당 모델의 하드웨어 GPU/MSAA·CARLA 교차검증은 확인되지 않았습니다.
+
+### 신규 llvmpipe 카메라 A/B · 렌더링 동등성 불충족
+
+20261110 좌→우에서 기존 일곱 카메라 자세를 순서대로 새로 렌더링했습니다. 순서는 원본 0 → 지형 우선 0 → 지형 우선 1 → 원본 1입니다. 네 실행은 동일한 동결 이미지·SDK3·원본 카메라 소스 위에서 각기 별도 Docker/Panda/Xvfb로 실행됐습니다. Mesa llvmpipe, Road→Wide 순차 촬영, 원래 PSSM·Chase 및 14개 태스크 프레임을 유지했습니다. 원본 RGB 56장을 제한된 크기로 읽어 해시를 대조했습니다. 네 컨테이너와 Xvfb는 모두 종료 코드 0으로 정리됐으며, 공식 모델 프로세스·ONNX 추론은 모두 0입니다. [실행 계획과 순서](evidence/stage7-continuation-20261209/plan.json) · [픽셀 및 입력 검산](evidence/stage7-continuation-20261209/ab-result.json)
+
+| 비교 | 정확히 일치한 원본 RGB | 표적 밖 변경 픽셀 합계 | 최대 RGB 채널 차이 | 변환 RGB 정확 일치 | I420 정확 일치 |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 원본 0 ↔ 원본 1 | 14/14 | 0 | 0 | 14/14 | 7/7 |
+| 후보 0 ↔ 후보 1 | 14/14 | 0 | 0 | 14/14 | 7/7 |
+| 원본 ↔ 후보 4개 교차 비교 각각 | 5/14 | 24 | 51 | 7/14 | 1/7 |
+
+교차 비교의 최초 차이는 1스텝 Road `(254, 363)`의 `[192, 183, 130]` → `[196, 185, 91]`과 Wide `(544, 352)`의 `[97, 100, 61]` → `[83, 90, 26]`입니다. 네 교차 비교에서 좌표와 채널값이 같았고, 두 변화 모두 과거 태스크 시계 관측의 저장 픽셀과 정확히 같습니다. 개별 변경 픽셀의 깊이·소유자와 과거 관측에서 변화가 발생한 원인은 이 시험에서 측정하지 않았습니다. [과거 RGB/I420 관측](STAGE7_ENGINE_CLOCK_PIXEL_FORENSICS.md) · [과거 PSSM·Chase 경계 관측](STAGE7_RENDERER_TASKS_SEALED_RESULT.md)
+
+기존 깊이 진단 표적 `(596, 494)`는 네 실행 모두 `[136, 126, 70]`이었고, 첫 6스텝의 원본 12장 역시 어느 실행에서도 softpipe 기준과 해시가 일치하지 않았습니다. llvmpipe에서는 과거 표적의 색 분기를 재현하지 못했으며 지형 우선 적용의 효과가 그 표적 한 점으로 제한되지 않았습니다.
+
+같은 조건의 별도 두 위치 카메라 프로브에서 측정한 렌즈값과 NumPy 2.4.6·OpenCV 5.0.0을 사용해 저장된 RGB로 512×256 캔버스와 `(2,6,128,256)` uint8 I420 텐서를 재계산했습니다. 네 교차 비교에서 차이가 난 텐서 원소 수는 스텝 순서로 `14, 0, 5, 5, 8, 9, 5`이며 최대 값 차이는 12입니다. 1스텝의 14개 차이는 전부 Wide 입력에 남았고 Road 쪽은 I420에서 일치했습니다. 이 수치는 오프라인 입력 전파를 보여줍니다. 모델의 실제 `new_img` 호출, 출력, 재귀 상태, 피드백 주행은 이번에 측정하지 않았습니다. [렌즈 원본 기록](evidence/four-validation-20261118/actual-02/20261110-s_curve_left_right/probe.json)
+
+### 현재 판정과 이어서 검증할 항목
+
+**원본 MD-V3 엄격 반복성 FAIL · 7단계 미완료.** 지형 우선 후보는 제한된 softpipe 공식 12스텝 시험에서 4/4 PASS이며, 새 llvmpipe A/B는 원본과의 RGB·I420 동등성 조건을 충족하지 않았습니다. 원래 렌더링과 동등하다고 판단해 후보를 원본 평가에 채택할 근거는 없습니다. 이번에는 기존 렌더러·모델 코드나 판정을 바꾸지 않았습니다.
+
+먼저 유효 샘플 수와 깊이 버퍼 상태를 기록하는 작은 canary로 llvmpipe의 관측 경로를 자격 확인합니다. 그 뒤 동일 자세의 Wide `(544, 352)`를 우선 대상으로, Road `(254, 363)`를 대조 지점으로 잡고 실제 드로우·깊이·최종 RGB를 연결합니다. 계측 없는 원본·후보 쌍도 함께 보존합니다. 특정 깊이 경합이 확인될 때 변경 범위를 제한하는 후보를 검토할 수 있습니다. 두 카메라의 전체 원본·변환·I420 바이트를 동일 기준으로 대조하고 원본 동등성 자격을 충족한 뒤 새 공식 4조건을 시작합니다. 기존 요청과 실험 결과는 원래 소스·실행 ID로 유지합니다.
+
+이번 Cloud 원본은 `/workspace/stage7-priority-ab-20261209.pRZM4q`의 `plan.json`, `reference.json`, 네 실행 폴더의 `SHA256SUMS`, `manager.exit`, `offline-i420-final/ab-result.json`에 보존했습니다. 원본의 SHA-256을 확인한 후 같은 이미지 라이브러리에서 새 출력 경로로 검산합니다.
+
+```sh
+python -B -m scripts.compare_sdk3_priority_ab \
+  /workspace/stage7-priority-ab-20261209.pRZM4q /새-출력/ab-result.json \
+  --lens-receipt docs/evidence/four-validation-20261118/actual-02/20261110-s_curve_left_right/probe.json
+```
+
 ## Current checkpoint (2026-11-14 19:51 KST — actual sealed renderer callback C and ABBA accepted)
 
 Source62dc0ab2230339eb0cae9519ba3bb7ab59722e2d/Draft100:280pins/261old+
