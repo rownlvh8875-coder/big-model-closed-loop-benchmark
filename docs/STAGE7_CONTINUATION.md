@@ -56,6 +56,8 @@ Mesa softpipe의 후속 단일 픽셀 진단에서 Road 7스텝 `(596, 494)`의 
 
 **원본 MD-V3 엄격 반복성 FAIL · 7단계 미완료.** 지형 우선 후보는 제한된 softpipe 공식 12스텝 시험에서 4/4 PASS이며, 새 llvmpipe A/B는 원본과의 RGB·I420 동등성 조건을 충족하지 않았습니다. 원래 렌더링과 동등하다고 판단해 후보를 원본 평가에 채택할 근거는 없습니다. 이번에는 기존 렌더러·모델 코드나 판정을 바꾸지 않았습니다.
 
+[첫 Windows CI](https://github.com/rownlvh8875-coder/big-model-closed-loop-benchmark/actions/runs/48213566271)는 깊이 1의 체크아웃에 고정 소스 `f3928dd791677e6e22bddf48b610eb8df0633a81`이 없어 SHA-256 회귀시험에서 실패했습니다. 해당 검사를 실행하는 Windows 계약과 Linux 전체 테스트의 checkout에 전체 이력을 지정했습니다. 비교 대상 해시와 판정 기준은 그대로 사용합니다.
+
 먼저 유효 샘플 수와 깊이 버퍼 상태를 기록하는 작은 canary로 llvmpipe의 관측 경로를 자격 확인합니다. 그 뒤 동일 자세의 Wide `(544, 352)`를 우선 대상으로, Road `(254, 363)`를 대조 지점으로 잡고 실제 드로우·깊이·최종 RGB를 연결합니다. 계측 없는 원본·후보 쌍도 함께 보존합니다. 특정 깊이 경합이 확인될 때 변경 범위를 제한하는 후보를 검토할 수 있습니다. 두 카메라의 전체 원본·변환·I420 바이트를 동일 기준으로 대조하고 원본 동등성 자격을 충족한 뒤 새 공식 4조건을 시작합니다. 기존 요청과 실험 결과는 원래 소스·실행 ID로 유지합니다.
 
 이번 Cloud 원본은 `/workspace/stage7-priority-ab-20261209.pRZM4q`의 `plan.json`, `reference.json`, 네 실행 폴더의 `SHA256SUMS`, `manager.exit`, `offline-i420-final/ab-result.json`에 보존했습니다. 원본의 SHA-256을 확인한 후 같은 이미지 라이브러리에서 새 출력 경로로 검산합니다.
