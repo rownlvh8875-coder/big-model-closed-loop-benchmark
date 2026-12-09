@@ -6,6 +6,8 @@
 
 동결 Linux SDK3·MetaDrive의 19조건에서 공통 대형 모델 11개와 별도 참고 모델 3개의 주행 결과를 정리했습니다. 평가 v2.0은 S자 40점, 램프 25점, 종방향 35점입니다.
 
+- `main`에서 코드와 연구 문서를 관리합니다. 확정 배포본과 다운로드 파일은 [GitHub 릴리스 v1.0.0](https://github.com/rownlvh8875-coder/big-model-closed-loop-benchmark/releases/tag/v1.0.0)에 있습니다.
+- 정리한 브랜치의 원래 이름과 커밋은 [브랜치 복구 목록](https://github.com/rownlvh8875-coder/big-model-closed-loop-benchmark/tree/archive/merged-branches-20261209)에 있습니다.
 - [연구 진행 기록과 최신 순위](docs/evidence/sdk3-research-closeout-20261208/README.md)
 - [14개 모델 상세 PDF](docs/evidence/sdk3-research-closeout-20261208/model-evaluation-model-profiles-ko.pdf) · [시험 요약 PDF](docs/evidence/sdk3-research-closeout-20261208/model-evaluation-overview-ko.pdf) · [Excel 점수표](docs/evidence/sdk3-research-closeout-20261208/model-scorecard-v2-20261208.xlsx)
 - [시험 실행과 결과 재현](docs/SDK3_BENCHMARK_COMPARISON.md) · [이전 네 모델의 원본 비교판](docs/evidence/sdk3-model-comparison-20261125/README.md) · [공식 모델 목록 스냅샷](docs/evidence/sdk3-research-closeout-20261208/official-catalog-coverage.json)
