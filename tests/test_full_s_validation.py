@@ -11,7 +11,17 @@ class FullSContracts(unittest.TestCase):
   r,p,c=self.run_case();self.assertEqual(r['outcome'],'FULL_S_COMPLETED');self.assertTrue(r['traversal_passed']);self.assertEqual(r['visited_lane_ids'],[str(l.index) for l in route()]);self.assertGreater(r['completed_steps'],12);self.assertEqual(r['actual_inference_bounds'],[r['completed_steps']]*2)
   short,_,_=self.run_case(steps=12);self.assertEqual(short['outcome'],'STEP_LIMIT');self.assertFalse(short['traversal_passed'])
  def test_terminal_overshoot_keeps_real_pose_and_does_not_clamp_it(self):
-  r,_,_=self.run_case();last=r['frames'][-1];self.assertGreaterEqual(last['route']['longitudinal_m'],4.);self.assertEqual(last['route']['lane_index'],2);self.assertEqual(last['time_s'],sum([.05]*r['completed_steps']));self.assertAlmostEqual(math.hypot(last['world_x_m']-r['initial_state']['x'],last['world_y_m']-r['initial_state']['y']),r['completed_steps']*.4,places=8)
+  report, _, _ = self.run_case()
+  last = report['frames'][-1]
+  self.assertGreaterEqual(last['route']['longitudinal_m'], 4.)
+  self.assertEqual(last['route']['lane_index'], 2)
+  expected_time = 0.
+  for _ in range(report['completed_steps']):
+   expected_time += .05
+  self.assertEqual(last['time_s'], expected_time)
+  travelled = math.hypot(last['world_x_m'] - report['initial_state']['x'],
+                         last['world_y_m'] - report['initial_state']['y'])
+  self.assertAlmostEqual(travelled, report['completed_steps'] * .4, places=8)
  def test_lane_intrusion_fails_without_rescue_or_extra_policy_calls(self):
   r,p,c=self.run_case(curvature=.5);self.assertEqual(r['outcome'],'LANE_INTRUSION');self.assertFalse(r['traversal_passed']);self.assertGreater(r['frames'][-1]['route']['intrusion_m'],0.);self.assertEqual(len(p.inner.observations),r['completed_steps']);self.assertEqual(len(c.poses),r['completed_steps'])
  def test_original_parent_outputs_bridge_clock_and_state_are_preserved(self):
