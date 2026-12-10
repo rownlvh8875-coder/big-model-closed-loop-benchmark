@@ -1,0 +1,129 @@
+{
+  "classification": "official-v2-new-checkpoints",
+  "frozen_src": "491a00ddf66f28ebc01cbfc6f8a625bf51465f4a",
+  "registered_src": "eaf3f3ed19a4a99ed9fe654dc45eb877c7ef26b0",
+  "prior_fixed_camera_proof_different_checkout_unchanged_optics": true,
+  "models": [
+    "96459b27",
+    "c5a2b4de",
+    "f835f455"
+  ],
+  "cases": [
+    {
+      "group": "fixed55",
+      "seed": 20261109,
+      "scenario": "s_curve_left_right",
+      "repeats": 2
+    },
+    {
+      "group": "fixed55",
+      "seed": 20261109,
+      "scenario": "s_curve_right_left",
+      "repeats": 2
+    },
+    {
+      "group": "fixed55",
+      "seed": 20261110,
+      "scenario": "s_curve_left_right",
+      "repeats": 2
+    },
+    {
+      "group": "fixed55",
+      "seed": 20261110,
+      "scenario": "s_curve_right_left",
+      "repeats": 2
+    },
+    {
+      "group": "integrated55",
+      "seed": 20261109,
+      "scenario": "s_curve_left_right",
+      "repeats": 2
+    },
+    {
+      "group": "integrated55",
+      "seed": 20261109,
+      "scenario": "s_curve_right_left",
+      "repeats": 2
+    },
+    {
+      "group": "integrated55",
+      "seed": 20261110,
+      "scenario": "s_curve_left_right",
+      "repeats": 2
+    },
+    {
+      "group": "integrated55",
+      "seed": 20261110,
+      "scenario": "s_curve_right_left",
+      "repeats": 2
+    },
+    {
+      "group": "integrated45",
+      "seed": 20261109,
+      "scenario": "s_curve_left_right_radius45",
+      "repeats": 2
+    },
+    {
+      "group": "integrated45",
+      "seed": 20261109,
+      "scenario": "s_curve_right_left_radius45",
+      "repeats": 2
+    },
+    {
+      "group": "integrated45",
+      "seed": 20261110,
+      "scenario": "s_curve_left_right_radius45",
+      "repeats": 2
+    },
+    {
+      "group": "integrated45",
+      "seed": 20261110,
+      "scenario": "s_curve_right_left_radius45",
+      "repeats": 2
+    },
+    {
+      "group": "ramps",
+      "seed": 20261109,
+      "scenario": "in_ramp",
+      "repeats": 2
+    },
+    {
+      "group": "ramps",
+      "seed": 20261109,
+      "scenario": "out_ramp",
+      "repeats": 2
+    },
+    {
+      "group": "ramps",
+      "seed": 20261110,
+      "scenario": "in_ramp",
+      "repeats": 2
+    },
+    {
+      "group": "ramps",
+      "seed": 20261110,
+      "scenario": "out_ramp",
+      "repeats": 2
+    },
+    {
+      "group": "longitudinal",
+      "seed": 20261109,
+      "scenario": "lead_brake",
+      "repeats": 1
+    },
+    {
+      "group": "longitudinal",
+      "seed": 20261109,
+      "scenario": "stop_go",
+      "repeats": 1
+    },
+    {
+      "group": "longitudinal",
+      "seed": 20261109,
+      "scenario": "cut_in",
+      "repeats": 1
+    }
+  ],
+  "processes_per_model": 35,
+  "max_inferences_per_model": 19880
+}
