@@ -68,6 +68,7 @@ class OnnxBigModelPolicy:
         self.state: dict[str, np.ndarray] = {}
         self.trace: list[ModelTiming] = []
         self.last_model_outputs: dict[str, np.ndarray] | None = None
+        self.output_observer = None
         self.last_input_image_sha256: str | None = None
         self.reset()
 
@@ -138,6 +139,9 @@ class OnnxBigModelPolicy:
         # carrot-wip modeld.py: action[0] is lateral acceleration; convert to curvature.
         curvature = lat_accel / max(2.5, observation.speed_mps)**2
         action = ModelAction(curvature_1pm=curvature, acceleration_mps2=long_accel)
+        # Read-only telemetry receives a copy; it can never rewrite the action or recurrence.
+        if self.output_observer is not None:
+            self.output_observer(raw.copy(), action)
         # Commit evidence only after exact ONNX output validation; this hashes the
         # actual new_img tensor included in the ORT feed, not a re-rendered copy.
         self.last_input_image_sha256 = sha256(feed['new_img'].tobytes(order='C')).hexdigest()
