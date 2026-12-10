@@ -1,0 +1,374 @@
+[
+  {
+    "id": "2830994e",
+    "revision": "0b9d74164b782e17056581933a59d93c8f483498",
+    "path": "2830994e-d7c2-4b46-83df-48d01d2efcd3/24576/big_driving_supercombo.onnx",
+    "bytes": 767337190,
+    "sha256": "ef60867c007aae2da342f84fb5689e2801a1ff9affacecb32acd9f0a89614332",
+    "graph_verified": true,
+    "input_dtypes": {
+      "new_img": "UINT8",
+      "desire": "FLOAT",
+      "traffic_convention": "FLOAT",
+      "action_t": "FLOAT",
+      "behavior_cond": "FLOAT",
+      "state_img_q": "UINT8",
+      "state_desire_q": "FLOAT",
+      "state_feat_q": "FLOAT"
+    },
+    "input_shapes": {
+      "new_img": [
+        2,
+        6,
+        128,
+        256
+      ],
+      "desire": [
+        8
+      ],
+      "traffic_convention": [
+        1,
+        2
+      ],
+      "action_t": [
+        1,
+        2
+      ],
+      "behavior_cond": [
+        1,
+        1
+      ],
+      "state_img_q": [
+        2,
+        5,
+        6,
+        128,
+        256
+      ],
+      "state_desire_q": [
+        132,
+        1,
+        8
+      ],
+      "state_feat_q": [
+        128,
+        1,
+        16384
+      ]
+    },
+    "output_dtypes": {
+      "outputs": "FLOAT",
+      "next_state_img_q": "UINT8",
+      "next_state_desire_q": "FLOAT",
+      "next_state_feat_q": "FLOAT"
+    },
+    "output_shapes": {
+      "outputs": [
+        1,
+        18452
+      ],
+      "next_state_img_q": [
+        2,
+        5,
+        6,
+        128,
+        256
+      ],
+      "next_state_desire_q": [
+        132,
+        1,
+        8
+      ],
+      "next_state_feat_q": [
+        128,
+        1,
+        16384
+      ]
+    },
+    "matches_registered_layout": false,
+    "matched_layouts": [],
+    "extra_inputs": [
+      "behavior_cond"
+    ],
+    "official_inference_this_phase": 0
+  },
+  {
+    "id": "96459b27",
+    "revision": "0b9d74164b782e17056581933a59d93c8f483498",
+    "path": "96459b27-133d-440c-9c50-3eb0f95bcb58/32768/big_driving_supercombo.onnx",
+    "bytes": 766137036,
+    "sha256": "833d8f965c5db6dcfdf4ef6a5ac29e1470283b3e10bb6c0fd9094c3cca5b6432",
+    "graph_verified": true,
+    "input_dtypes": {
+      "new_img": "UINT8",
+      "desire": "FLOAT",
+      "traffic_convention": "FLOAT",
+      "action_t": "FLOAT",
+      "state_img_q": "UINT8",
+      "state_desire_q": "FLOAT",
+      "state_feat_q": "FLOAT"
+    },
+    "input_shapes": {
+      "new_img": [
+        2,
+        6,
+        128,
+        256
+      ],
+      "desire": [
+        8
+      ],
+      "traffic_convention": [
+        1,
+        2
+      ],
+      "action_t": [
+        1,
+        2
+      ],
+      "state_img_q": [
+        2,
+        5,
+        6,
+        128,
+        256
+      ],
+      "state_desire_q": [
+        132,
+        1,
+        8
+      ],
+      "state_feat_q": [
+        128,
+        1,
+        16384
+      ]
+    },
+    "output_dtypes": {
+      "outputs": "FLOAT",
+      "next_state_img_q": "UINT8",
+      "next_state_desire_q": "FLOAT",
+      "next_state_feat_q": "FLOAT"
+    },
+    "output_shapes": {
+      "outputs": [
+        1,
+        18452
+      ],
+      "next_state_img_q": [
+        2,
+        5,
+        6,
+        128,
+        256
+      ],
+      "next_state_desire_q": [
+        132,
+        1,
+        8
+      ],
+      "next_state_feat_q": [
+        128,
+        1,
+        16384
+      ]
+    },
+    "matches_registered_layout": true,
+    "matched_layouts": [
+      "md-v3",
+      "light-speed",
+      "light-speed-2",
+      "fairy-tale",
+      "8d736683",
+      "6b5b705f"
+    ],
+    "extra_inputs": [],
+    "official_inference_this_phase": 0
+  },
+  {
+    "id": "c5a2b4de",
+    "revision": "0b9d74164b782e17056581933a59d93c8f483498",
+    "path": "c5a2b4de-7dd6-407d-bb01-051c67e1716e/24576/big_driving_supercombo.onnx",
+    "bytes": 766137036,
+    "sha256": "4372a461bf5f28e4b85d9e9c9606f7c4d20430e195e4bba87b3db7d76c1f776d",
+    "graph_verified": true,
+    "input_dtypes": {
+      "new_img": "UINT8",
+      "desire": "FLOAT",
+      "traffic_convention": "FLOAT",
+      "action_t": "FLOAT",
+      "state_img_q": "UINT8",
+      "state_desire_q": "FLOAT",
+      "state_feat_q": "FLOAT"
+    },
+    "input_shapes": {
+      "new_img": [
+        2,
+        6,
+        128,
+        256
+      ],
+      "desire": [
+        8
+      ],
+      "traffic_convention": [
+        1,
+        2
+      ],
+      "action_t": [
+        1,
+        2
+      ],
+      "state_img_q": [
+        2,
+        5,
+        6,
+        128,
+        256
+      ],
+      "state_desire_q": [
+        132,
+        1,
+        8
+      ],
+      "state_feat_q": [
+        128,
+        1,
+        16384
+      ]
+    },
+    "output_dtypes": {
+      "outputs": "FLOAT",
+      "next_state_img_q": "UINT8",
+      "next_state_desire_q": "FLOAT",
+      "next_state_feat_q": "FLOAT"
+    },
+    "output_shapes": {
+      "outputs": [
+        1,
+        18452
+      ],
+      "next_state_img_q": [
+        2,
+        5,
+        6,
+        128,
+        256
+      ],
+      "next_state_desire_q": [
+        132,
+        1,
+        8
+      ],
+      "next_state_feat_q": [
+        128,
+        1,
+        16384
+      ]
+    },
+    "matches_registered_layout": true,
+    "matched_layouts": [
+      "md-v3",
+      "light-speed",
+      "light-speed-2",
+      "fairy-tale",
+      "8d736683",
+      "6b5b705f"
+    ],
+    "extra_inputs": [],
+    "official_inference_this_phase": 0
+  },
+  {
+    "id": "f835f455",
+    "revision": "0b9d74164b782e17056581933a59d93c8f483498",
+    "path": "f835f455-7196-4230-b07e-b2108db6ffb5/24576/big_driving_supercombo.onnx",
+    "bytes": 766224136,
+    "sha256": "4eca9a8288968bf0a7d2e0d783b2d4cf02438ed189b06d25380872f06ec7c772",
+    "graph_verified": true,
+    "input_dtypes": {
+      "new_img": "UINT8",
+      "desire": "FLOAT",
+      "traffic_convention": "FLOAT",
+      "action_t": "FLOAT",
+      "state_img_q": "UINT8",
+      "state_desire_q": "FLOAT",
+      "state_feat_q": "FLOAT"
+    },
+    "input_shapes": {
+      "new_img": [
+        2,
+        6,
+        128,
+        256
+      ],
+      "desire": [
+        8
+      ],
+      "traffic_convention": [
+        1,
+        2
+      ],
+      "action_t": [
+        1,
+        2
+      ],
+      "state_img_q": [
+        2,
+        5,
+        6,
+        128,
+        256
+      ],
+      "state_desire_q": [
+        132,
+        1,
+        8
+      ],
+      "state_feat_q": [
+        128,
+        1,
+        16384
+      ]
+    },
+    "output_dtypes": {
+      "outputs": "FLOAT",
+      "next_state_img_q": "UINT8",
+      "next_state_desire_q": "FLOAT",
+      "next_state_feat_q": "FLOAT"
+    },
+    "output_shapes": {
+      "outputs": [
+        1,
+        18452
+      ],
+      "next_state_img_q": [
+        2,
+        5,
+        6,
+        128,
+        256
+      ],
+      "next_state_desire_q": [
+        132,
+        1,
+        8
+      ],
+      "next_state_feat_q": [
+        128,
+        1,
+        16384
+      ]
+    },
+    "matches_registered_layout": true,
+    "matched_layouts": [
+      "md-v3",
+      "light-speed",
+      "light-speed-2",
+      "fairy-tale",
+      "8d736683",
+      "6b5b705f"
+    ],
+    "extra_inputs": [],
+    "official_inference_this_phase": 0
+  }
+]

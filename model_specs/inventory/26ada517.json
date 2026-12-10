@@ -1,0 +1,152 @@
+{
+  "id": "26ada517",
+  "hf_revision": "0b9d74164b782e17056581933a59d93c8f483498",
+  "source": "https://huggingface.co/commaai/openpilot_driving_models/blob/0b9d74164b782e17056581933a59d93c8f483498/26ada517-d522-4c97-b358-c91c34bf40b1/16384/big_driving_supercombo.onnx",
+  "checkpoint": "26ada517-d522-4c97-b358-c91c34bf40b1/16384",
+  "sha256": "350a47ea36e554fb71634c7361b2c2a2a3da07ecb211a4c6cff3d2c3013d1d82",
+  "nbytes": 69671018,
+  "input_shapes": {
+    "new_img": [
+      2,
+      6,
+      128,
+      256
+    ],
+    "desire": [
+      8
+    ],
+    "traffic_convention": [
+      1,
+      2
+    ],
+    "action_t": [
+      1,
+      2
+    ],
+    "state_img_q": [
+      2,
+      5,
+      6,
+      128,
+      256
+    ],
+    "state_desire_q": [
+      132,
+      1,
+      8
+    ],
+    "state_feat_q": [
+      128,
+      1,
+      512
+    ]
+  },
+  "input_dtypes": {
+    "new_img": "UINT8",
+    "desire": "FLOAT",
+    "traffic_convention": "FLOAT",
+    "action_t": "FLOAT",
+    "state_img_q": "UINT8",
+    "state_desire_q": "FLOAT",
+    "state_feat_q": "FLOAT"
+  },
+  "output_shapes": {
+    "outputs": [
+      1,
+      2580
+    ],
+    "next_state_img_q": [
+      2,
+      5,
+      6,
+      128,
+      256
+    ],
+    "next_state_desire_q": [
+      132,
+      1,
+      8
+    ],
+    "next_state_feat_q": [
+      128,
+      1,
+      512
+    ]
+  },
+  "output_dtypes": {
+    "outputs": "FLOAT",
+    "next_state_img_q": "UINT8",
+    "next_state_desire_q": "FLOAT",
+    "next_state_feat_q": "FLOAT"
+  },
+  "output_slices": {
+    "lane_lines": [
+      0,
+      528
+    ],
+    "lane_lines_prob": [
+      528,
+      536
+    ],
+    "road_edges": [
+      536,
+      800
+    ],
+    "meta": [
+      800,
+      855
+    ],
+    "desire_pred": [
+      855,
+      887
+    ],
+    "pose": [
+      887,
+      899
+    ],
+    "wide_from_device_euler": [
+      899,
+      905
+    ],
+    "road_transform": [
+      905,
+      917
+    ],
+    "plan": [
+      917,
+      1907
+    ],
+    "lead": [
+      1907,
+      2051
+    ],
+    "lead_prob": [
+      2051,
+      2054
+    ],
+    "desire_state": [
+      2054,
+      2062
+    ],
+    "action": [
+      2062,
+      2066
+    ],
+    "hidden_state": [
+      2066,
+      2578
+    ],
+    "pad": [
+      2578,
+      2580
+    ]
+  },
+  "frame_skip": null,
+  "graph_inspection_only": true,
+  "registered_v2_layout": false,
+  "added_inputs": [],
+  "missing_inputs": [],
+  "prior_published_evaluation_scope": "small_reference_published_v2",
+  "metadata_inspection_no_model_run": true,
+  "public_display_name": "Cheddar"
+}
