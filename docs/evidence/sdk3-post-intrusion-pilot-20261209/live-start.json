@@ -1,0 +1,43 @@
+{
+  "verified_camera_pairs": {
+    "fixed55-20261109-s_curve_left_right": "cb55ba04a9ad835704479ccbe257fece033b2a6111fd1d9303b17e2f5dc47d1a",
+    "fixed55-20261109-s_curve_right_left": "40dbd2490ee8147eb4d606c5bb43cfedacd4f2cafbde1bb26c4d120713130c0e",
+    "fixed55-20261110-s_curve_left_right": "48ac81c9894c06f280bc65854e524572ca453fce4f250d81e69311e441745411",
+    "fixed55-20261110-s_curve_right_left": "c01039c8b9838c977c3f4c3192bda57b051cd2b264fdbea2c36309618fda4341",
+    "in_ramp-20261109-in_ramp": "f701a92aea319081cb0854d68525009cd993159d32f03f13057e854a4f630c11",
+    "in_ramp-20261110-in_ramp": "521ee7acb9d42e9f94c185002d8346a9fbe1b1c9d5e8addc896eaefa587fe172"
+  },
+  "verified_camera_workers": 12,
+  "verified_weights": 5,
+  "active_model": {
+    "model": "cd210",
+    "case": "fixed55-20261109-s_curve_left_right",
+    "repeat": 0,
+    "processes_confirmed": 1,
+    "ort": "1.20.1",
+    "providers": [
+      "CPUExecutionProvider"
+    ],
+    "graph_calls": {
+      "vision": {
+        "started": 17,
+        "completed": 17
+      },
+      "policy": {
+        "started": 17,
+        "completed": 17
+      }
+    },
+    "committed_steps": 17,
+    "lifecycle_snapshot_sha256": "865938db0dffa7f4f5d5d095cd557b7564ecbcbf7f6ee8b2e33e484071594e4c"
+  },
+  "ramp_preflight_issue": {
+    "case": "in_ramp-20261109-in_ramp",
+    "stage": "model_free",
+    "error": "Python isolated mode: pilot_audit module search path missing",
+    "launched_model_processes": 0,
+    "confirmed_model_calls": 0,
+    "probe_manifest_sha256": "a56af6d13bd69fe05bb952bd3cc00902ee5da2606d77fbff008bc04e810e20a5",
+    "remedy": "mount directory on isolated Python search path; requalify only ramps proved to have no previous model launch"
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "protocol": "sdk3-post-intrusion-pilot-v1",
+  "baseline_native_source": "491a00ddf66f28ebc01cbfc6f8a625bf51465f4a",
+  "image_id": "sha256:b9d673de93f1857e4dfa5ed6a48330d568ef96fce7f3cc975f0c688877e6e26e",
+  "sdk_sha256": "27cd80fb1c06feaa7da8b5658cce918d1e3ab71c304a0c0ce42e30688ac008f3",
+  "models": {
+    "md-v3": {
+      "sha256": "35976b11be3904eb78e32f7dc55a6abf8e9433ac5aa391a1998f1e9ce001b199",
+      "nbytes": 768750198
+    },
+    "light-speed": {
+      "sha256": "6274eb4a3f3eb7ad1ab341d222bbba2ba709b06645dbbd15ac4971d6cb22ab21",
+      "nbytes": 792305602
+    },
+    "light-speed-2": {
+      "sha256": "909a140019050a9d7f00db22dd4f4085928d2af9474a82244672ddab964f95a8",
+      "nbytes": 768749892
+    },
+    "fairy-tale": {
+      "sha256": "be6030a8b0c6a5a0d8b77675c6f1bd652ccfc32c818fbb914b2bc4a8799345b7",
+      "nbytes": 766137036
+    }
+  },
+  "cd210_pins": [
+    {
+      "file": "cd210/driving_vision.onnx",
+      "commit": "5b6436a90cf6902b8aaa71c2b6f3d7164d8ae391",
+      "size": 46877473,
+      "sha256": "ee29ee5bce84d1ce23e9ff381280de9b4e4d96d2934cd751740354884e112c66"
+    },
+    {
+      "file": "cd210/driving_policy.onnx",
+      "commit": "5b6436a90cf6902b8aaa71c2b6f3d7164d8ae391",
+      "size": 14060847,
+      "sha256": "78477124cbf3ffe30fa951ebada8410b43c4242c6054584d656f1d329b067e15"
+    }
+  ],
+  "max_cases": 30,
+  "max_model_processes": 60,
+  "max_feedback_steps": 36000,
+  "max_graph_calls": 43200,
+  "max_steps_per_process": 600,
+  "max_seconds_per_process": 9000,
+  "cases": [
+    {
+      "key": "in_ramp-20261109-in_ramp",
+      "seed": 20261109,
+      "scenario": "in_ramp",
+      "group": "in_ramp",
+      "repeats": 2,
+      "cd210_qualified_camera_sha256": "dbc6bb5bf93c5dbc0ee586f1a8e85151a13d4024db76f0ebd25de2790eaca5ff"
+    },
+    {
+      "key": "fixed55-20261109-s_curve_left_right",
+      "seed": 20261109,
+      "scenario": "s_curve_left_right",
+      "group": "fixed55",
+      "repeats": 2,
+      "cd210_qualified_camera_sha256": "5238d6451b326131bd73e5c853a3ccf795edcd35135d16d9192879f19f1e8098"
+    },
+    {
+      "key": "fixed55-20261109-s_curve_right_left",
+      "seed": 20261109,
+      "scenario": "s_curve_right_left",
+      "group": "fixed55",
+      "repeats": 2,
+      "cd210_qualified_camera_sha256": "81c4c0a74cb9563314797e06990dd314feddfcfb1325cd9d3c58f99b24e50875"
+    },
+    {
+      "key": "in_ramp-20261110-in_ramp",
+      "seed": 20261110,
+      "scenario": "in_ramp",
+      "group": "in_ramp",
+      "repeats": 2,
+      "cd210_qualified_camera_sha256": "56cb36a27ebae3fc1e5f87d7d91d8de080aa0f15c6078993f2b6853adaf456b1"
+    },
+    {
+      "key": "fixed55-20261110-s_curve_left_right",
+      "seed": 20261110,
+      "scenario": "s_curve_left_right",
+      "group": "fixed55",
+      "repeats": 2,
+      "cd210_qualified_camera_sha256": "a231973d37303afaa360f395eb1b2016beb37ac7a20d52d39dfceb2239ee299a"
+    },
+    {
+      "key": "fixed55-20261110-s_curve_right_left",
+      "seed": 20261110,
+      "scenario": "s_curve_right_left",
+      "group": "fixed55",
+      "repeats": 2,
+      "cd210_qualified_camera_sha256": "2509d5f1bf0c3f6986d6b0d3bb5070278a902750c3cf2a7f74e3de0844e7b413"
+    }
+  ],
+  "run_order": [
+    "cd210",
+    "md-v3",
+    "light-speed",
+    "light-speed-2",
+    "fairy-tale"
+  ]
+}

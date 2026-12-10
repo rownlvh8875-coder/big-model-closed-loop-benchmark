@@ -1,0 +1,10 @@
+--- a/tools/preflight_geometry.py
++++ b/tools/preflight_geometry.py
+@@ -7,6 +7,7 @@
+ import sys
+ 
+ sys.path.insert(0, '/work/repo')
++sys.path.insert(0, '/pilot-code')
+ from bigbench.recorded_official_execution import clone
+ from scripts import panda_sdk3_diagnostic as owner
+ from scripts.sdk3_four_validation_native import bootstrap
