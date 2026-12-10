@@ -1,0 +1,67 @@
+{
+  "kind": "official_v2_verified_interim_conditions",
+  "runtime_source_commit": "eaf3f3ed19a4a99ed9fe654dc45eb877c7ef26b0",
+  "rubric_sha256": "fc3be6f45eb752b4c3594bf90e6741128b3051754d2e895f371007bf61330b85",
+  "previous_verified_conditions": 6,
+  "snapshot_verified_conditions": 1,
+  "total_verified_conditions": 7,
+  "total_verified_closed_processes": 14,
+  "total_verified_closed_graph_calls": 4730,
+  "ledger_snapshot_stage_count": {
+    "CAMERA": 2,
+    "MODEL_CASE_PENDING": 2,
+    "MODEL_CASE_DONE": 1
+  },
+  "verified_conditions": [
+    {
+      "model": "c5a2b4de",
+      "group": "integrated55",
+      "seed": 20261109,
+      "scenario": "s_curve_left_right",
+      "repeats": 2,
+      "status": "VERIFIED",
+      "grade": "integrated55",
+      "points": 0.6946476923099926,
+      "graph_calls": 612,
+      "processes": 2,
+      "score": 18.5239384615998,
+      "passed": false,
+      "repeated": true,
+      "outcomes": [
+        "LANE_INTRUSION",
+        "LANE_INTRUSION"
+      ],
+      "critical": true,
+      "progress": 0.92619692307999,
+      "margin": 0.12025521950068073,
+      "distance_m": 134.1313854794238,
+      "min_margin_m": -0.0009442294406639684
+    }
+  ],
+  "evidence": [
+    {
+      "model": "c5a2b4de",
+      "case": {
+        "group": "integrated55",
+        "seed": 20261109,
+        "scenario": "s_curve_left_right",
+        "repeats": 2
+      },
+      "case_manifest_sha256": "5563dfb64ca64a273c9d10cfac45c37b7a4e84ed06456bfd7d73b14243b40058",
+      "run_files": [
+        {
+          "file": "c5a2b4de/integrated55/20261109-s_curve_left_right/run-0/run.json",
+          "sha256": "0f16102326e8b160828227a4dc0da7f5d4811703636515200bd3d754048037ca",
+          "simulation_steps": 306,
+          "outcome": "LANE_INTRUSION"
+        },
+        {
+          "file": "c5a2b4de/integrated55/20261109-s_curve_left_right/run-1/run.json",
+          "sha256": "50bcf7a777205b1b18f1f5f22db36ad2efc53e312b83f2cbdaf1569c3e0839a7",
+          "simulation_steps": 306,
+          "outcome": "LANE_INTRUSION"
+        }
+      ]
+    }
+  ]
+}

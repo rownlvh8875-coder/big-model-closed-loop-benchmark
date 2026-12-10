@@ -9,3 +9,5 @@
 [후속 실행 스냅샷](current-progress.json)은 확정된 호출의 하한과 진행 중 호출의 상한을 구분합니다.
 
 [재기동 후 부분 결과와 속행 범위](restart-20261211/README.md)
+
+[재개 주행 중간 검증](continuation-checkpoint-20261211/README.md)에 새로 종료된 조건과 궤적 원본을 기록했습니다.
