@@ -1,0 +1,583 @@
+{
+  "exit_code": 0,
+  "source_manifest_sha256": "aa9b9deb3fbb95e0ce181f271a41d7f2521ae5560f4fddb822321d4eab926744",
+  "model_processes": 0,
+  "graph_calls": 0,
+  "seed": 20261109,
+  "cases": [
+    {
+      "id": "t4-r55-v15",
+      "track": "T4",
+      "radius_m": 55,
+      "speed_mps": 15,
+      "passed": true,
+      "geometry": [
+        {
+          "lane_id": "('>>>', '1C0_0_', 1)",
+          "length_m": 45.11676116405342,
+          "start": [
+            60.0,
+            0.0
+          ],
+          "end": [
+            100.22445358905438,
+            17.490090196562583
+          ],
+          "start_heading_rad": 0.0,
+          "end_heading_rad": 0.8203047484373349,
+          "width_m": 3.5,
+          "curvature_1pm": 0.018181818181818077,
+          "lane_class": "metadrive.component.lane.circular_lane.CircularLane",
+          "shape": {
+            "kind": "circular",
+            "center": [
+              60.0,
+              55.0
+            ],
+            "radius": 55.0,
+            "start_phase": -1.5707963267948966,
+            "end_phase": -0.7504915783575616,
+            "direction": 1
+          }
+        },
+        {
+          "lane_id": "('1C0_0_', '1C0_1_', 1)",
+          "length_m": 59.99999999999999,
+          "start": [
+            100.22445358905438,
+            17.490090196562583
+          ],
+          "end": [
+            141.14435519280428,
+            61.37131229371281
+          ],
+          "start_heading_rad": 0.8203047484373349,
+          "end_heading_rad": 0.8203047484373349,
+          "width_m": 3.5,
+          "curvature_1pm": 0.0,
+          "lane_class": "metadrive.component.lane.straight_lane.StraightLane",
+          "shape": {
+            "kind": "straight",
+            "direction": [
+              0.6819983600624985,
+              0.7313537016191706
+            ],
+            "lateral_direction": [
+              0.7313537016191706,
+              -0.6819983600624985
+            ]
+          }
+        },
+        {
+          "lane_id": "('1C0_1_', '2C0_0_', 1)",
+          "length_m": 45.11676116405342,
+          "start": [
+            141.14435519280428,
+            61.37131229371282
+          ],
+          "end": [
+            181.36880878185866,
+            78.8614024902754
+          ],
+          "start_heading_rad": 0.8203047484373349,
+          "end_heading_rad": 0.0,
+          "width_m": 3.5,
+          "curvature_1pm": -0.018181818181818077,
+          "lane_class": "metadrive.component.lane.circular_lane.CircularLane",
+          "shape": {
+            "kind": "circular",
+            "center": [
+              181.36880878185866,
+              23.861402490275395
+            ],
+            "radius": 55.0,
+            "start_phase": 2.3911010752322315,
+            "end_phase": 1.5707963267948966,
+            "direction": -1
+          }
+        }
+      ],
+      "driver": {
+        "renderer": "llvmpipe (LLVM 20.1.2, 256 bits)",
+        "vendor": "Mesa",
+        "version": "4.5 (Compatibility Profile) Mesa 25.2.8-0ubuntu0.24.04.4",
+        "physical_device_binding_verified": false,
+        "actual_msaa_samples": null
+      },
+      "required_steps": 194,
+      "ends_by_step_cap": true,
+      "observed_radii": [
+        55.0,
+        55.0
+      ],
+      "radius_ok": true,
+      "captures": [
+        {
+          "step": 1,
+          "source_sha256": {
+            "road": "d09c9bf2d39b1bdf43db00e2961fffe7b06e8b251e7acdd826b16fef6b70f231",
+            "wide": "50990e8be77efdec2437da623b4fb59d1c0b0a24c16042f4c94cf7699f788f5f"
+          },
+          "canvas_sha256": [
+            "59212fc51edb12ad475aaf612705c8c1c883b574fd9ee2fe68747cb6dd1d7a12",
+            "d1eded92c09e9e9c61259010a65d750ae67b5e40c6e346c6ac4e5f9aabe51ffe"
+          ],
+          "baseline_tensor_sha256": "4c1d321c179df69c6f32b0893bd181b5e2d367678b75a4ebe7b1527076c17a9e",
+          "actual_tensor_sha256": "0f78c9ed00fcef3840fa993e23866aaf1f9319d7f43f04d7546d8cc15c24b577"
+        },
+        {
+          "step": 2,
+          "source_sha256": {
+            "road": "436b3759e7eec8806c6ab1382abbc2bf79b3cf566fdd73cc0ecbc0e8077f76dc",
+            "wide": "1eb8cb880216dc7e55e471cb1e57ea0f93eb03db3e6c81f72a86a7f49e9d1b2b"
+          },
+          "canvas_sha256": [
+            "f9c6837829ccddbb5f9399721631b70f02fa8df2e3097e7c7e251ebb69e5efb9",
+            "df7ad9038b2c246100a6d50490fd5852f7eae0940d2fd4a6655edbf2d33c36d8"
+          ],
+          "baseline_tensor_sha256": "e74cfec0b9077df6514209eedb3796e9992d0fb17d3e33558a6e94b639b992a8",
+          "actual_tensor_sha256": "9184fa9c63bb52a504afbd63f79aff4d49c66afe8c3b5232d4b9c9c5d1e40ec8"
+        }
+      ],
+      "alignment": [
+        {
+          "points": [
+            {
+              "side": "left",
+              "uv": [
+                135.96846868765715,
+                440.07194832415155
+              ],
+              "center": 149.0,
+              "shifted": [
+                102.0,
+                101.0
+              ],
+              "pavement": 95.0,
+              "contrast": 54.0,
+              "inside_control": 101.0
+            },
+            {
+              "side": "left",
+              "uv": [
+                136.34657018248032,
+                406.1977809208604
+              ],
+              "center": 199.0,
+              "shifted": [
+                149.0,
+                153.0
+              ],
+              "pavement": 151.0,
+              "contrast": 48.0,
+              "inside_control": 153.0
+            },
+            {
+              "side": "right",
+              "uv": [
+                667.2254353891778,
+                495.47802258350976
+              ],
+              "center": 91.0,
+              "shifted": [
+                97.0,
+                136.0
+              ],
+              "pavement": 89.0,
+              "contrast": 2.0,
+              "inside_control": 97.0
+            },
+            {
+              "side": "right",
+              "uv": [
+                587.1011672543596,
+                457.0904039895886
+              ],
+              "center": 149.0,
+              "shifted": [
+                89.0,
+                132.0
+              ],
+              "pavement": 95.0,
+              "contrast": 54.0,
+              "inside_control": 89.0
+            },
+            {
+              "side": "right",
+              "uv": [
+                525.6104658927447,
+                431.5564259889736
+              ],
+              "center": 149.0,
+              "shifted": [
+                105.0,
+                125.0
+              ],
+              "pavement": 101.0,
+              "contrast": 48.0,
+              "inside_control": 105.0
+            },
+            {
+              "side": "right",
+              "uv": [
+                474.71721575761495,
+                413.36823697523715
+              ],
+              "center": 103.0,
+              "shifted": [
+                96.0,
+                132.0
+              ],
+              "pavement": 99.0,
+              "contrast": 4.0,
+              "inside_control": 96.0
+            },
+            {
+              "side": "right",
+              "uv": [
+                430.3950153881548,
+                399.7714742290263
+              ],
+              "center": 96.0,
+              "shifted": [
+                148.0,
+                134.0
+              ],
+              "pavement": 151.0,
+              "contrast": -55.0,
+              "inside_control": 148.0
+            },
+            {
+              "side": "right",
+              "uv": [
+                390.3990117938474,
+                389.2363253552435
+              ],
+              "center": 145.0,
+              "shifted": [
+                148.0,
+                168.0
+              ],
+              "pavement": 156.0,
+              "contrast": -11.0,
+              "inside_control": 148.0
+            },
+            {
+              "side": "right",
+              "uv": [
+                353.3755034436242,
+                380.844807537384
+              ],
+              "center": 148.0,
+              "shifted": [
+                149.0,
+                175.0
+              ],
+              "pavement": 154.0,
+              "contrast": -6.0,
+              "inside_control": 149.0
+            },
+            {
+              "side": "right",
+              "uv": [
+                285.05603209378876,
+                368.3512511053343
+              ],
+              "center": 168.0,
+              "shifted": [
+                148.0,
+                168.0
+              ],
+              "pavement": 141.0,
+              "contrast": 27.0,
+              "inside_control": 148.0
+            },
+            {
+              "side": "right",
+              "uv": [
+                221.27962870000806,
+                359.5381192268763
+              ],
+              "center": 199.0,
+              "shifted": [
+                146.0,
+                178.0
+              ],
+              "pavement": 150.0,
+              "contrast": 49.0,
+              "inside_control": 146.0
+            },
+            {
+              "side": "right",
+              "uv": [
+                159.88527538868334,
+                353.02983957938534
+              ],
+              "center": 149.0,
+              "shifted": [
+                149.0,
+                172.0
+              ],
+              "pavement": 146.0,
+              "contrast": 3.0,
+              "inside_control": 149.0
+            }
+          ],
+          "match_count": 6,
+          "passed": true
+        },
+        {
+          "points": [
+            {
+              "side": "left",
+              "uv": [
+                296.7747364133278,
+                495.47782393815004
+              ],
+              "center": 199.0,
+              "shifted": [
+                151.0,
+                149.0
+              ],
+              "pavement": 145.0,
+              "contrast": 54.0,
+              "inside_control": 149.0
+            },
+            {
+              "side": "left",
+              "uv": [
+                438.3903835198443,
+                431.5563326735909
+              ],
+              "center": 198.0,
+              "shifted": [
+                142.0,
+                158.0
+              ],
+              "pavement": 149.0,
+              "contrast": 49.0,
+              "inside_control": 158.0
+            },
+            {
+              "side": "left",
+              "uv": [
+                533.6055180288769,
+                399.7713728784469
+              ],
+              "center": 198.0,
+              "shifted": [
+                146.0,
+                136.0
+              ],
+              "pavement": 149.0,
+              "contrast": 49.0,
+              "inside_control": 136.0
+            },
+            {
+              "side": "left",
+              "uv": [
+                610.6251639299765,
+                380.844710312325
+              ],
+              "center": 199.0,
+              "shifted": [
+                153.0,
+                154.0
+              ],
+              "pavement": 148.0,
+              "contrast": 51.0,
+              "inside_control": 154.0
+            },
+            {
+              "side": "left",
+              "uv": [
+                678.9446585890495,
+                368.35120231390704
+              ],
+              "center": 199.0,
+              "shifted": [
+                148.0,
+                152.0
+              ],
+              "pavement": 151.0,
+              "contrast": 48.0,
+              "inside_control": 152.0
+            },
+            {
+              "side": "left",
+              "uv": [
+                742.7205207593095,
+                359.53806590702123
+              ],
+              "center": 199.0,
+              "shifted": [
+                153.0,
+                153.0
+              ],
+              "pavement": 152.0,
+              "contrast": 47.0,
+              "inside_control": 153.0
+            },
+            {
+              "side": "left",
+              "uv": [
+                804.1147694459999,
+                353.0298095509198
+              ],
+              "center": 199.0,
+              "shifted": [
+                151.0,
+                153.0
+              ],
+              "pavement": 152.0,
+              "contrast": 47.0,
+              "inside_control": 153.0
+            },
+            {
+              "side": "right",
+              "uv": [
+                843.3341196519734,
+                467.2839113325117
+              ],
+              "center": 198.0,
+              "shifted": [
+                145.0,
+                175.0
+              ],
+              "pavement": 150.0,
+              "contrast": 48.0,
+              "inside_control": 145.0
+            },
+            {
+              "side": "right",
+              "uv": [
+                828.0315562369476,
+                440.07166045510473
+              ],
+              "center": 199.0,
+              "shifted": [
+                142.0,
+                164.0
+              ],
+              "pavement": 146.0,
+              "contrast": 53.0,
+              "inside_control": 142.0
+            },
+            {
+              "side": "right",
+              "uv": [
+                824.2232660303416,
+                420.68804911660754
+              ],
+              "center": 199.0,
+              "shifted": [
+                147.0,
+                162.0
+              ],
+              "pavement": 149.0,
+              "contrast": 50.0,
+              "inside_control": 147.0
+            },
+            {
+              "side": "right",
+              "uv": [
+                827.6536024796876,
+                406.19782263624654
+              ],
+              "center": 198.0,
+              "shifted": [
+                150.0,
+                163.0
+              ],
+              "pavement": 148.0,
+              "contrast": 50.0,
+              "inside_control": 150.0
+            },
+            {
+              "side": "right",
+              "uv": [
+                835.965064469068,
+                394.97010983007203
+              ],
+              "center": 199.0,
+              "shifted": [
+                152.0,
+                153.0
+              ],
+              "pavement": 153.0,
+              "contrast": 46.0,
+              "inside_control": 152.0
+            }
+          ],
+          "match_count": 12,
+          "passed": true
+        }
+      ],
+      "changed_both_cameras": true
+    },
+    {
+      "id": "t4-r55-v22",
+      "track": "T4",
+      "radius_m": 55,
+      "speed_mps": 22,
+      "passed": false,
+      "error": "ValueError: unexpected active bin configuration for the SDK3 candidate"
+    },
+    {
+      "id": "t4-r100-v8",
+      "track": "T4",
+      "radius_m": 100,
+      "speed_mps": 8,
+      "passed": false,
+      "error": "ValueError: unexpected active bin configuration for the SDK3 candidate"
+    },
+    {
+      "id": "t4-r100-v15",
+      "track": "T4",
+      "radius_m": 100,
+      "speed_mps": 15,
+      "passed": false,
+      "error": "ValueError: unexpected active bin configuration for the SDK3 candidate"
+    },
+    {
+      "id": "t4-r100-v22",
+      "track": "T4",
+      "radius_m": 100,
+      "speed_mps": 22,
+      "passed": false,
+      "error": "ValueError: unexpected active bin configuration for the SDK3 candidate"
+    },
+    {
+      "id": "t4-r250-v8",
+      "track": "T4",
+      "radius_m": 250,
+      "speed_mps": 8,
+      "passed": false,
+      "error": "ValueError: expected one combined sidewalk index array"
+    },
+    {
+      "id": "t4-r250-v15",
+      "track": "T4",
+      "radius_m": 250,
+      "speed_mps": 15,
+      "passed": false,
+      "error": "ValueError: expected one combined sidewalk index array"
+    },
+    {
+      "id": "t4-r250-v22",
+      "track": "T4",
+      "radius_m": 250,
+      "speed_mps": 22,
+      "passed": false,
+      "error": "ValueError: expected one combined sidewalk index array"
+    }
+  ],
+  "core_sha256": "8b0372f1df91a930f18b2551f7fde5d5687e21bc79dee9ecd0dd2018cba72490",
+  "sdk_sha256": "27cd80fb1c06feaa7da8b5658cce918d1e3ab71c304a0c0ce42e30688ac008f3",
+  "load_order": "core-first",
+  "panda_version": "1.10.13",
+  "onnxruntime_imported": false,
+  "server_returncode": 0,
+  "child_finalized_before_server_stop": true,
+  "qualifications_sealed": true
+}
