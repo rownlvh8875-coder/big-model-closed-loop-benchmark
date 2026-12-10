@@ -1,0 +1,1457 @@
+{
+  "model_processes": 0,
+  "graph_calls": 0,
+  "seed": 20261109,
+  "cases": [
+    {
+      "id": "t6-brake-2",
+      "track": "T6",
+      "scene": {
+        "name": "lead_brake",
+        "ego_speed_mps": 15,
+        "lead_speed_mps": 15,
+        "initial_gap_m": 34,
+        "lead_events": [
+          {
+            "time_s": 0.0,
+            "acceleration_mps2": 0.0
+          },
+          {
+            "time_s": 1.0,
+            "acceleration_mps2": -2.0
+          }
+        ],
+        "merge_at_s": null
+      },
+      "speed_mps": 15,
+      "lead_speed_mps": 15,
+      "gap_m": 34,
+      "brake_mps2": 2,
+      "brake_start_s": 1.0,
+      "passed": true,
+      "geometry": [
+        {
+          "id": [
+            ">>",
+            ">>>",
+            0
+          ],
+          "length_m": 390.0,
+          "origin": [
+            20.0,
+            3.5
+          ],
+          "heading_rad": 0.0,
+          "width_m": 3.5
+        },
+        {
+          "id": [
+            ">>",
+            ">>>",
+            1
+          ],
+          "length_m": 390.0,
+          "origin": [
+            20.0,
+            0.0
+          ],
+          "heading_rad": 0.0,
+          "width_m": 3.5
+        }
+      ],
+      "driver": {
+        "renderer": "llvmpipe (LLVM 20.1.2, 256 bits)",
+        "vendor": "Mesa",
+        "version": "4.5 (Compatibility Profile) Mesa 25.2.8-0ubuntu0.24.04.4",
+        "physical_device_binding_verified": false,
+        "actual_msaa_samples": null
+      },
+      "event_ok": true,
+      "changed_both_cameras": true,
+      "alignment": [
+        {
+          "points": [
+            {
+              "side": "right",
+              "uv": [
+                713.6998025179088,
+                461.1447959975714
+              ],
+              "center": 149.0,
+              "shifted": [
+                102.0,
+                97.0
+              ],
+              "pavement": 101.0,
+              "contrast": 48.0,
+              "inside_control": 102.0
+            },
+            {
+              "side": "right",
+              "uv": [
+                647.4998476675718,
+                415.6748542839796
+              ],
+              "center": 149.0,
+              "shifted": [
+                97.0,
+                102.0
+              ],
+              "pavement": 94.0,
+              "contrast": 55.0,
+              "inside_control": 97.0
+            },
+            {
+              "side": "right",
+              "uv": [
+                610.7220862044355,
+                390.4137755542063
+              ],
+              "center": 149.0,
+              "shifted": [
+                105.0,
+                95.0
+              ],
+              "pavement": 98.0,
+              "contrast": 51.0,
+              "inside_control": 105.0
+            }
+          ],
+          "match_count": 3,
+          "passed": true
+        }
+      ],
+      "capture_states": [
+        {
+          "t": 0.0,
+          "in_lane": true,
+          "gap": 34.0,
+          "speed": 15
+        },
+        {
+          "t": 1.0,
+          "in_lane": true,
+          "gap": 34.0,
+          "speed": 15.0
+        },
+        {
+          "t": 1.05,
+          "in_lane": true,
+          "gap": 33.9975,
+          "speed": 14.9
+        }
+      ],
+      "captures": [
+        {
+          "step": 1,
+          "source_sha256": {
+            "road": "ce36d82ffd6f7f59b3fd80e1d363ee7ffdfcf31d17bdb7a56a8d6a14f7df55f0",
+            "wide": "3e76a884f125158779b79bddbcbea499e94e531a4404fe3eee15cc3d03cd7303"
+          },
+          "canvas_sha256": [
+            "d6fe9465417a398f0d7ec16ccf414d32fb9e44a7ed8df7bea059a56b866d66af",
+            "d74453a0eef310a8a41f8215434b734f0c0694317e61453e8160922d00dbc9c5"
+          ],
+          "baseline_tensor_sha256": "a4862e578c38f8b080e4e979055e35c884e53ba4004a622f9b960115a5694b6b",
+          "actual_tensor_sha256": "43e7a65ffb36a3c288aac4695fc38c3495c524f2de6a8ab8f7df718965c0bf7d"
+        },
+        {
+          "step": 2,
+          "source_sha256": {
+            "road": "ad49667e7006033281e0ab7ea06bdacf97e98e92785da51b17d02bc297cd185a",
+            "wide": "721fdaeb1ff3caeda8780f046040e6ac2c27c562ffcc70d0c878a3410b2107e0"
+          },
+          "canvas_sha256": [
+            "fdf7a077cfd9a4a980ce67aeca433c150296ca4c92f786d4c87bf5191c6c03a0",
+            "3aa48def835cb12f7f1727655e044ec30a141c42626bf3fa7bfe3482c8c90495"
+          ],
+          "baseline_tensor_sha256": "7827d197eddd1a05c41aad3583abecad5246863dc9ccace58a345329383f3b39",
+          "actual_tensor_sha256": "82a94296825d455b784880c00b598f0c816360ee51e48a82700243e45ffd14f4"
+        },
+        {
+          "step": 3,
+          "source_sha256": {
+            "road": "8ccd8c2bd8cba2694676ec5240e4b6b7dd369117b16e76fa747d62165e2c4035",
+            "wide": "f031d453884b34c304ce86d6dddd0a64ae50f5a4316cf8a45ca3300cd912eb93"
+          },
+          "canvas_sha256": [
+            "18bfa0327a4a477e966d753f9d780ebf246856d715e75caaf0926c31f77f86be",
+            "0c82bd0461654656628e27360957cb4b6d456810911ddcf814738b87f717ccb9"
+          ],
+          "baseline_tensor_sha256": "4b037a99a393ae0a764e5603ce485e426807ac0b317c063fdbc34d0df85c7166",
+          "actual_tensor_sha256": "2caaa97671d3b523e811dc77d1e537b2ca156f62fd604a56a5f52e0ab005ac66"
+        }
+      ],
+      "road_coverage_ok": true
+    },
+    {
+      "id": "t6-brake-4",
+      "track": "T6",
+      "scene": {
+        "name": "lead_brake",
+        "ego_speed_mps": 15,
+        "lead_speed_mps": 15,
+        "initial_gap_m": 34,
+        "lead_events": [
+          {
+            "time_s": 0.0,
+            "acceleration_mps2": 0.0
+          },
+          {
+            "time_s": 1.0,
+            "acceleration_mps2": -4.0
+          }
+        ],
+        "merge_at_s": null
+      },
+      "speed_mps": 15,
+      "lead_speed_mps": 15,
+      "gap_m": 34,
+      "brake_mps2": 4,
+      "brake_start_s": 1.0,
+      "passed": true,
+      "geometry": [
+        {
+          "id": [
+            ">>",
+            ">>>",
+            0
+          ],
+          "length_m": 390.0,
+          "origin": [
+            20.0,
+            3.5
+          ],
+          "heading_rad": 0.0,
+          "width_m": 3.5
+        },
+        {
+          "id": [
+            ">>",
+            ">>>",
+            1
+          ],
+          "length_m": 390.0,
+          "origin": [
+            20.0,
+            0.0
+          ],
+          "heading_rad": 0.0,
+          "width_m": 3.5
+        }
+      ],
+      "driver": {
+        "renderer": "llvmpipe (LLVM 20.1.2, 256 bits)",
+        "vendor": "Mesa",
+        "version": "4.5 (Compatibility Profile) Mesa 25.2.8-0ubuntu0.24.04.4",
+        "physical_device_binding_verified": false,
+        "actual_msaa_samples": null
+      },
+      "event_ok": true,
+      "changed_both_cameras": true,
+      "alignment": [
+        {
+          "points": [
+            {
+              "side": "right",
+              "uv": [
+                713.6998025179088,
+                461.1447959975714
+              ],
+              "center": 149.0,
+              "shifted": [
+                102.0,
+                97.0
+              ],
+              "pavement": 101.0,
+              "contrast": 48.0,
+              "inside_control": 102.0
+            },
+            {
+              "side": "right",
+              "uv": [
+                647.4998476675718,
+                415.6748542839796
+              ],
+              "center": 149.0,
+              "shifted": [
+                97.0,
+                102.0
+              ],
+              "pavement": 94.0,
+              "contrast": 55.0,
+              "inside_control": 97.0
+            },
+            {
+              "side": "right",
+              "uv": [
+                610.7220862044355,
+                390.4137755542063
+              ],
+              "center": 149.0,
+              "shifted": [
+                105.0,
+                95.0
+              ],
+              "pavement": 98.0,
+              "contrast": 51.0,
+              "inside_control": 105.0
+            }
+          ],
+          "match_count": 3,
+          "passed": true
+        }
+      ],
+      "capture_states": [
+        {
+          "t": 0.0,
+          "in_lane": true,
+          "gap": 34.0,
+          "speed": 15
+        },
+        {
+          "t": 1.0,
+          "in_lane": true,
+          "gap": 34.0,
+          "speed": 15.0
+        },
+        {
+          "t": 1.05,
+          "in_lane": true,
+          "gap": 33.995,
+          "speed": 14.8
+        }
+      ],
+      "captures": [
+        {
+          "step": 1,
+          "source_sha256": {
+            "road": "ce36d82ffd6f7f59b3fd80e1d363ee7ffdfcf31d17bdb7a56a8d6a14f7df55f0",
+            "wide": "3e76a884f125158779b79bddbcbea499e94e531a4404fe3eee15cc3d03cd7303"
+          },
+          "canvas_sha256": [
+            "d6fe9465417a398f0d7ec16ccf414d32fb9e44a7ed8df7bea059a56b866d66af",
+            "d74453a0eef310a8a41f8215434b734f0c0694317e61453e8160922d00dbc9c5"
+          ],
+          "baseline_tensor_sha256": "a4862e578c38f8b080e4e979055e35c884e53ba4004a622f9b960115a5694b6b",
+          "actual_tensor_sha256": "43e7a65ffb36a3c288aac4695fc38c3495c524f2de6a8ab8f7df718965c0bf7d"
+        },
+        {
+          "step": 2,
+          "source_sha256": {
+            "road": "ad49667e7006033281e0ab7ea06bdacf97e98e92785da51b17d02bc297cd185a",
+            "wide": "721fdaeb1ff3caeda8780f046040e6ac2c27c562ffcc70d0c878a3410b2107e0"
+          },
+          "canvas_sha256": [
+            "fdf7a077cfd9a4a980ce67aeca433c150296ca4c92f786d4c87bf5191c6c03a0",
+            "3aa48def835cb12f7f1727655e044ec30a141c42626bf3fa7bfe3482c8c90495"
+          ],
+          "baseline_tensor_sha256": "7827d197eddd1a05c41aad3583abecad5246863dc9ccace58a345329383f3b39",
+          "actual_tensor_sha256": "82a94296825d455b784880c00b598f0c816360ee51e48a82700243e45ffd14f4"
+        },
+        {
+          "step": 3,
+          "source_sha256": {
+            "road": "db58631b7f9b54fa199fdf907011bf8d954e19aca9e3c557e61b35558bf1807c",
+            "wide": "f031d453884b34c304ce86d6dddd0a64ae50f5a4316cf8a45ca3300cd912eb93"
+          },
+          "canvas_sha256": [
+            "a3032df5c977579a9a1add19927f8a40c3bad9346b02c533ae0209aa79dce9be",
+            "0c82bd0461654656628e27360957cb4b6d456810911ddcf814738b87f717ccb9"
+          ],
+          "baseline_tensor_sha256": "c0c823839b2a45595f9520ab116d297b5f333423fc7398922c12e60f23f0308b",
+          "actual_tensor_sha256": "0f8530736ad3748bd313cd4b8c415a22e1021ec98248dbdb9500a6e73c62c528"
+        }
+      ],
+      "road_coverage_ok": true
+    },
+    {
+      "id": "t6-brake-6",
+      "track": "T6",
+      "scene": {
+        "name": "lead_brake",
+        "ego_speed_mps": 15,
+        "lead_speed_mps": 15,
+        "initial_gap_m": 34,
+        "lead_events": [
+          {
+            "time_s": 0.0,
+            "acceleration_mps2": 0.0
+          },
+          {
+            "time_s": 1.0,
+            "acceleration_mps2": -6.0
+          }
+        ],
+        "merge_at_s": null
+      },
+      "speed_mps": 15,
+      "lead_speed_mps": 15,
+      "gap_m": 34,
+      "brake_mps2": 6,
+      "brake_start_s": 1.0,
+      "passed": true,
+      "geometry": [
+        {
+          "id": [
+            ">>",
+            ">>>",
+            0
+          ],
+          "length_m": 390.0,
+          "origin": [
+            20.0,
+            3.5
+          ],
+          "heading_rad": 0.0,
+          "width_m": 3.5
+        },
+        {
+          "id": [
+            ">>",
+            ">>>",
+            1
+          ],
+          "length_m": 390.0,
+          "origin": [
+            20.0,
+            0.0
+          ],
+          "heading_rad": 0.0,
+          "width_m": 3.5
+        }
+      ],
+      "driver": {
+        "renderer": "llvmpipe (LLVM 20.1.2, 256 bits)",
+        "vendor": "Mesa",
+        "version": "4.5 (Compatibility Profile) Mesa 25.2.8-0ubuntu0.24.04.4",
+        "physical_device_binding_verified": false,
+        "actual_msaa_samples": null
+      },
+      "event_ok": true,
+      "changed_both_cameras": true,
+      "alignment": [
+        {
+          "points": [
+            {
+              "side": "right",
+              "uv": [
+                713.6998025179088,
+                461.1447959975714
+              ],
+              "center": 149.0,
+              "shifted": [
+                102.0,
+                97.0
+              ],
+              "pavement": 101.0,
+              "contrast": 48.0,
+              "inside_control": 102.0
+            },
+            {
+              "side": "right",
+              "uv": [
+                647.4998476675718,
+                415.6748542839796
+              ],
+              "center": 149.0,
+              "shifted": [
+                97.0,
+                102.0
+              ],
+              "pavement": 94.0,
+              "contrast": 55.0,
+              "inside_control": 97.0
+            },
+            {
+              "side": "right",
+              "uv": [
+                610.7220862044355,
+                390.4137755542063
+              ],
+              "center": 149.0,
+              "shifted": [
+                105.0,
+                95.0
+              ],
+              "pavement": 98.0,
+              "contrast": 51.0,
+              "inside_control": 105.0
+            }
+          ],
+          "match_count": 3,
+          "passed": true
+        }
+      ],
+      "capture_states": [
+        {
+          "t": 0.0,
+          "in_lane": true,
+          "gap": 34.0,
+          "speed": 15
+        },
+        {
+          "t": 1.0,
+          "in_lane": true,
+          "gap": 34.0,
+          "speed": 15.0
+        },
+        {
+          "t": 1.05,
+          "in_lane": true,
+          "gap": 33.9925,
+          "speed": 14.7
+        }
+      ],
+      "captures": [
+        {
+          "step": 1,
+          "source_sha256": {
+            "road": "ce36d82ffd6f7f59b3fd80e1d363ee7ffdfcf31d17bdb7a56a8d6a14f7df55f0",
+            "wide": "3e76a884f125158779b79bddbcbea499e94e531a4404fe3eee15cc3d03cd7303"
+          },
+          "canvas_sha256": [
+            "d6fe9465417a398f0d7ec16ccf414d32fb9e44a7ed8df7bea059a56b866d66af",
+            "d74453a0eef310a8a41f8215434b734f0c0694317e61453e8160922d00dbc9c5"
+          ],
+          "baseline_tensor_sha256": "a4862e578c38f8b080e4e979055e35c884e53ba4004a622f9b960115a5694b6b",
+          "actual_tensor_sha256": "43e7a65ffb36a3c288aac4695fc38c3495c524f2de6a8ab8f7df718965c0bf7d"
+        },
+        {
+          "step": 2,
+          "source_sha256": {
+            "road": "ad49667e7006033281e0ab7ea06bdacf97e98e92785da51b17d02bc297cd185a",
+            "wide": "721fdaeb1ff3caeda8780f046040e6ac2c27c562ffcc70d0c878a3410b2107e0"
+          },
+          "canvas_sha256": [
+            "fdf7a077cfd9a4a980ce67aeca433c150296ca4c92f786d4c87bf5191c6c03a0",
+            "3aa48def835cb12f7f1727655e044ec30a141c42626bf3fa7bfe3482c8c90495"
+          ],
+          "baseline_tensor_sha256": "7827d197eddd1a05c41aad3583abecad5246863dc9ccace58a345329383f3b39",
+          "actual_tensor_sha256": "82a94296825d455b784880c00b598f0c816360ee51e48a82700243e45ffd14f4"
+        },
+        {
+          "step": 3,
+          "source_sha256": {
+            "road": "5f103f7fd7259c0198673ee548a9319e5961e1501b23a6160f6bc7c2c9c54aa7",
+            "wide": "f031d453884b34c304ce86d6dddd0a64ae50f5a4316cf8a45ca3300cd912eb93"
+          },
+          "canvas_sha256": [
+            "3ca6ea861e432d6c062e280d5b021f64cffc6e607d31c9c0c1d793643dc80f1a",
+            "0c82bd0461654656628e27360957cb4b6d456810911ddcf814738b87f717ccb9"
+          ],
+          "baseline_tensor_sha256": "3ca761a932824ed2008ed8ff854009e92a1a8137a2955479a0342efb94c80484",
+          "actual_tensor_sha256": "8fc58f1802579270218d0ad905bd52664f34e3da3136de9f8a180427949694ae"
+        }
+      ],
+      "road_coverage_ok": true
+    },
+    {
+      "id": "t6-brake-8",
+      "track": "T6",
+      "scene": {
+        "name": "lead_brake",
+        "ego_speed_mps": 15,
+        "lead_speed_mps": 15,
+        "initial_gap_m": 34,
+        "lead_events": [
+          {
+            "time_s": 0.0,
+            "acceleration_mps2": 0.0
+          },
+          {
+            "time_s": 1.0,
+            "acceleration_mps2": -8.0
+          }
+        ],
+        "merge_at_s": null
+      },
+      "speed_mps": 15,
+      "lead_speed_mps": 15,
+      "gap_m": 34,
+      "brake_mps2": 8,
+      "brake_start_s": 1.0,
+      "passed": true,
+      "geometry": [
+        {
+          "id": [
+            ">>",
+            ">>>",
+            0
+          ],
+          "length_m": 390.0,
+          "origin": [
+            20.0,
+            3.5
+          ],
+          "heading_rad": 0.0,
+          "width_m": 3.5
+        },
+        {
+          "id": [
+            ">>",
+            ">>>",
+            1
+          ],
+          "length_m": 390.0,
+          "origin": [
+            20.0,
+            0.0
+          ],
+          "heading_rad": 0.0,
+          "width_m": 3.5
+        }
+      ],
+      "driver": {
+        "renderer": "llvmpipe (LLVM 20.1.2, 256 bits)",
+        "vendor": "Mesa",
+        "version": "4.5 (Compatibility Profile) Mesa 25.2.8-0ubuntu0.24.04.4",
+        "physical_device_binding_verified": false,
+        "actual_msaa_samples": null
+      },
+      "event_ok": true,
+      "changed_both_cameras": true,
+      "alignment": [
+        {
+          "points": [
+            {
+              "side": "right",
+              "uv": [
+                713.6998025179088,
+                461.1447959975714
+              ],
+              "center": 149.0,
+              "shifted": [
+                102.0,
+                97.0
+              ],
+              "pavement": 101.0,
+              "contrast": 48.0,
+              "inside_control": 102.0
+            },
+            {
+              "side": "right",
+              "uv": [
+                647.4998476675718,
+                415.6748542839796
+              ],
+              "center": 149.0,
+              "shifted": [
+                97.0,
+                102.0
+              ],
+              "pavement": 94.0,
+              "contrast": 55.0,
+              "inside_control": 97.0
+            },
+            {
+              "side": "right",
+              "uv": [
+                610.7220862044355,
+                390.4137755542063
+              ],
+              "center": 149.0,
+              "shifted": [
+                105.0,
+                95.0
+              ],
+              "pavement": 98.0,
+              "contrast": 51.0,
+              "inside_control": 105.0
+            }
+          ],
+          "match_count": 3,
+          "passed": true
+        }
+      ],
+      "capture_states": [
+        {
+          "t": 0.0,
+          "in_lane": true,
+          "gap": 34.0,
+          "speed": 15
+        },
+        {
+          "t": 1.0,
+          "in_lane": true,
+          "gap": 34.0,
+          "speed": 15.0
+        },
+        {
+          "t": 1.05,
+          "in_lane": true,
+          "gap": 33.99,
+          "speed": 14.6
+        }
+      ],
+      "captures": [
+        {
+          "step": 1,
+          "source_sha256": {
+            "road": "ce36d82ffd6f7f59b3fd80e1d363ee7ffdfcf31d17bdb7a56a8d6a14f7df55f0",
+            "wide": "3e76a884f125158779b79bddbcbea499e94e531a4404fe3eee15cc3d03cd7303"
+          },
+          "canvas_sha256": [
+            "d6fe9465417a398f0d7ec16ccf414d32fb9e44a7ed8df7bea059a56b866d66af",
+            "d74453a0eef310a8a41f8215434b734f0c0694317e61453e8160922d00dbc9c5"
+          ],
+          "baseline_tensor_sha256": "a4862e578c38f8b080e4e979055e35c884e53ba4004a622f9b960115a5694b6b",
+          "actual_tensor_sha256": "43e7a65ffb36a3c288aac4695fc38c3495c524f2de6a8ab8f7df718965c0bf7d"
+        },
+        {
+          "step": 2,
+          "source_sha256": {
+            "road": "ad49667e7006033281e0ab7ea06bdacf97e98e92785da51b17d02bc297cd185a",
+            "wide": "721fdaeb1ff3caeda8780f046040e6ac2c27c562ffcc70d0c878a3410b2107e0"
+          },
+          "canvas_sha256": [
+            "fdf7a077cfd9a4a980ce67aeca433c150296ca4c92f786d4c87bf5191c6c03a0",
+            "3aa48def835cb12f7f1727655e044ec30a141c42626bf3fa7bfe3482c8c90495"
+          ],
+          "baseline_tensor_sha256": "7827d197eddd1a05c41aad3583abecad5246863dc9ccace58a345329383f3b39",
+          "actual_tensor_sha256": "82a94296825d455b784880c00b598f0c816360ee51e48a82700243e45ffd14f4"
+        },
+        {
+          "step": 3,
+          "source_sha256": {
+            "road": "ec574cfd399607a6e81898450dea7764834458b1d55d6068e81790b94452b57a",
+            "wide": "f031d453884b34c304ce86d6dddd0a64ae50f5a4316cf8a45ca3300cd912eb93"
+          },
+          "canvas_sha256": [
+            "1a2db974057a32c1ec190df7eda95a2b3eeff4df366cd124b75c7752e2d1f06a",
+            "0c82bd0461654656628e27360957cb4b6d456810911ddcf814738b87f717ccb9"
+          ],
+          "baseline_tensor_sha256": "8f2f2eaff9225f693a180b63df923bf418fdf874528884705333f4574e98bcba",
+          "actual_tensor_sha256": "a93da86557e81b1eb34bee6804909aa23c895cda625b01ab0597d8c0196e1958"
+        }
+      ],
+      "road_coverage_ok": true
+    },
+    {
+      "id": "t6-stopped-v15",
+      "track": "T6",
+      "scene": {
+        "name": "stop_go",
+        "ego_speed_mps": 15,
+        "lead_speed_mps": 0,
+        "initial_gap_m": 27,
+        "lead_events": [
+          {
+            "time_s": 0.0,
+            "acceleration_mps2": 0.0
+          }
+        ],
+        "merge_at_s": null
+      },
+      "speed_mps": 15,
+      "lead_speed_mps": 0,
+      "gap_m": 27,
+      "passed": true,
+      "geometry": [
+        {
+          "id": [
+            ">>",
+            ">>>",
+            0
+          ],
+          "length_m": 390.0,
+          "origin": [
+            20.0,
+            3.5
+          ],
+          "heading_rad": 0.0,
+          "width_m": 3.5
+        },
+        {
+          "id": [
+            ">>",
+            ">>>",
+            1
+          ],
+          "length_m": 390.0,
+          "origin": [
+            20.0,
+            0.0
+          ],
+          "heading_rad": 0.0,
+          "width_m": 3.5
+        }
+      ],
+      "driver": {
+        "renderer": "llvmpipe (LLVM 20.1.2, 256 bits)",
+        "vendor": "Mesa",
+        "version": "4.5 (Compatibility Profile) Mesa 25.2.8-0ubuntu0.24.04.4",
+        "physical_device_binding_verified": false,
+        "actual_msaa_samples": null
+      },
+      "event_ok": true,
+      "changed_both_cameras": true,
+      "alignment": [
+        {
+          "points": [
+            {
+              "side": "right",
+              "uv": [
+                713.6998025179088,
+                461.1447959975714
+              ],
+              "center": 149.0,
+              "shifted": [
+                102.0,
+                97.0
+              ],
+              "pavement": 101.0,
+              "contrast": 48.0,
+              "inside_control": 102.0
+            },
+            {
+              "side": "right",
+              "uv": [
+                647.4998476675718,
+                415.6748542839796
+              ],
+              "center": 149.0,
+              "shifted": [
+                97.0,
+                102.0
+              ],
+              "pavement": 94.0,
+              "contrast": 55.0,
+              "inside_control": 97.0
+            },
+            {
+              "side": "right",
+              "uv": [
+                610.7220862044355,
+                390.4137755542063
+              ],
+              "center": 149.0,
+              "shifted": [
+                105.0,
+                95.0
+              ],
+              "pavement": 98.0,
+              "contrast": 51.0,
+              "inside_control": 105.0
+            }
+          ],
+          "match_count": 3,
+          "passed": true
+        }
+      ],
+      "capture_states": [
+        {
+          "t": 0.0,
+          "in_lane": true,
+          "gap": 27.0,
+          "speed": 0
+        },
+        {
+          "t": 0.45,
+          "in_lane": true,
+          "gap": 20.25,
+          "speed": 0.0
+        },
+        {
+          "t": 0.5,
+          "in_lane": true,
+          "gap": 19.5,
+          "speed": 0.0
+        }
+      ],
+      "captures": [
+        {
+          "step": 1,
+          "source_sha256": {
+            "road": "cb027feac59ccf75e4e65b8813177b33be565a7dff63a58a181a975e2a31e759",
+            "wide": "06758a763bade0c0951659f00d6bbaf886c0abe49179015a371b8b6144a2c3e3"
+          },
+          "canvas_sha256": [
+            "26d1f2ff43f9c5dd2de6f3834a910356c9ae2ee39b37720741a2957a97709815",
+            "3c46248efcc28c35b38bd571f0e01cb9b226c5358417e45e8676039e0c71e7f7"
+          ],
+          "baseline_tensor_sha256": "db54d31fe645613cd434a3a92c3991b832f98340074e7c3c601e58b819d568e1",
+          "actual_tensor_sha256": "b369bb6ee108c5299f4c011ec914d38ed7bbe49b8dc862daef152965e5d4786f"
+        },
+        {
+          "step": 2,
+          "source_sha256": {
+            "road": "612ee375d0d3e17f02f60d31eec2b0747ea579300d254add7c3d81ba4e0e7373",
+            "wide": "5b9129fb4788f0b9a4f04c67c1df0430a53fdd4290322999e8dabfabe23bd397"
+          },
+          "canvas_sha256": [
+            "96f41aaf40f16c4565166851b360911f7fd3d34529894c2fdc668eab13b62963",
+            "a3cb98abb7177c7206a4b4d89d7db5095e38554c4dec65b720409721068398b0"
+          ],
+          "baseline_tensor_sha256": "02cb1edbcd5b9d43893cbb1695dd684b43638710e71f45516b6433044676d090",
+          "actual_tensor_sha256": "9f3e7ab4c5bcaa85ee9a97bfb8985729d7674ddceb9ef7cce49a645a9f84b42a"
+        },
+        {
+          "step": 3,
+          "source_sha256": {
+            "road": "ef0fd55db4d632d39e55674f61a6c8681100383f018ec48913bcdfdd1ef5932b",
+            "wide": "1b1266583893dd1e6abf8a68ea719ba70f46b2b41705f8c19a2b6e2e9cdbe110"
+          },
+          "canvas_sha256": [
+            "dbb206345d5975f40b664ed2b17cfba821ab800adc2854ad1c582652ab8b069a",
+            "f46f57d6ae5f888b12cd4a2f651e43b0e87830c0a837753a993a410a3bbd87ec"
+          ],
+          "baseline_tensor_sha256": "db5c3101d901b0b98f916b3773c9814684575019762cc96f254b88b301846b99",
+          "actual_tensor_sha256": "f441de5f4c9f19d9b538c279e1f7c5393a56bcb518f53a21c858beb90e0704e5"
+        }
+      ],
+      "road_coverage_ok": true
+    },
+    {
+      "id": "t6-stopped-v22",
+      "track": "T6",
+      "scene": {
+        "name": "stop_go",
+        "ego_speed_mps": 22,
+        "lead_speed_mps": 0,
+        "initial_gap_m": 27,
+        "lead_events": [
+          {
+            "time_s": 0.0,
+            "acceleration_mps2": 0.0
+          }
+        ],
+        "merge_at_s": null
+      },
+      "speed_mps": 22,
+      "lead_speed_mps": 0,
+      "gap_m": 27,
+      "passed": true,
+      "geometry": [
+        {
+          "id": [
+            ">>",
+            ">>>",
+            0
+          ],
+          "length_m": 390.0,
+          "origin": [
+            20.0,
+            3.5
+          ],
+          "heading_rad": 0.0,
+          "width_m": 3.5
+        },
+        {
+          "id": [
+            ">>",
+            ">>>",
+            1
+          ],
+          "length_m": 390.0,
+          "origin": [
+            20.0,
+            0.0
+          ],
+          "heading_rad": 0.0,
+          "width_m": 3.5
+        }
+      ],
+      "driver": {
+        "renderer": "llvmpipe (LLVM 20.1.2, 256 bits)",
+        "vendor": "Mesa",
+        "version": "4.5 (Compatibility Profile) Mesa 25.2.8-0ubuntu0.24.04.4",
+        "physical_device_binding_verified": false,
+        "actual_msaa_samples": null
+      },
+      "event_ok": true,
+      "changed_both_cameras": true,
+      "alignment": [
+        {
+          "points": [
+            {
+              "side": "right",
+              "uv": [
+                713.6998025179088,
+                461.1447959975714
+              ],
+              "center": 149.0,
+              "shifted": [
+                102.0,
+                97.0
+              ],
+              "pavement": 101.0,
+              "contrast": 48.0,
+              "inside_control": 102.0
+            },
+            {
+              "side": "right",
+              "uv": [
+                647.4998476675718,
+                415.6748542839796
+              ],
+              "center": 149.0,
+              "shifted": [
+                97.0,
+                102.0
+              ],
+              "pavement": 94.0,
+              "contrast": 55.0,
+              "inside_control": 97.0
+            },
+            {
+              "side": "right",
+              "uv": [
+                610.7220862044355,
+                390.4137755542063
+              ],
+              "center": 149.0,
+              "shifted": [
+                105.0,
+                95.0
+              ],
+              "pavement": 98.0,
+              "contrast": 51.0,
+              "inside_control": 105.0
+            }
+          ],
+          "match_count": 3,
+          "passed": true
+        }
+      ],
+      "capture_states": [
+        {
+          "t": 0.0,
+          "in_lane": true,
+          "gap": 27.0,
+          "speed": 0
+        },
+        {
+          "t": 0.45,
+          "in_lane": true,
+          "gap": 17.1,
+          "speed": 0.0
+        },
+        {
+          "t": 0.5,
+          "in_lane": true,
+          "gap": 16.0,
+          "speed": 0.0
+        }
+      ],
+      "captures": [
+        {
+          "step": 1,
+          "source_sha256": {
+            "road": "cb027feac59ccf75e4e65b8813177b33be565a7dff63a58a181a975e2a31e759",
+            "wide": "06758a763bade0c0951659f00d6bbaf886c0abe49179015a371b8b6144a2c3e3"
+          },
+          "canvas_sha256": [
+            "26d1f2ff43f9c5dd2de6f3834a910356c9ae2ee39b37720741a2957a97709815",
+            "3c46248efcc28c35b38bd571f0e01cb9b226c5358417e45e8676039e0c71e7f7"
+          ],
+          "baseline_tensor_sha256": "db54d31fe645613cd434a3a92c3991b832f98340074e7c3c601e58b819d568e1",
+          "actual_tensor_sha256": "b369bb6ee108c5299f4c011ec914d38ed7bbe49b8dc862daef152965e5d4786f"
+        },
+        {
+          "step": 2,
+          "source_sha256": {
+            "road": "b6d00234414abeac34c6b1ed6d4c869243f97f8bbd8279661a11a3183a430ba0",
+            "wide": "c017dc2271abd5a82c7bdab5cb66a94ceb3315b0470b3766588609bbc9a7380a"
+          },
+          "canvas_sha256": [
+            "b7f8dc0eae7effef834761b4a2bdcd871e8d498ad7b550b42ea87c7b84024a0d",
+            "c306878f157704364ce9e12afc6f3d68dd8eed2edd0839c460e446d872bdb7a3"
+          ],
+          "baseline_tensor_sha256": "4c4667d1c62ac03782b93157ed9521adfd2ed9ac8c0a89c820cb1895ba0767b1",
+          "actual_tensor_sha256": "6beee1e3509f18c5090cd845eadc985efcea337f2e24a3c64aac99bd729aca57"
+        },
+        {
+          "step": 3,
+          "source_sha256": {
+            "road": "a567834a1bee5bbce31ce644afb6e858c1f8eca5680f8984ea9505123d428233",
+            "wide": "7a717f39ec10cc2a8001435a07131f38c8f526c02bc594a1d850736f72263793"
+          },
+          "canvas_sha256": [
+            "a82cf1ef2753b152e6c1e5a8a8cf752e4e34d74db01eec5fa78f46d360df1f62",
+            "189aab1e2c83221cb1cda240c5480421555de384003d4389a8f71a62eb65e4e7"
+          ],
+          "baseline_tensor_sha256": "d9b7340857464e3677bdd61797504d05508cb63ec13552a3c421de5de0e86e70",
+          "actual_tensor_sha256": "b6bb6bba96ea019db0e7b665ec422055ce87293fe959cb4d0f0bd22331a6e873"
+        }
+      ],
+      "road_coverage_ok": true
+    },
+    {
+      "id": "t6-cut-in-8",
+      "track": "T6",
+      "scene": {
+        "name": "cut_in",
+        "ego_speed_mps": 15,
+        "lead_speed_mps": 12,
+        "initial_gap_m": 14,
+        "lead_events": [
+          {
+            "time_s": 0.0,
+            "acceleration_mps2": 0.0
+          },
+          {
+            "time_s": 3.0,
+            "acceleration_mps2": -2.0
+          }
+        ],
+        "merge_at_s": 2.0
+      },
+      "speed_mps": 15,
+      "lead_speed_mps": 12,
+      "gap_m": 14,
+      "merge_at_s": 2.0,
+      "gap_at_merge_m": 8,
+      "brake_mps2": 2,
+      "brake_start_s": 3.0,
+      "passed": true,
+      "geometry": [
+        {
+          "id": [
+            ">>",
+            ">>>",
+            0
+          ],
+          "length_m": 390.0,
+          "origin": [
+            20.0,
+            3.5
+          ],
+          "heading_rad": 0.0,
+          "width_m": 3.5
+        },
+        {
+          "id": [
+            ">>",
+            ">>>",
+            1
+          ],
+          "length_m": 390.0,
+          "origin": [
+            20.0,
+            0.0
+          ],
+          "heading_rad": 0.0,
+          "width_m": 3.5
+        }
+      ],
+      "driver": {
+        "renderer": "llvmpipe (LLVM 20.1.2, 256 bits)",
+        "vendor": "Mesa",
+        "version": "4.5 (Compatibility Profile) Mesa 25.2.8-0ubuntu0.24.04.4",
+        "physical_device_binding_verified": false,
+        "actual_msaa_samples": null
+      },
+      "event_ok": true,
+      "changed_both_cameras": true,
+      "alignment": [
+        {
+          "points": [
+            {
+              "side": "right",
+              "uv": [
+                713.6998025179088,
+                461.1447959975714
+              ],
+              "center": 149.0,
+              "shifted": [
+                102.0,
+                97.0
+              ],
+              "pavement": 101.0,
+              "contrast": 48.0,
+              "inside_control": 102.0
+            },
+            {
+              "side": "right",
+              "uv": [
+                647.4998476675718,
+                415.6748542839796
+              ],
+              "center": 149.0,
+              "shifted": [
+                97.0,
+                102.0
+              ],
+              "pavement": 94.0,
+              "contrast": 55.0,
+              "inside_control": 97.0
+            },
+            {
+              "side": "right",
+              "uv": [
+                610.7220862044355,
+                390.4137755542063
+              ],
+              "center": 149.0,
+              "shifted": [
+                105.0,
+                95.0
+              ],
+              "pavement": 98.0,
+              "contrast": 51.0,
+              "inside_control": 105.0
+            }
+          ],
+          "match_count": 3,
+          "passed": true
+        }
+      ],
+      "capture_states": [
+        {
+          "t": 0.0,
+          "in_lane": false,
+          "gap": 14.0,
+          "speed": 12
+        },
+        {
+          "t": 1.9500000000000002,
+          "in_lane": false,
+          "gap": 8.150000000000045,
+          "speed": 12.0
+        },
+        {
+          "t": 2.0,
+          "in_lane": true,
+          "gap": 8.00000000000005,
+          "speed": 12.0
+        }
+      ],
+      "captures": [
+        {
+          "step": 1,
+          "source_sha256": {
+            "road": "590f8095a81caf50113c0c7639b71ec90fc425a86dc8d95aef5d4ec6228422bd",
+            "wide": "ded975328789070a7db0028262f71695e917eb0ef838dbc1a6247b5ff392d9b2"
+          },
+          "canvas_sha256": [
+            "11ba8c25d3ec5c0207e82720f625e343bc3d37c1de3db79c1d2b8c84e597259c",
+            "6d1accde2cd7349c0bee7beed2d38c7ad23cae3b9043ab6a5244b0c20fe8b2bb"
+          ],
+          "baseline_tensor_sha256": "1e9548b144c0c134fb796fef9d8d5faf6967b9f328eb9a9faba89bb3a0d3a568",
+          "actual_tensor_sha256": "0f4030e5f233babe8a247c580b5f422d0bb75028b089b90ccb7a5c38fec4c3f9"
+        },
+        {
+          "step": 2,
+          "source_sha256": {
+            "road": "620526778570775cc6a1fab59d5bafed7e552a838ab450f57e763cd6073fccce",
+            "wide": "ffb85d6ec33a085b63019a9d6c00c902adc18cc67d8a08f6813acba1a3523f70"
+          },
+          "canvas_sha256": [
+            "0f79fb65da5f04cf527196934d44e5cd5928f25e41fa62e276ab7abd1874efe9",
+            "1aeeecb479667a046e538c5e7074e8b64171b9e749af37294bc36fc7b71480bb"
+          ],
+          "baseline_tensor_sha256": "4461acb26350c0ad1d2635544e3251dbb2951b587189b61423c8819bf074216a",
+          "actual_tensor_sha256": "93a3563481e06f4a730842d3ff4d1e7375d0a845a2559fc0f02f689b85a35e76"
+        },
+        {
+          "step": 3,
+          "source_sha256": {
+            "road": "cebccd84ca9ee3ad25d6169da8a26c70d37449f27535896af7331080fa822b17",
+            "wide": "ab24879b3429d84dfc12f29ce15c759fc72ff59eb84477d66b56b876f86e3ec4"
+          },
+          "canvas_sha256": [
+            "f95c3935242b2d4dfbb7759a0eadccd5966946706a25cba952fc23fe79fa18f5",
+            "faf5cba71be5d1de949d75930565dc563cb98b1a586fbb4e020a17ba5a6b9c06"
+          ],
+          "baseline_tensor_sha256": "1698eca11be17b0674b5142d1b73eb74ea5b59c590cfc45da12f4bed10c84fd4",
+          "actual_tensor_sha256": "bd2e6fee3408e4ca5c05718f714c59d7a3e47e0acf3bcdca14e12922c5165c1c"
+        }
+      ],
+      "road_coverage_ok": true
+    },
+    {
+      "id": "t6-cut-in-12",
+      "track": "T6",
+      "scene": {
+        "name": "cut_in",
+        "ego_speed_mps": 15,
+        "lead_speed_mps": 12,
+        "initial_gap_m": 18,
+        "lead_events": [
+          {
+            "time_s": 0.0,
+            "acceleration_mps2": 0.0
+          },
+          {
+            "time_s": 3.0,
+            "acceleration_mps2": -2.0
+          }
+        ],
+        "merge_at_s": 2.0
+      },
+      "speed_mps": 15,
+      "lead_speed_mps": 12,
+      "gap_m": 18,
+      "merge_at_s": 2.0,
+      "gap_at_merge_m": 12,
+      "brake_mps2": 2,
+      "brake_start_s": 3.0,
+      "passed": true,
+      "geometry": [
+        {
+          "id": [
+            ">>",
+            ">>>",
+            0
+          ],
+          "length_m": 390.0,
+          "origin": [
+            20.0,
+            3.5
+          ],
+          "heading_rad": 0.0,
+          "width_m": 3.5
+        },
+        {
+          "id": [
+            ">>",
+            ">>>",
+            1
+          ],
+          "length_m": 390.0,
+          "origin": [
+            20.0,
+            0.0
+          ],
+          "heading_rad": 0.0,
+          "width_m": 3.5
+        }
+      ],
+      "driver": {
+        "renderer": "llvmpipe (LLVM 20.1.2, 256 bits)",
+        "vendor": "Mesa",
+        "version": "4.5 (Compatibility Profile) Mesa 25.2.8-0ubuntu0.24.04.4",
+        "physical_device_binding_verified": false,
+        "actual_msaa_samples": null
+      },
+      "event_ok": true,
+      "changed_both_cameras": true,
+      "alignment": [
+        {
+          "points": [
+            {
+              "side": "right",
+              "uv": [
+                713.6998025179088,
+                461.1447959975714
+              ],
+              "center": 149.0,
+              "shifted": [
+                102.0,
+                97.0
+              ],
+              "pavement": 101.0,
+              "contrast": 48.0,
+              "inside_control": 102.0
+            },
+            {
+              "side": "right",
+              "uv": [
+                647.4998476675718,
+                415.6748542839796
+              ],
+              "center": 149.0,
+              "shifted": [
+                97.0,
+                102.0
+              ],
+              "pavement": 94.0,
+              "contrast": 55.0,
+              "inside_control": 97.0
+            },
+            {
+              "side": "right",
+              "uv": [
+                610.7220862044355,
+                390.4137755542063
+              ],
+              "center": 149.0,
+              "shifted": [
+                105.0,
+                95.0
+              ],
+              "pavement": 98.0,
+              "contrast": 51.0,
+              "inside_control": 105.0
+            }
+          ],
+          "match_count": 3,
+          "passed": true
+        }
+      ],
+      "capture_states": [
+        {
+          "t": 0.0,
+          "in_lane": false,
+          "gap": 18.0,
+          "speed": 12
+        },
+        {
+          "t": 1.9500000000000002,
+          "in_lane": false,
+          "gap": 12.150000000000052,
+          "speed": 12.0
+        },
+        {
+          "t": 2.0,
+          "in_lane": true,
+          "gap": 12.000000000000057,
+          "speed": 12.0
+        }
+      ],
+      "captures": [
+        {
+          "step": 1,
+          "source_sha256": {
+            "road": "2b7193e8eec4fcd748e3a9bc5273b9f445680c910d2ffeb17be632121559e7ed",
+            "wide": "72e8a06da4080631c54850bc18c5f68920353c5dc0e380f740e6f49fb7720ebc"
+          },
+          "canvas_sha256": [
+            "1caeb452eebdc2f55fc37385ec6c0debb664c311930b02d07da2168b3372d069",
+            "b9e16e6ef48c7ed4d4718a5aec01097797a865ffb5ac2d17c940aed118c1341d"
+          ],
+          "baseline_tensor_sha256": "b6d82c7aefcce4ca2d5fb93d31327e9ef31f9d621e6103cc7928f8d30e03f755",
+          "actual_tensor_sha256": "a03a06b40cf25e83367f3ec825fe5427130729599a568c18ff52f7ad0ded637a"
+        },
+        {
+          "step": 2,
+          "source_sha256": {
+            "road": "7413b02c567856cc70dbe0d00ab9a2f813cc6228b10749d9f92a6a4e8822bf4f",
+            "wide": "80e915325e04942a863c72fb55d92a7e7410e9d34b6be6c1664877870c24399f"
+          },
+          "canvas_sha256": [
+            "65ae13a9b095e5ec8b26a59ad29d487c8b6f9b3e8d065f670d09438939b0d12f",
+            "f299713d98cc9650da33aa212ef03d3b827b51541e578522226d715d23ea0d3a"
+          ],
+          "baseline_tensor_sha256": "78dde5bfe836c030fdfb9a120192a70295945d4a8433dae6fc36cfda129e2f87",
+          "actual_tensor_sha256": "352f2fecee09f9b6eb32d4d3525156f2046c243bcde3dad1b2f0c9850741bc5d"
+        },
+        {
+          "step": 3,
+          "source_sha256": {
+            "road": "3af1e88cf248982153741d9890d86350640c27232e496693793be6f6257ec3e0",
+            "wide": "e5ba75ea0775fc2d6d0b9927628855cf7037469794cf3ed466b35d6f1ad08714"
+          },
+          "canvas_sha256": [
+            "4a5612e55a0afd2e832ad7114f5365fcdcb8ceb3a8aa5bd8300f1bcd08f68777",
+            "7b27b44d6f6722e3188fd2e38c7b32bd6231a89e0fa71f765cc027a9c2d78c33"
+          ],
+          "baseline_tensor_sha256": "4939bf7c0a27e985338f797461f24df5cbbbfbdd4c4ace8dbeb16496fa2aa3b2",
+          "actual_tensor_sha256": "f89cd57f2b463e54da640828b399d1912a75720b3c3f15b2e005690bddcb9104"
+        }
+      ],
+      "road_coverage_ok": true
+    }
+  ],
+  "core_sha256": "8b0372f1df91a930f18b2551f7fde5d5687e21bc79dee9ecd0dd2018cba72490",
+  "sdk_sha256": "27cd80fb1c06feaa7da8b5658cce918d1e3ab71c304a0c0ce42e30688ac008f3",
+  "load_order": "core-first",
+  "panda_version": "1.10.13",
+  "onnxruntime_imported": false,
+  "server_returncode": 0,
+  "child_finalized_before_server_stop": true,
+  "source_manifest_sha256": "ae37d8cfcbb1f1542eeeb55f47177d85aee5296b28a791d62d1964b2b4a31f52",
+  "camera_process_returncode": 0,
+  "runtime_source": "491a00ddf66f28ebc01cbfc6f8a625bf51465f4a"
+}
