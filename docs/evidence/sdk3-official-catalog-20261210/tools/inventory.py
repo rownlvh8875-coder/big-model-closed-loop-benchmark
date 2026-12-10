@@ -1,4 +1,5 @@
 """Compare the fully paginated official model inventory with the frozen baseline."""
+from argparse import ArgumentParser
 from hashlib import sha256
 import json
 from pathlib import Path, PurePosixPath
@@ -52,12 +53,17 @@ def tree(revision):
 
 
 if __name__ == '__main__':
+    parser = ArgumentParser(description=__doc__)
+    parser.add_argument('--revision', default='main')
+    args = parser.parse_args()
+    if not re.fullmatch(r'(?:main|[0-9a-f]{40})', args.revision):
+        parser.error('expected main or a 40-digit commit')
     baseline = json.loads(BASELINE.read_bytes())
     previous, pages_before = tree(baseline['revision'])
     fingerprint = lambda rows: {(r['path'],r['sha256'],r['bytes']) for r in rows}
     if fingerprint(previous) != fingerprint(baseline['models']):
         raise ValueError('Official frozen tree differs from the 13-model published inventory')
-    meta, _ = get(f'{HF}{API}/revision/main')
+    meta, _ = get(f'{HF}{API}/revision/{args.revision}')
     revision = meta['sha']
     if meta['id'] != 'commaai/openpilot_driving_models' or not re.fullmatch(r'[0-9a-f]{40}',revision):
         raise ValueError('Latest official main metadata missing required repo and revision')
