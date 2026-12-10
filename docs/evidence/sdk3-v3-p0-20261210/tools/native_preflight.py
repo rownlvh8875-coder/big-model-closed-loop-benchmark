@@ -40,7 +40,7 @@ def lane_check(provider, lane, station):
         if mark['paint_color']!='white' or not (90<=x<874 and 0<=y<604):
             continue
         sign = 1 if mark['side']=='left' else -1
-        pavement=median(luma[y,x+sign*dx] for dx in range(70,91))
+        pavement=float(median(luma[y,x+sign*dx] for dx in range(70,91)))
         center=float(luma[y,x])
         controls=[float(luma[y,x-32]),float(luma[y,x+32])]
         evidence.append(dict(side=mark['side'],uv=[u,v],center=center,shifted=controls,
@@ -86,7 +86,7 @@ def t4(case,folder):
             optical=[lane_check(provider,lanes[i],float(lanes[i].length)*fraction)
                      for i,fraction in ((0,.12),(len(lanes)-1,.20))]
         moved=all(inputs.rows[0]['source_sha256'][r]!=inputs.rows[1]['source_sha256'][r] for r in ('road','wide'))
-        passed=radius_ok and moved and all(x['passed'] for x in optical) and length>0
+        passed=bool(radius_ok and moved and all(x['passed'] for x in optical) and length>0)
         return dict(passed=passed,geometry=geometry,driver=driver,required_steps=math.ceil(length/(DT*speed)),
                     ends_by_step_cap=math.ceil(length/(DT*speed))<=1200,observed_radii=bends,radius_ok=radius_ok,
                     captures=inputs.rows,alignment=optical,changed_both_cameras=moved)
