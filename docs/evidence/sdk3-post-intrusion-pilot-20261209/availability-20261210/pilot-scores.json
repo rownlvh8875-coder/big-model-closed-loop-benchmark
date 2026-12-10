@@ -1,0 +1,882 @@
+{
+  "protocol": "sdk3-post-intrusion-pilot-v1",
+  "official_only_lateral_subset": true,
+  "results": [
+    {
+      "model": "cd210",
+      "case": "in_ramp-20261109-in_ramp",
+      "verified": false,
+      "processes_verified": 0,
+      "graph_calls_verified": 0,
+      "status": "NO_MODEL_TRIAL_STARTED"
+    },
+    {
+      "model": "md-v3",
+      "case": "in_ramp-20261109-in_ramp",
+      "verified": false,
+      "processes_verified": 0,
+      "graph_calls_verified": 0,
+      "status": "NO_MODEL_TRIAL_STARTED"
+    },
+    {
+      "model": "light-speed",
+      "case": "in_ramp-20261109-in_ramp",
+      "verified": false,
+      "processes_verified": 0,
+      "graph_calls_verified": 0,
+      "status": "NO_MODEL_TRIAL_STARTED"
+    },
+    {
+      "model": "light-speed-2",
+      "case": "in_ramp-20261109-in_ramp",
+      "verified": false,
+      "processes_verified": 0,
+      "graph_calls_verified": 0,
+      "status": "NO_MODEL_TRIAL_STARTED"
+    },
+    {
+      "model": "fairy-tale",
+      "case": "in_ramp-20261109-in_ramp",
+      "verified": false,
+      "processes_verified": 0,
+      "graph_calls_verified": 0,
+      "status": "NO_MODEL_TRIAL_STARTED"
+    },
+    {
+      "model": "cd210",
+      "case": "fixed55-20261109-s_curve_left_right",
+      "verified": true,
+      "processes_verified": 2,
+      "graph_calls_verified": 1452,
+      "official_v2_lateral_score": 95.67111647637917,
+      "exploratory_lateral_score": 96.12678842623399,
+      "official_traversal_passed": true,
+      "exploratory_traversal_passed": true,
+      "strict_repeat_passed": true,
+      "proof": [
+        {
+          "official": {
+            "passed": true,
+            "intrusion": false,
+            "progress": 1.0,
+            "margin": 0.5671116476379162,
+            "distance_m": 144.81951098842043,
+            "min_margin_m": 0.43719106271340136,
+            "steps": 363
+          },
+          "exploratory": {
+            "passed": true,
+            "progress": 1.0,
+            "margin": 0.6126788426233988,
+            "steps": 363
+          },
+          "original_outcome": "FULL_S_COMPLETED",
+          "pilot": {
+            "protocol": "sdk3-post-intrusion-pilot-v1",
+            "official_prefix": {
+              "step": 363,
+              "outcome": "FULL_S_COMPLETED",
+              "route": {
+                "lane_index": 2,
+                "lane_id": "('1C0_1_', '2C0_0_', 1)",
+                "longitudinal_m": 45.30556412097337,
+                "length_m": 45.11676116405342,
+                "lateral_right_m": -0.4128089372865986,
+                "lane_width_m": 3.5,
+                "half_width_m": 0.9,
+                "intrusion_m": 0.0,
+                "heading_error_rad": 0.02721092725056784,
+                "terminal_crossed": true
+              }
+            },
+            "exploratory_status": "GATE_REACHED",
+            "exploratory_traversal_passed": true,
+            "max_intrusion_m": 0.0,
+            "first_over_10cm_step": null,
+            "original_intrusion_steps": 0,
+            "first_shared_crossing_step": null,
+            "first_stable_merge_step": null,
+            "first_stable_recovery_step": null,
+            "gate_station_m": 45.11676116405342,
+            "limits": {
+              "stable_steps": 20,
+              "s_curve_tolerance_m": 0.1
+            }
+          }
+        },
+        {
+          "official": {
+            "passed": true,
+            "intrusion": false,
+            "progress": 1.0,
+            "margin": 0.5671116476379162,
+            "distance_m": 144.81951098842043,
+            "min_margin_m": 0.43719106271340136,
+            "steps": 363
+          },
+          "exploratory": {
+            "passed": true,
+            "progress": 1.0,
+            "margin": 0.6126788426233988,
+            "steps": 363
+          },
+          "original_outcome": "FULL_S_COMPLETED",
+          "pilot": {
+            "protocol": "sdk3-post-intrusion-pilot-v1",
+            "official_prefix": {
+              "step": 363,
+              "outcome": "FULL_S_COMPLETED",
+              "route": {
+                "lane_index": 2,
+                "lane_id": "('1C0_1_', '2C0_0_', 1)",
+                "longitudinal_m": 45.30556412097337,
+                "length_m": 45.11676116405342,
+                "lateral_right_m": -0.4128089372865986,
+                "lane_width_m": 3.5,
+                "half_width_m": 0.9,
+                "intrusion_m": 0.0,
+                "heading_error_rad": 0.02721092725056784,
+                "terminal_crossed": true
+              }
+            },
+            "exploratory_status": "GATE_REACHED",
+            "exploratory_traversal_passed": true,
+            "max_intrusion_m": 0.0,
+            "first_over_10cm_step": null,
+            "original_intrusion_steps": 0,
+            "first_shared_crossing_step": null,
+            "first_stable_merge_step": null,
+            "first_stable_recovery_step": null,
+            "gate_station_m": 45.11676116405342,
+            "limits": {
+              "stable_steps": 20,
+              "s_curve_tolerance_m": 0.1
+            }
+          }
+        }
+      ]
+    },
+    {
+      "model": "md-v3",
+      "case": "fixed55-20261109-s_curve_left_right",
+      "verified": true,
+      "processes_verified": 2,
+      "graph_calls_verified": 722,
+      "official_v2_lateral_score": 16.41580550978943,
+      "exploratory_lateral_score": 17.089524581790304,
+      "official_traversal_passed": false,
+      "exploratory_traversal_passed": false,
+      "strict_repeat_passed": true,
+      "proof": [
+        {
+          "official": {
+            "passed": false,
+            "intrusion": true,
+            "progress": 0.8207902754894714,
+            "margin": 0.14573800396758138,
+            "distance_m": 118.86644632043614,
+            "min_margin_m": -0.0032759575787594253,
+            "steps": 298
+          },
+          "exploratory": {
+            "passed": false,
+            "progress": 0.8544762290895153,
+            "margin": 0.0,
+            "steps": 361
+          },
+          "original_outcome": "LANE_INTRUSION",
+          "pilot": {
+            "protocol": "sdk3-post-intrusion-pilot-v1",
+            "official_prefix": {
+              "step": 298,
+              "outcome": "LANE_INTRUSION",
+              "route": {
+                "lane_index": 2,
+                "lane_id": "('1C0_1_', '2C0_0_', 1)",
+                "longitudinal_m": 19.56987556223841,
+                "length_m": 45.11676116405342,
+                "lateral_right_m": 0.8532759575787594,
+                "lane_width_m": 3.5,
+                "half_width_m": 0.9,
+                "intrusion_m": 0.0032759575787593143,
+                "heading_error_rad": -0.021378830626955947,
+                "terminal_crossed": false
+              }
+            },
+            "exploratory_status": "GATE_REACHED",
+            "exploratory_traversal_passed": false,
+            "max_intrusion_m": 0.4179496987363094,
+            "first_over_10cm_step": 310,
+            "original_intrusion_steps": 64,
+            "first_shared_crossing_step": null,
+            "first_stable_merge_step": null,
+            "first_stable_recovery_step": null,
+            "gate_station_m": 45.11676116405342,
+            "limits": {
+              "stable_steps": 20,
+              "s_curve_tolerance_m": 0.1
+            }
+          }
+        },
+        {
+          "official": {
+            "passed": false,
+            "intrusion": true,
+            "progress": 0.8207902754894714,
+            "margin": 0.14573800396758138,
+            "distance_m": 118.86644632043614,
+            "min_margin_m": -0.0032759575787594253,
+            "steps": 298
+          },
+          "exploratory": {
+            "passed": false,
+            "progress": 0.8544762290895153,
+            "margin": 0.0,
+            "steps": 361
+          },
+          "original_outcome": "LANE_INTRUSION",
+          "pilot": {
+            "protocol": "sdk3-post-intrusion-pilot-v1",
+            "official_prefix": {
+              "step": 298,
+              "outcome": "LANE_INTRUSION",
+              "route": {
+                "lane_index": 2,
+                "lane_id": "('1C0_1_', '2C0_0_', 1)",
+                "longitudinal_m": 19.56987556223841,
+                "length_m": 45.11676116405342,
+                "lateral_right_m": 0.8532759575787594,
+                "lane_width_m": 3.5,
+                "half_width_m": 0.9,
+                "intrusion_m": 0.0032759575787593143,
+                "heading_error_rad": -0.021378830626955947,
+                "terminal_crossed": false
+              }
+            },
+            "exploratory_status": "GATE_REACHED",
+            "exploratory_traversal_passed": false,
+            "max_intrusion_m": 0.4179496987363094,
+            "first_over_10cm_step": 310,
+            "original_intrusion_steps": 64,
+            "first_shared_crossing_step": null,
+            "first_stable_merge_step": null,
+            "first_stable_recovery_step": null,
+            "gate_station_m": 45.11676116405342,
+            "limits": {
+              "stable_steps": 20,
+              "s_curve_tolerance_m": 0.1
+            }
+          }
+        }
+      ]
+    },
+    {
+      "model": "light-speed",
+      "case": "fixed55-20261109-s_curve_left_right",
+      "verified": true,
+      "processes_verified": 2,
+      "graph_calls_verified": 722,
+      "official_v2_lateral_score": 16.25644896000051,
+      "exploratory_lateral_score": 17.042531916544192,
+      "official_traversal_passed": false,
+      "exploratory_traversal_passed": false,
+      "strict_repeat_passed": true,
+      "proof": [
+        {
+          "official": {
+            "passed": false,
+            "intrusion": true,
+            "progress": 0.8128224480000256,
+            "margin": 0.11155938304930525,
+            "distance_m": 117.71254943977449,
+            "min_margin_m": -0.005145927998421507,
+            "steps": 295
+          },
+          "exploratory": {
+            "passed": false,
+            "progress": 0.8521265958272095,
+            "margin": 0.0,
+            "steps": 361
+          },
+          "original_outcome": "LANE_INTRUSION",
+          "pilot": {
+            "protocol": "sdk3-post-intrusion-pilot-v1",
+            "official_prefix": {
+              "step": 295,
+              "outcome": "LANE_INTRUSION",
+              "route": {
+                "lane_index": 2,
+                "lane_id": "('1C0_1_', '2C0_0_', 1)",
+                "longitudinal_m": 18.41602977753125,
+                "length_m": 45.11676116405342,
+                "lateral_right_m": 0.8551459279984215,
+                "lane_width_m": 3.5,
+                "half_width_m": 0.9,
+                "intrusion_m": 0.005145927998421396,
+                "heading_error_rad": -0.017544417118261546,
+                "terminal_crossed": false
+              }
+            },
+            "exploratory_status": "GATE_REACHED",
+            "exploratory_traversal_passed": false,
+            "max_intrusion_m": 0.3753861489745858,
+            "first_over_10cm_step": 309,
+            "original_intrusion_steps": 67,
+            "first_shared_crossing_step": null,
+            "first_stable_merge_step": null,
+            "first_stable_recovery_step": null,
+            "gate_station_m": 45.11676116405342,
+            "limits": {
+              "stable_steps": 20,
+              "s_curve_tolerance_m": 0.1
+            }
+          }
+        },
+        {
+          "official": {
+            "passed": false,
+            "intrusion": true,
+            "progress": 0.8128224480000256,
+            "margin": 0.11155938304930525,
+            "distance_m": 117.71254943977449,
+            "min_margin_m": -0.005145927998421507,
+            "steps": 295
+          },
+          "exploratory": {
+            "passed": false,
+            "progress": 0.8521265958272095,
+            "margin": 0.0,
+            "steps": 361
+          },
+          "original_outcome": "LANE_INTRUSION",
+          "pilot": {
+            "protocol": "sdk3-post-intrusion-pilot-v1",
+            "official_prefix": {
+              "step": 295,
+              "outcome": "LANE_INTRUSION",
+              "route": {
+                "lane_index": 2,
+                "lane_id": "('1C0_1_', '2C0_0_', 1)",
+                "longitudinal_m": 18.41602977753125,
+                "length_m": 45.11676116405342,
+                "lateral_right_m": 0.8551459279984215,
+                "lane_width_m": 3.5,
+                "half_width_m": 0.9,
+                "intrusion_m": 0.005145927998421396,
+                "heading_error_rad": -0.017544417118261546,
+                "terminal_crossed": false
+              }
+            },
+            "exploratory_status": "GATE_REACHED",
+            "exploratory_traversal_passed": false,
+            "max_intrusion_m": 0.3753861489745858,
+            "first_over_10cm_step": 309,
+            "original_intrusion_steps": 67,
+            "first_shared_crossing_step": null,
+            "first_stable_merge_step": null,
+            "first_stable_recovery_step": null,
+            "gate_station_m": 45.11676116405342,
+            "limits": {
+              "stable_steps": 20,
+              "s_curve_tolerance_m": 0.1
+            }
+          }
+        }
+      ]
+    },
+    {
+      "model": "light-speed-2",
+      "case": "fixed55-20261109-s_curve_left_right",
+      "verified": true,
+      "processes_verified": 2,
+      "graph_calls_verified": 724,
+      "official_v2_lateral_score": 18.48015068285867,
+      "exploratory_lateral_score": 91.0610963136066,
+      "official_traversal_passed": false,
+      "exploratory_traversal_passed": true,
+      "strict_repeat_passed": true,
+      "proof": [
+        {
+          "official": {
+            "passed": false,
+            "intrusion": true,
+            "progress": 0.9240075341429335,
+            "margin": 0.1216775242173753,
+            "distance_m": 133.81431924419581,
+            "min_margin_m": -0.0051429900294849284,
+            "steps": 335
+          },
+          "exploratory": {
+            "passed": true,
+            "progress": 1.0,
+            "margin": 0.10610963136066012,
+            "steps": 362
+          },
+          "original_outcome": "LANE_INTRUSION",
+          "pilot": {
+            "protocol": "sdk3-post-intrusion-pilot-v1",
+            "official_prefix": {
+              "step": 335,
+              "outcome": "LANE_INTRUSION",
+              "route": {
+                "lane_index": 2,
+                "lane_id": "('1C0_1_', '2C0_0_', 1)",
+                "longitudinal_m": 34.517820567611,
+                "length_m": 45.11676116405342,
+                "lateral_right_m": 0.8551429900294849,
+                "lane_width_m": 3.5,
+                "half_width_m": 0.9,
+                "intrusion_m": 0.005142990029484817,
+                "heading_error_rad": -0.01446489863538239,
+                "terminal_crossed": false
+              }
+            },
+            "exploratory_status": "GATE_REACHED",
+            "exploratory_traversal_passed": true,
+            "max_intrusion_m": 0.03610663712227469,
+            "first_over_10cm_step": null,
+            "original_intrusion_steps": 18,
+            "first_shared_crossing_step": null,
+            "first_stable_merge_step": null,
+            "first_stable_recovery_step": null,
+            "gate_station_m": 45.11676116405342,
+            "limits": {
+              "stable_steps": 20,
+              "s_curve_tolerance_m": 0.1
+            }
+          }
+        },
+        {
+          "official": {
+            "passed": false,
+            "intrusion": true,
+            "progress": 0.9240075341429335,
+            "margin": 0.1216775242173753,
+            "distance_m": 133.81431924419581,
+            "min_margin_m": -0.0051429900294849284,
+            "steps": 335
+          },
+          "exploratory": {
+            "passed": true,
+            "progress": 1.0,
+            "margin": 0.10610963136066012,
+            "steps": 362
+          },
+          "original_outcome": "LANE_INTRUSION",
+          "pilot": {
+            "protocol": "sdk3-post-intrusion-pilot-v1",
+            "official_prefix": {
+              "step": 335,
+              "outcome": "LANE_INTRUSION",
+              "route": {
+                "lane_index": 2,
+                "lane_id": "('1C0_1_', '2C0_0_', 1)",
+                "longitudinal_m": 34.517820567611,
+                "length_m": 45.11676116405342,
+                "lateral_right_m": 0.8551429900294849,
+                "lane_width_m": 3.5,
+                "half_width_m": 0.9,
+                "intrusion_m": 0.005142990029484817,
+                "heading_error_rad": -0.01446489863538239,
+                "terminal_crossed": false
+              }
+            },
+            "exploratory_status": "GATE_REACHED",
+            "exploratory_traversal_passed": true,
+            "max_intrusion_m": 0.03610663712227469,
+            "first_over_10cm_step": null,
+            "original_intrusion_steps": 18,
+            "first_shared_crossing_step": null,
+            "first_stable_merge_step": null,
+            "first_stable_recovery_step": null,
+            "gate_station_m": 45.11676116405342,
+            "limits": {
+              "stable_steps": 20,
+              "s_curve_tolerance_m": 0.1
+            }
+          }
+        }
+      ]
+    },
+    {
+      "model": "fairy-tale",
+      "case": "fixed55-20261109-s_curve_left_right",
+      "verified": true,
+      "processes_verified": 2,
+      "graph_calls_verified": 724,
+      "official_v2_lateral_score": 91.02950499312591,
+      "exploratory_lateral_score": 91.97376762542844,
+      "official_traversal_passed": true,
+      "exploratory_traversal_passed": true,
+      "strict_repeat_passed": true,
+      "proof": [
+        {
+          "official": {
+            "passed": true,
+            "intrusion": false,
+            "progress": 1.0,
+            "margin": 0.1029504993125907,
+            "distance_m": 144.81951098842043,
+            "min_margin_m": 0.04574323078017384,
+            "steps": 362
+          },
+          "exploratory": {
+            "passed": true,
+            "progress": 1.0,
+            "margin": 0.19737676254284434,
+            "steps": 362
+          },
+          "original_outcome": "FULL_S_COMPLETED",
+          "pilot": {
+            "protocol": "sdk3-post-intrusion-pilot-v1",
+            "official_prefix": {
+              "step": 362,
+              "outcome": "FULL_S_COMPLETED",
+              "route": {
+                "lane_index": 2,
+                "lane_id": "('1C0_1_', '2C0_0_', 1)",
+                "longitudinal_m": 45.436885417932956,
+                "length_m": 45.11676116405342,
+                "lateral_right_m": 0.5835859028755905,
+                "lane_width_m": 3.5,
+                "half_width_m": 0.9,
+                "intrusion_m": 0.0,
+                "heading_error_rad": 0.06590346509474809,
+                "terminal_crossed": true
+              }
+            },
+            "exploratory_status": "GATE_REACHED",
+            "exploratory_traversal_passed": true,
+            "max_intrusion_m": 0.0,
+            "first_over_10cm_step": null,
+            "original_intrusion_steps": 0,
+            "first_shared_crossing_step": null,
+            "first_stable_merge_step": null,
+            "first_stable_recovery_step": null,
+            "gate_station_m": 45.11676116405342,
+            "limits": {
+              "stable_steps": 20,
+              "s_curve_tolerance_m": 0.1
+            }
+          }
+        },
+        {
+          "official": {
+            "passed": true,
+            "intrusion": false,
+            "progress": 1.0,
+            "margin": 0.1029504993125907,
+            "distance_m": 144.81951098842043,
+            "min_margin_m": 0.04574323078017384,
+            "steps": 362
+          },
+          "exploratory": {
+            "passed": true,
+            "progress": 1.0,
+            "margin": 0.19737676254284434,
+            "steps": 362
+          },
+          "original_outcome": "FULL_S_COMPLETED",
+          "pilot": {
+            "protocol": "sdk3-post-intrusion-pilot-v1",
+            "official_prefix": {
+              "step": 362,
+              "outcome": "FULL_S_COMPLETED",
+              "route": {
+                "lane_index": 2,
+                "lane_id": "('1C0_1_', '2C0_0_', 1)",
+                "longitudinal_m": 45.436885417932956,
+                "length_m": 45.11676116405342,
+                "lateral_right_m": 0.5835859028755905,
+                "lane_width_m": 3.5,
+                "half_width_m": 0.9,
+                "intrusion_m": 0.0,
+                "heading_error_rad": 0.06590346509474809,
+                "terminal_crossed": true
+              }
+            },
+            "exploratory_status": "GATE_REACHED",
+            "exploratory_traversal_passed": true,
+            "max_intrusion_m": 0.0,
+            "first_over_10cm_step": null,
+            "original_intrusion_steps": 0,
+            "first_shared_crossing_step": null,
+            "first_stable_merge_step": null,
+            "first_stable_recovery_step": null,
+            "gate_station_m": 45.11676116405342,
+            "limits": {
+              "stable_steps": 20,
+              "s_curve_tolerance_m": 0.1
+            }
+          }
+        }
+      ]
+    },
+    {
+      "model": "cd210",
+      "case": "fixed55-20261109-s_curve_right_left",
+      "verified": true,
+      "processes_verified": 2,
+      "graph_calls_verified": 1448,
+      "official_v2_lateral_score": 91.31304701846345,
+      "exploratory_lateral_score": 92.22746312178309,
+      "official_traversal_passed": true,
+      "exploratory_traversal_passed": true,
+      "strict_repeat_passed": true,
+      "proof": [
+        {
+          "official": {
+            "passed": true,
+            "intrusion": false,
+            "progress": 1.0,
+            "margin": 0.13130470184634477,
+            "distance_m": 144.81951098842043,
+            "min_margin_m": 0.07476357768681507,
+            "steps": 362
+          },
+          "exploratory": {
+            "passed": true,
+            "progress": 1.0,
+            "margin": 0.22274631217830848,
+            "steps": 362
+          },
+          "original_outcome": "FULL_S_COMPLETED",
+          "pilot": {
+            "protocol": "sdk3-post-intrusion-pilot-v1",
+            "official_prefix": {
+              "step": 362,
+              "outcome": "FULL_S_COMPLETED",
+              "route": {
+                "lane_index": 2,
+                "lane_id": "('1C0_1_', '2C0_0_', 1)",
+                "longitudinal_m": 45.199364460822295,
+                "length_m": 45.11676116405342,
+                "lateral_right_m": 0.18701004546080213,
+                "lane_width_m": 3.5,
+                "half_width_m": 0.9,
+                "intrusion_m": 0.0,
+                "heading_error_rad": -0.04478484434068634,
+                "terminal_crossed": true
+              }
+            },
+            "exploratory_status": "GATE_REACHED",
+            "exploratory_traversal_passed": true,
+            "max_intrusion_m": 0.0,
+            "first_over_10cm_step": null,
+            "original_intrusion_steps": 0,
+            "first_shared_crossing_step": null,
+            "first_stable_merge_step": null,
+            "first_stable_recovery_step": null,
+            "gate_station_m": 45.11676116405342,
+            "limits": {
+              "stable_steps": 20,
+              "s_curve_tolerance_m": 0.1
+            }
+          }
+        },
+        {
+          "official": {
+            "passed": true,
+            "intrusion": false,
+            "progress": 1.0,
+            "margin": 0.13130470184634477,
+            "distance_m": 144.81951098842043,
+            "min_margin_m": 0.07476357768681507,
+            "steps": 362
+          },
+          "exploratory": {
+            "passed": true,
+            "progress": 1.0,
+            "margin": 0.22274631217830848,
+            "steps": 362
+          },
+          "original_outcome": "FULL_S_COMPLETED",
+          "pilot": {
+            "protocol": "sdk3-post-intrusion-pilot-v1",
+            "official_prefix": {
+              "step": 362,
+              "outcome": "FULL_S_COMPLETED",
+              "route": {
+                "lane_index": 2,
+                "lane_id": "('1C0_1_', '2C0_0_', 1)",
+                "longitudinal_m": 45.199364460822295,
+                "length_m": 45.11676116405342,
+                "lateral_right_m": 0.18701004546080213,
+                "lane_width_m": 3.5,
+                "half_width_m": 0.9,
+                "intrusion_m": 0.0,
+                "heading_error_rad": -0.04478484434068634,
+                "terminal_crossed": true
+              }
+            },
+            "exploratory_status": "GATE_REACHED",
+            "exploratory_traversal_passed": true,
+            "max_intrusion_m": 0.0,
+            "first_over_10cm_step": null,
+            "original_intrusion_steps": 0,
+            "first_shared_crossing_step": null,
+            "first_stable_merge_step": null,
+            "first_stable_recovery_step": null,
+            "gate_station_m": 45.11676116405342,
+            "limits": {
+              "stable_steps": 20,
+              "s_curve_tolerance_m": 0.1
+            }
+          }
+        }
+      ]
+    },
+    {
+      "model": "md-v3",
+      "case": "fixed55-20261109-s_curve_right_left",
+      "verified": false,
+      "processes_verified": 0,
+      "graph_calls_verified": 0,
+      "status": "INTERRUPTED_WITHOUT_FINAL_RECEIPT"
+    },
+    {
+      "model": "light-speed",
+      "case": "fixed55-20261109-s_curve_right_left",
+      "verified": false,
+      "processes_verified": 0,
+      "graph_calls_verified": 0,
+      "status": "NO_MODEL_TRIAL_STARTED"
+    },
+    {
+      "model": "light-speed-2",
+      "case": "fixed55-20261109-s_curve_right_left",
+      "verified": false,
+      "processes_verified": 0,
+      "graph_calls_verified": 0,
+      "status": "NO_MODEL_TRIAL_STARTED"
+    },
+    {
+      "model": "fairy-tale",
+      "case": "fixed55-20261109-s_curve_right_left",
+      "verified": false,
+      "processes_verified": 0,
+      "graph_calls_verified": 0,
+      "status": "NO_MODEL_TRIAL_STARTED"
+    },
+    {
+      "model": "cd210",
+      "case": "in_ramp-20261110-in_ramp",
+      "verified": false,
+      "processes_verified": 0,
+      "graph_calls_verified": 0,
+      "status": "NO_MODEL_TRIAL_STARTED"
+    },
+    {
+      "model": "md-v3",
+      "case": "in_ramp-20261110-in_ramp",
+      "verified": false,
+      "processes_verified": 0,
+      "graph_calls_verified": 0,
+      "status": "NO_MODEL_TRIAL_STARTED"
+    },
+    {
+      "model": "light-speed",
+      "case": "in_ramp-20261110-in_ramp",
+      "verified": false,
+      "processes_verified": 0,
+      "graph_calls_verified": 0,
+      "status": "NO_MODEL_TRIAL_STARTED"
+    },
+    {
+      "model": "light-speed-2",
+      "case": "in_ramp-20261110-in_ramp",
+      "verified": false,
+      "processes_verified": 0,
+      "graph_calls_verified": 0,
+      "status": "NO_MODEL_TRIAL_STARTED"
+    },
+    {
+      "model": "fairy-tale",
+      "case": "in_ramp-20261110-in_ramp",
+      "verified": false,
+      "processes_verified": 0,
+      "graph_calls_verified": 0,
+      "status": "NO_MODEL_TRIAL_STARTED"
+    },
+    {
+      "model": "cd210",
+      "case": "fixed55-20261110-s_curve_left_right",
+      "verified": false,
+      "processes_verified": 0,
+      "graph_calls_verified": 0,
+      "status": "NO_MODEL_TRIAL_STARTED"
+    },
+    {
+      "model": "md-v3",
+      "case": "fixed55-20261110-s_curve_left_right",
+      "verified": false,
+      "processes_verified": 0,
+      "graph_calls_verified": 0,
+      "status": "NO_MODEL_TRIAL_STARTED"
+    },
+    {
+      "model": "light-speed",
+      "case": "fixed55-20261110-s_curve_left_right",
+      "verified": false,
+      "processes_verified": 0,
+      "graph_calls_verified": 0,
+      "status": "NO_MODEL_TRIAL_STARTED"
+    },
+    {
+      "model": "light-speed-2",
+      "case": "fixed55-20261110-s_curve_left_right",
+      "verified": false,
+      "processes_verified": 0,
+      "graph_calls_verified": 0,
+      "status": "NO_MODEL_TRIAL_STARTED"
+    },
+    {
+      "model": "fairy-tale",
+      "case": "fixed55-20261110-s_curve_left_right",
+      "verified": false,
+      "processes_verified": 0,
+      "graph_calls_verified": 0,
+      "status": "NO_MODEL_TRIAL_STARTED"
+    },
+    {
+      "model": "cd210",
+      "case": "fixed55-20261110-s_curve_right_left",
+      "verified": false,
+      "processes_verified": 0,
+      "graph_calls_verified": 0,
+      "status": "NO_MODEL_TRIAL_STARTED"
+    },
+    {
+      "model": "md-v3",
+      "case": "fixed55-20261110-s_curve_right_left",
+      "verified": false,
+      "processes_verified": 0,
+      "graph_calls_verified": 0,
+      "status": "NO_MODEL_TRIAL_STARTED"
+    },
+    {
+      "model": "light-speed",
+      "case": "fixed55-20261110-s_curve_right_left",
+      "verified": false,
+      "processes_verified": 0,
+      "graph_calls_verified": 0,
+      "status": "NO_MODEL_TRIAL_STARTED"
+    },
+    {
+      "model": "light-speed-2",
+      "case": "fixed55-20261110-s_curve_right_left",
+      "verified": false,
+      "processes_verified": 0,
+      "graph_calls_verified": 0,
+      "status": "NO_MODEL_TRIAL_STARTED"
+    },
+    {
+      "model": "fairy-tale",
+      "case": "fixed55-20261110-s_curve_right_left",
+      "verified": false,
+      "processes_verified": 0,
+      "graph_calls_verified": 0,
+      "status": "NO_MODEL_TRIAL_STARTED"
+    }
+  ]
+}
