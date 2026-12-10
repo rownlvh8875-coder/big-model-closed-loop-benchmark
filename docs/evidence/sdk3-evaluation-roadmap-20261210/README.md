@@ -4,6 +4,8 @@
 
 이 문서는 평가 v2.0의 통과/실패 중심 점수에 더할 세부 지표와 시험 설계를 제안합니다. 이번 작업에서 모델 프로세스와 ONNX 호출은 각각 0회이며, 새 점수나 순위를 산출하지 않았습니다. 공식 v2.0 점수표와 [연구 진행 기록](../sdk3-research-closeout-20261208/README.md)은 그대로 둡니다. 지표 정의는 [지표 목록](metrics-catalog.json)에 구조화했습니다.
 
+**실행용 세부 기준**: 시험 행렬(모델당 44실행), 필수 기록 필드, 지표 정의, 100점 탐색 점수와 앵커, 단계별 상한은 [세부 평가 기준 v3.0 초안](evaluation-v3-criteria.md)과 [rubric-v3-draft.json](rubric-v3-draft.json)에 있습니다.
+
 ## 1. 배경
 
 [재검산](../sdk3-trajectory-audit-20261209/README.md)과 v1.0.0 공개 자료에서 확인된 사실입니다.

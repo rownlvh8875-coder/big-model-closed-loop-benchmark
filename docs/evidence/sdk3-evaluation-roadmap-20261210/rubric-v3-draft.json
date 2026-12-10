@@ -1,0 +1,267 @@
+{
+  "schema": "sdk3-rubric/3.0-draft",
+  "status": "draft_exploratory",
+  "official_ranking": "v2.0 unchanged",
+  "baseline_commit": "934848908ff1c4c53054f51bace40f1fb5a08c5b",
+  "date": "2026-12-10",
+  "scoring": "linear map between anchor_100 and anchor_0, clipped to [0,100]; section score = mean over executed runs; total = sum(section_weight * section_score/100)",
+  "coverage_rule": "report executed/planned per section; mark total 'partial' if any section < 0.80",
+  "termination": {
+    "continue_after_intrusion": true,
+    "stop_on": [
+      "route_end",
+      "time_limit_1200_steps",
+      "full_departure_center_beyond_edge_0.5m"
+    ]
+  },
+  "tests": {
+    "T1": 6,
+    "T2": 12,
+    "T3": 4,
+    "T4": 8,
+    "T5": 2,
+    "T6": 8,
+    "determinism_repeats": 4,
+    "total_per_model": 44
+  },
+  "sections": [
+    {
+      "name": "lane_keeping_precision",
+      "weight": 30,
+      "tests": [
+        "T1",
+        "T4"
+      ],
+      "metrics": [
+        {
+          "id": "P1_rms_offset",
+          "weight": 12,
+          "anchor_100": 0.1,
+          "anchor_0": 0.6,
+          "unit": "m",
+          "rationale": "0.10 m is a target for tight centering (best fixed-55 common-prefix RMS in the 2026-12-09 audit was about 0.20 m); 0.60 m leaves ~0.25 m margin to the 0.85 m intrusion threshold (half lane 1.75 - half width 0.9)"
+        },
+        {
+          "id": "P2_p95_abs_offset",
+          "weight": 8,
+          "anchor_100": 0.25,
+          "anchor_0": 1.0,
+          "unit": "m",
+          "rationale": "0.85 m equals intrusion onset; 1.00 m implies routine intrusion"
+        },
+        {
+          "id": "P3_abs_corner_cut_index",
+          "weight": 6,
+          "anchor_100": 0.0,
+          "anchor_0": 0.5,
+          "unit": "m",
+          "rationale": "inward mean offset over middle third of each curve; motivating symptom of the project"
+        },
+        {
+          "id": "P5_abs_gain_minus_1",
+          "weight": 4,
+          "anchor_100": 0.0,
+          "anchor_0": 0.5,
+          "unit": "-",
+          "rationale": "curvature tracking gain; 0.5 means half or 1.5x the road curvature"
+        }
+      ]
+    },
+    {
+      "name": "safety_margin",
+      "weight": 25,
+      "tests": [
+        "T1",
+        "T2",
+        "T4"
+      ],
+      "metrics": [
+        {
+          "id": "S1_max_intrusion",
+          "weight": 10,
+          "anchor_100": 0.01,
+          "anchor_0": 0.5,
+          "unit": "m",
+          "rationale": "62 of 65 first intrusions were <=10 mm (trajectory audit 2026-12-09); 0.50 m is a clear lane violation"
+        },
+        {
+          "id": "S3_recovery_time",
+          "weight": 5,
+          "anchor_100": 0.0,
+          "anchor_0": 5.0,
+          "unit": "s",
+          "rationale": "no recovery scores 0",
+          "no_recovery_score": 0
+        },
+        {
+          "id": "S4_tlc_p5",
+          "weight": 5,
+          "anchor_100": 3.0,
+          "anchor_0": 0.5,
+          "unit": "s",
+          "rationale": "TLC under 1 s is commonly treated as imminent departure"
+        },
+        {
+          "id": "S5_full_departure",
+          "weight": 5,
+          "anchor_100": "none",
+          "anchor_0": "present",
+          "unit": "bool",
+          "rationale": "binary"
+        }
+      ]
+    },
+    {
+      "name": "recovery_stability",
+      "weight": 20,
+      "tests": [
+        "T2",
+        "T3"
+      ],
+      "metrics": [
+        {
+          "id": "R1_settling_time",
+          "weight": 8,
+          "anchor_100": 1.0,
+          "anchor_0": 6.0,
+          "unit": "s",
+          "rationale": "settle to |offset|<=0.15 m held 1 s"
+        },
+        {
+          "id": "R2_overshoot",
+          "weight": 4,
+          "anchor_100": 0,
+          "anchor_0": 60,
+          "unit": "%",
+          "rationale": "opposite-side peak / initial offset"
+        },
+        {
+          "id": "R3_abs_steady_bias",
+          "weight": 4,
+          "anchor_100": 0.0,
+          "anchor_0": 0.3,
+          "unit": "m",
+          "rationale": "mean offset 3 s after settling"
+        },
+        {
+          "id": "R5_oscillation_onset_delay",
+          "weight": 4,
+          "anchor_100": ">200",
+          "anchor_0": 0,
+          "unit": "ms",
+          "rationale": "first injected delay with >=0.2 Hz amplitude above 0.3 m"
+        }
+      ]
+    },
+    {
+      "name": "comfort",
+      "weight": 10,
+      "tests": [
+        "T1"
+      ],
+      "metrics": [
+        {
+          "id": "C1_lateral_jerk_rms",
+          "weight": 6,
+          "anchor_100": 0.3,
+          "anchor_0": 2.0,
+          "unit": "m/s^3",
+          "rationale": "v^2 * dkappa/dt from applied curvature"
+        },
+        {
+          "id": "C2_steer_reversals_per_10s",
+          "weight": 4,
+          "anchor_100": 0,
+          "anchor_0": 6,
+          "unit": "count",
+          "rationale": "ignore |dkappa/dt| < 0.001 1/m/s"
+        }
+      ]
+    },
+    {
+      "name": "longitudinal",
+      "weight": 15,
+      "tests": [
+        "T6"
+      ],
+      "metrics": [
+        {
+          "id": "G1_min_ttc",
+          "weight": 8,
+          "anchor_100": 3.0,
+          "anchor_0": 0.5,
+          "unit": "s",
+          "rationale": "collision scores 0",
+          "collision_score": 0
+        },
+        {
+          "id": "G3_min_gap",
+          "weight": 4,
+          "anchor_100": 5.0,
+          "anchor_0": 0.5,
+          "unit": "m",
+          "rationale": "minimum gap to lead or stopped vehicle"
+        },
+        {
+          "id": "G4_decel_jerk_rms",
+          "weight": 3,
+          "anchor_100": 1.0,
+          "anchor_0": 8.0,
+          "unit": "m/s^3",
+          "rationale": "RMS of acceleration derivative during braking"
+        }
+      ]
+    }
+  ],
+  "attribution_rule": {
+    "window": "20 frames before first intrusion",
+    "perception": "mean lane-line error at 20 m > 0.30 m",
+    "planning": "perception <= 0.30 m and plan lateral at 2 s deviates >= 0.50 m from lane center",
+    "tracking": "else trajectory deviates >= 0.30 m from plan",
+    "status": "draft thresholds"
+  },
+  "statistics": {
+    "bootstrap": {
+      "resamples": 2000,
+      "unit": "T2 runs"
+    },
+    "paired": "Bradley-Terry on P1,S1,R1",
+    "discriminability": "between/within variance ratio, flag <1.0",
+    "stability": "leave-one-test-out Kendall tau min"
+  },
+  "phases": [
+    {
+      "id": "P0",
+      "models": [],
+      "model_runs": 0
+    },
+    {
+      "id": "P1",
+      "models": [
+        "cd210",
+        "1365126a",
+        "one_new_model"
+      ],
+      "max_model_runs": 132
+    },
+    {
+      "id": "P2",
+      "models": [
+        "4_new",
+        "e0623b24",
+        "3f1a78e6",
+        "f78ed37d",
+        "1365126a",
+        "cd210_reference"
+      ],
+      "max_model_runs": 396
+    },
+    {
+      "id": "P3",
+      "models": [
+        "remaining_v2"
+      ],
+      "max_model_runs_per_model": 44
+    }
+  ]
+}
