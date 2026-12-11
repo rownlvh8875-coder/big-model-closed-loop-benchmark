@@ -13,3 +13,5 @@
 [재개 주행 중간 검증](continuation-checkpoint-20261211/README.md)에 새로 종료된 조건과 궤적 원본을 기록했습니다.
 
 [통합 S자 55m 중간 검증](integrated55-checkpoint-20261211/README.md)에 추가 3조건의 주행 원본과 누적 수치를 기록했습니다.
+
+[통합 S자 45m 중간 검증](integrated45-checkpoint-20261211/README.md)에 추가 3조건의 원본과 누적 수치를 기록했습니다.
