@@ -1,0 +1,119 @@
+{
+  "classification": "official_sdk3_v2_verified_partial",
+  "registered_source": "eaf3f3ed19a4a99ed9fe654dc45eb877c7ef26b0",
+  "rubric_sha256": "fc3be6f45eb752b4c3594bf90e6741128b3051754d2e895f371007bf61330b85",
+  "recovered_scope_sha256": "669037057f7bc9b3a7eff99b111b4a406ab7c550c767140f3b8eb33f583209d2",
+  "verified_conditions": [
+    {
+      "model": "f835f455",
+      "group": "integrated55",
+      "seed": 20261109,
+      "scenario": "s_curve_left_right",
+      "repeats": 2,
+      "status": "VERIFIED",
+      "grade": "integrated55",
+      "points": 3.4268340562964386,
+      "graph_calls": 644,
+      "processes": 2,
+      "score": 91.38224150123837,
+      "passed": true,
+      "repeated": true,
+      "outcomes": [
+        "FULL_S_COMPLETED",
+        "FULL_S_COMPLETED"
+      ],
+      "critical": false,
+      "progress": 1.0,
+      "margin": 0.13822415012383676,
+      "distance_m": 144.81951098842043,
+      "min_margin_m": 0.10803628797918063,
+      "run_files": [
+        {
+          "file": "f835f455/integrated55/20261109-s_curve_left_right/run-0/run.json",
+          "sha256": "25590f41024756dc5284c7783a1f3b11ce6751131c7c9d5391891e960ee326b6",
+          "graph_calls": 322
+        },
+        {
+          "file": "f835f455/integrated55/20261109-s_curve_left_right/run-1/run.json",
+          "sha256": "3bd5c6923240bed46a3a1ae1c5437800f7a6ba18bd8bed97c483a2e02771d77a",
+          "graph_calls": 322
+        }
+      ],
+      "case_manifest_sha256": "80b86af07376be224e5282e90dd3f7330d30064524febbafd14ec7ba22548764"
+    },
+    {
+      "model": "f835f455",
+      "group": "integrated55",
+      "seed": 20261109,
+      "scenario": "s_curve_right_left",
+      "repeats": 2,
+      "status": "VERIFIED",
+      "grade": "integrated55",
+      "points": 0.6545041001692256,
+      "graph_calls": 538,
+      "processes": 2,
+      "score": 17.45344267117935,
+      "passed": false,
+      "repeated": true,
+      "outcomes": [
+        "LANE_INTRUSION",
+        "LANE_INTRUSION"
+      ],
+      "critical": true,
+      "progress": 0.8726721335589674,
+      "margin": 0.13601597901176504,
+      "distance_m": 126.3799516352312,
+      "min_margin_m": -0.0021575338581826253,
+      "run_files": [
+        {
+          "file": "f835f455/integrated55/20261109-s_curve_right_left/run-0/run.json",
+          "sha256": "0448888d36dc16bde1ff0053e3ce9b22a91513777a10af59c3b12996b0f55d12",
+          "graph_calls": 269
+        },
+        {
+          "file": "f835f455/integrated55/20261109-s_curve_right_left/run-1/run.json",
+          "sha256": "a50eefec742744dbbd9d4adb9e4401940c37f7fe226ae413019ae4aeb4c62571",
+          "graph_calls": 269
+        }
+      ],
+      "case_manifest_sha256": "d04011584465583d06e8c3807b4d590613ed65422ac01f353cfd1d31f648e224"
+    },
+    {
+      "model": "f835f455",
+      "group": "integrated55",
+      "seed": 20261110,
+      "scenario": "s_curve_left_right",
+      "repeats": 2,
+      "status": "VERIFIED",
+      "grade": "integrated55",
+      "points": 3.4271384319699165,
+      "graph_calls": 644,
+      "processes": 2,
+      "score": 91.39035818586444,
+      "passed": true,
+      "repeated": true,
+      "outcomes": [
+        "FULL_S_COMPLETED",
+        "FULL_S_COMPLETED"
+      ],
+      "critical": false,
+      "progress": 1.0,
+      "margin": 0.13903581858644493,
+      "distance_m": 144.81951098842043,
+      "min_margin_m": 0.10323926548324491,
+      "run_files": [
+        {
+          "file": "f835f455/integrated55/20261110-s_curve_left_right/run-0/run.json",
+          "sha256": "cfe92fcb392047b8dd9faf737ab22b084faf965d6e731986c71d773da1a4feab",
+          "graph_calls": 322
+        },
+        {
+          "file": "f835f455/integrated55/20261110-s_curve_left_right/run-1/run.json",
+          "sha256": "580c4c701b69b48921a9b574df9246f872057431dbac492e5824a750b1636d3b",
+          "graph_calls": 322
+        }
+      ],
+      "case_manifest_sha256": "a9f0ba13637e00679cf4645ba94363296d35dc33f263731511382801dfeb579d"
+    }
+  ]
+}

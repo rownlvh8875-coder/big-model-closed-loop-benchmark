@@ -27,3 +27,5 @@
 [추가 주행 원본 3조건](live-checkpoint-20261212T041116Z/README.md)의 독립 검증 결과를 보존합니다.
 
 [추가 주행 원본 3조건](live-checkpoint-20261212T071422Z/README.md)의 독립 검증 결과를 보존합니다.
+
+[추가 주행 원본 3조건](live-checkpoint-20261212T095129Z/README.md)의 독립 검증 결과를 보존합니다.
