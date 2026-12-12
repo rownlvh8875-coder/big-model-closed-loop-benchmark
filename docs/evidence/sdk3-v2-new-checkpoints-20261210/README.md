@@ -21,3 +21,5 @@
 [c5a2b4de 공식 평가와 누적 순위](c5a2b4de-v2-verified-20261212/README.md)에 검증된 19조건의 점수, 두 모델의 중단 범위와 미실행 목록을 기록했습니다.
 
 [추가 주행 원본 3조건](live-checkpoint-20261212T013507Z/README.md)의 독립 검증 결과를 보존합니다.
+
+[추가 주행 원본 3조건](live-checkpoint-20261212T030912Z/README.md)의 독립 검증 결과를 보존합니다.
