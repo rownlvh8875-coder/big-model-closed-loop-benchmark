@@ -1,0 +1,130 @@
+{
+  "kind": "official_v2_verified_interim_conditions",
+  "runtime_source_commit": "eaf3f3ed19a4a99ed9fe654dc45eb877c7ef26b0",
+  "rubric_sha256": "fc3be6f45eb752b4c3594bf90e6741128b3051754d2e895f371007bf61330b85",
+  "prior_checkpoint_sha256": "5f0bcdfba9a198b05f319c240fb4bfb3e24e4f7bbc4633607007d490ce259347",
+  "totals": {
+    "verified_conditions": 13,
+    "closed_processes": 26,
+    "closed_graph_calls": 8050
+  },
+  "new_verified_conditions": [
+    {
+      "model": "c5a2b4de",
+      "group": "integrated45",
+      "seed": 20261109,
+      "scenario": "s_curve_left_right_radius45",
+      "repeats": 2,
+      "status": "VERIFIED",
+      "grade": "integrated45",
+      "points": 3.4011298813085262,
+      "graph_calls": 592,
+      "processes": 2,
+      "score": 90.69679683489403,
+      "passed": true,
+      "repeated": true,
+      "outcomes": [
+        "FULL_S_COMPLETED",
+        "FULL_S_COMPLETED"
+      ],
+      "critical": false,
+      "progress": 1.0,
+      "margin": 0.06967968348940234,
+      "distance_m": 129.39778171779852,
+      "min_margin_m": 0.03305325998942121,
+      "case_manifest_sha256": "48833312167d44a0b8300e9c131690b01c61a84ff84b08b52b9750bc2722e984",
+      "run_files": [
+        {
+          "file": "c5a2b4de/integrated45/20261109-s_curve_left_right_radius45/run-0/run.json",
+          "sha256": "0cc6fa84749993229ef17a92a14cc4c98b202d012da2273a4482bce86062f9d5",
+          "steps": 296,
+          "outcome": "FULL_S_COMPLETED"
+        },
+        {
+          "file": "c5a2b4de/integrated45/20261109-s_curve_left_right_radius45/run-1/run.json",
+          "sha256": "338561549296be568f3b934e4c1fd860de796854a6023fd157874f3045a412a8",
+          "steps": 296,
+          "outcome": "FULL_S_COMPLETED"
+        }
+      ]
+    },
+    {
+      "model": "c5a2b4de",
+      "group": "integrated45",
+      "seed": 20261109,
+      "scenario": "s_curve_right_left_radius45",
+      "repeats": 2,
+      "status": "VERIFIED",
+      "grade": "integrated45",
+      "points": 0.6225563896333464,
+      "graph_calls": 472,
+      "processes": 2,
+      "score": 16.601503723555904,
+      "passed": false,
+      "repeated": true,
+      "outcomes": [
+        "LANE_INTRUSION",
+        "LANE_INTRUSION"
+      ],
+      "critical": true,
+      "progress": 0.8300751861777952,
+      "margin": 0.14843273820528008,
+      "distance_m": 107.40988775039531,
+      "min_margin_m": -0.012286535447722735,
+      "case_manifest_sha256": "b0714316e0f10bac5eb52949a49f8e9cf431b8fded24bfd12e82f14f71c2072f",
+      "run_files": [
+        {
+          "file": "c5a2b4de/integrated45/20261109-s_curve_right_left_radius45/run-0/run.json",
+          "sha256": "d10247c2561ed098478d0ced2cff01e45cc528e06d3d1df06d434f47592bf754",
+          "steps": 236,
+          "outcome": "LANE_INTRUSION"
+        },
+        {
+          "file": "c5a2b4de/integrated45/20261109-s_curve_right_left_radius45/run-1/run.json",
+          "sha256": "7e550f4fe5952c0e4e37fbef3a00385cc11af5db28b9e5ba4b81a380667c1ed4",
+          "steps": 236,
+          "outcome": "LANE_INTRUSION"
+        }
+      ]
+    },
+    {
+      "model": "c5a2b4de",
+      "group": "integrated45",
+      "seed": 20261110,
+      "scenario": "s_curve_left_right_radius45",
+      "repeats": 2,
+      "status": "VERIFIED",
+      "grade": "integrated45",
+      "points": 3.3997371701646193,
+      "graph_calls": 592,
+      "processes": 2,
+      "score": 90.65965787105651,
+      "passed": true,
+      "repeated": true,
+      "outcomes": [
+        "FULL_S_COMPLETED",
+        "FULL_S_COMPLETED"
+      ],
+      "critical": false,
+      "progress": 1.0,
+      "margin": 0.06596578710565044,
+      "distance_m": 129.39778171779852,
+      "min_margin_m": 0.02950209826678074,
+      "case_manifest_sha256": "2e9c39e485b7847eadce592e7b98d23dfa2791b1e0ade1ffbd1be6a3e068049b",
+      "run_files": [
+        {
+          "file": "c5a2b4de/integrated45/20261110-s_curve_left_right_radius45/run-0/run.json",
+          "sha256": "482d2e1548fea28d7f4a9780c616da8733fee65545bb2869501c76a530b0e61f",
+          "steps": 296,
+          "outcome": "FULL_S_COMPLETED"
+        },
+        {
+          "file": "c5a2b4de/integrated45/20261110-s_curve_left_right_radius45/run-1/run.json",
+          "sha256": "b270e31381f677866925df610dde3ef96f7e844a23af36b07915f4b30c4d3021",
+          "steps": 296,
+          "outcome": "FULL_S_COMPLETED"
+        }
+      ]
+    }
+  ]
+}

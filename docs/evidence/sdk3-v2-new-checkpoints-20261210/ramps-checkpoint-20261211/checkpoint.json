@@ -1,0 +1,209 @@
+{
+  "kind": "official_v2_verified_interim_conditions",
+  "runtime_source_commit": "eaf3f3ed19a4a99ed9fe654dc45eb877c7ef26b0",
+  "rubric_sha256": "fc3be6f45eb752b4c3594bf90e6741128b3051754d2e895f371007bf61330b85",
+  "prior_checkpoint_sha256": "c7dd321b0b59c0aa4cfc04cb806a5cd99e1664fd0fed9f0d5ebc0ed3e9c1748a",
+  "ramp_camera_gate_sha256": "38fa5a10349bf09987a3b9bc01c5b4a9e01f27d213ab968fac605920de5f6076",
+  "totals": {
+    "verified_conditions": 18,
+    "closed_processes": 36,
+    "closed_graph_calls": 9862
+  },
+  "new_verified_conditions": [
+    {
+      "model": "c5a2b4de",
+      "group": "integrated45",
+      "seed": 20261110,
+      "scenario": "s_curve_right_left_radius45",
+      "repeats": 2,
+      "status": "VERIFIED",
+      "grade": "integrated45",
+      "points": 0.6239198103729279,
+      "graph_calls": 482,
+      "processes": 2,
+      "score": 16.637861609944743,
+      "passed": false,
+      "repeated": true,
+      "outcomes": [
+        "LANE_INTRUSION",
+        "LANE_INTRUSION"
+      ],
+      "critical": true,
+      "progress": 0.8318930804972371,
+      "margin": 0.17071657571594634,
+      "distance_m": 107.64511924272848,
+      "min_margin_m": -0.004417508860159125,
+      "case_manifest_sha256": "bb5dda197052d944aa9c91049621eff2c1df3cf5e6df51d26a2dea8dc2823762",
+      "run_files": [
+        {
+          "file": "c5a2b4de/integrated45/20261110-s_curve_right_left_radius45/run-0/run.json",
+          "sha256": "ef9fa6c92a2cf14b8261f6f42ab666f257f2c7cee25bbe8a07490bf778603d80",
+          "graph_calls": 241,
+          "outcome": "LANE_INTRUSION"
+        },
+        {
+          "file": "c5a2b4de/integrated45/20261110-s_curve_right_left_radius45/run-1/run.json",
+          "sha256": "3f3fb71ee666e2c5d1d461862bcfb9087ff74236829210a02704a71e6958c6c0",
+          "graph_calls": 241,
+          "outcome": "LANE_INTRUSION"
+        }
+      ]
+    },
+    {
+      "model": "c5a2b4de",
+      "group": "ramps",
+      "seed": 20261109,
+      "scenario": "in_ramp",
+      "repeats": 2,
+      "status": "VERIFIED",
+      "grade": "in_ramp",
+      "points": 1.0609436283562457,
+      "graph_calls": 314,
+      "processes": 2,
+      "score": 16.97509805369993,
+      "passed": false,
+      "repeated": true,
+      "outcomes": [
+        "LANE_INTRUSION",
+        "LANE_INTRUSION"
+      ],
+      "critical": true,
+      "progress": 0.8487549026849965,
+      "margin": 0.20464944732219723,
+      "distance_m": 62.476565704087434,
+      "min_margin_m": -0.01358541258176793,
+      "case_manifest_sha256": "0d41e1cb372940703c137749f7fc101fdd6d91a4d1b98a30a6241e8033c8082e",
+      "run_files": [
+        {
+          "file": "c5a2b4de/ramps/20261109-in_ramp/run-0/run.json",
+          "sha256": "5466a8b9d5cfdfe838ed4b0388d5579ce3e55c73946bdbf5ece40952e294c616",
+          "graph_calls": 157,
+          "outcome": "LANE_INTRUSION"
+        },
+        {
+          "file": "c5a2b4de/ramps/20261109-in_ramp/run-1/run.json",
+          "sha256": "06e85bef6efd1e59af834c31a4355cb7261006a87c952ff2cc55dad36633c8cb",
+          "graph_calls": 157,
+          "outcome": "LANE_INTRUSION"
+        }
+      ]
+    },
+    {
+      "model": "c5a2b4de",
+      "group": "ramps",
+      "seed": 20261109,
+      "scenario": "out_ramp",
+      "repeats": 2,
+      "status": "VERIFIED",
+      "grade": "out_ramp",
+      "points": 5.782423119687983,
+      "graph_calls": 362,
+      "processes": 2,
+      "score": 92.51876991500772,
+      "passed": true,
+      "repeated": true,
+      "outcomes": [
+        "RAMP_COMPLETED",
+        "RAMP_COMPLETED"
+      ],
+      "critical": false,
+      "progress": 1.0,
+      "margin": 0.25187699150077275,
+      "distance_m": 72.2360229930054,
+      "min_margin_m": 0.18065321387560684,
+      "case_manifest_sha256": "3cfc15e21cca43b3401d8254358225d3cb76e2c86e4dad112ce8132263b0be9d",
+      "run_files": [
+        {
+          "file": "c5a2b4de/ramps/20261109-out_ramp/run-0/run.json",
+          "sha256": "e5f3379596cee1fd3b4799d338a6fc83625ad22b9db2f75dcd99a4e941165f11",
+          "graph_calls": 181,
+          "outcome": "RAMP_COMPLETED"
+        },
+        {
+          "file": "c5a2b4de/ramps/20261109-out_ramp/run-1/run.json",
+          "sha256": "ca093512f4a14a0fa56a2ea7363b8c8254f16a04995852c95084e19cfacfc35b",
+          "graph_calls": 181,
+          "outcome": "RAMP_COMPLETED"
+        }
+      ]
+    },
+    {
+      "model": "c5a2b4de",
+      "group": "ramps",
+      "seed": 20261110,
+      "scenario": "in_ramp",
+      "repeats": 2,
+      "status": "VERIFIED",
+      "grade": "in_ramp",
+      "points": 1.0671144448800616,
+      "graph_calls": 304,
+      "processes": 2,
+      "score": 17.073831118080985,
+      "passed": false,
+      "repeated": true,
+      "outcomes": [
+        "LANE_INTRUSION",
+        "LANE_INTRUSION"
+      ],
+      "critical": true,
+      "progress": 0.8536915559040492,
+      "margin": 0.22511013774434482,
+      "distance_m": 60.46911902488632,
+      "min_margin_m": -0.022918578526483047,
+      "case_manifest_sha256": "677e346201dc35d25043dee644f2dd9b6d32bc3154b405589de6b08aec2d9552",
+      "run_files": [
+        {
+          "file": "c5a2b4de/ramps/20261110-in_ramp/run-0/run.json",
+          "sha256": "3acf66a6e0d008efb0d229d833919244f230574b0d6c28739ec85000368484ee",
+          "graph_calls": 152,
+          "outcome": "LANE_INTRUSION"
+        },
+        {
+          "file": "c5a2b4de/ramps/20261110-in_ramp/run-1/run.json",
+          "sha256": "4b08d186bc404702e21977af3945f07c1a68fe8e83caa1ef56878db451bc494e",
+          "graph_calls": 152,
+          "outcome": "LANE_INTRUSION"
+        }
+      ]
+    },
+    {
+      "model": "c5a2b4de",
+      "group": "ramps",
+      "seed": 20261110,
+      "scenario": "out_ramp",
+      "repeats": 2,
+      "status": "VERIFIED",
+      "grade": "out_ramp",
+      "points": 5.7650654953541824,
+      "graph_calls": 350,
+      "processes": 2,
+      "score": 92.24104792566692,
+      "passed": true,
+      "repeated": true,
+      "outcomes": [
+        "RAMP_COMPLETED",
+        "RAMP_COMPLETED"
+      ],
+      "critical": false,
+      "progress": 1.0,
+      "margin": 0.22410479256669188,
+      "distance_m": 69.79212833968509,
+      "min_margin_m": 0.16166319920207994,
+      "case_manifest_sha256": "4823413cc520a245a227ec580270a74a2984bfaad492cbbcc8cba4b0c90e4149",
+      "run_files": [
+        {
+          "file": "c5a2b4de/ramps/20261110-out_ramp/run-0/run.json",
+          "sha256": "4ed607e4369051020e7398fd90368b9a9554619811209e90ba29edd5db959803",
+          "graph_calls": 175,
+          "outcome": "RAMP_COMPLETED"
+        },
+        {
+          "file": "c5a2b4de/ramps/20261110-out_ramp/run-1/run.json",
+          "sha256": "83031bc76feac36af02aee19fbcec70efd8758c80be723a29430bc79804685ef",
+          "graph_calls": 175,
+          "outcome": "RAMP_COMPLETED"
+        }
+      ]
+    }
+  ]
+}
