@@ -168,3 +168,29 @@ class Recorder:
                        pred_lane_lines=None,pred_road_edges=None,pred_plan_x=None,pred_plan_y=None)
         self.rows.append(row)
         return row
+
+
+def record_plan_center(row, lanes, lane_index, station, ego):
+    """Attach native centerline truth at the FRD X of the predicted two-second plan."""
+    row["truth_center_at_plan_2s_m"] = None
+    if row["b6_status"] != "DECODED_PINNED_LAYOUT":
+        return
+    target = row["pred_plan_x"][1]
+    if not math.isfinite(target) or target <= 0:
+        return
+    if not 0 <= lane_index < len(lanes) or not 0 <= station <= lanes[lane_index].length:
+        raise ValueError("Outside recorded lane geometry")
+    remaining = 250.
+    for index in range(lane_index, len(lanes)):
+        lane = lanes[index]
+        start = station if index == lane_index else 0.
+        length = min(float(lane.length) - start, remaining)
+        count = max(1, math.ceil(length / .25))
+        points = [ego.frd_xy(*lane.position(start + length * j / count, 0.)) for j in range(count+1)]
+        value = _crossings(points, (target,))[0]
+        if value is not None:
+            row["truth_center_at_plan_2s_m"] = value
+            return
+        remaining -= length
+        if remaining <= 0:
+            return

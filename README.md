@@ -11,6 +11,7 @@
 - [연구 진행 기록과 최신 순위](docs/evidence/sdk3-research-closeout-20261208/README.md)
 - [진입 램프와 고정 55m S자 재검산](docs/evidence/sdk3-trajectory-audit-20261209/README.md) · [작업 결과 게시 지침](AGENTS.md)
 - [세부 평가 방법 확장안 (시험 계획)](docs/evidence/sdk3-evaluation-roadmap-20261210/README.md)
+- [v3.0 시범 지표 검증 및 v2.0 공개 원본 46조건 대조](docs/evidence/sdk3-v3-p1-metrics-20261213/README.md)
 - [14개 모델 상세 PDF](docs/evidence/sdk3-research-closeout-20261208/model-evaluation-model-profiles-ko.pdf) · [시험 요약 PDF](docs/evidence/sdk3-research-closeout-20261208/model-evaluation-overview-ko.pdf) · [Excel 점수표](docs/evidence/sdk3-research-closeout-20261208/model-scorecard-v2-20261208.xlsx)
 - [시험 실행과 결과 재현](docs/SDK3_BENCHMARK_COMPARISON.md) · [이전 네 모델의 원본 비교판](docs/evidence/sdk3-model-comparison-20261125/README.md) · [공식 모델 목록 스냅샷](docs/evidence/sdk3-research-closeout-20261208/official-catalog-coverage.json)
 
