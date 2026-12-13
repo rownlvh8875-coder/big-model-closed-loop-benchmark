@@ -1,0 +1,181 @@
+{
+  "classification": "official_sdk3_v2_verified_partial_after_reboot",
+  "registered_source": "eaf3f3ed19a4a99ed9fe654dc45eb877c7ef26b0",
+  "rubric_sha256": "fc3be6f45eb752b4c3594bf90e6741128b3051754d2e895f371007bf61330b85",
+  "totals_scored_conditions": {
+    "conditions": 45,
+    "processes": 84,
+    "graph_calls": 23050
+  },
+  "verified_condition": {
+    "model": "f835f455",
+    "group": "integrated45",
+    "seed": 20261109,
+    "scenario": "s_curve_right_left_radius45",
+    "repeats": 2,
+    "status": "VERIFIED",
+    "grade": "integrated45",
+    "points": 0.65800343762373,
+    "graph_calls": 516,
+    "processes": 2,
+    "score": 17.546758336632802,
+    "passed": false,
+    "repeated": true,
+    "outcomes": [
+      "LANE_INTRUSION",
+      "LANE_INTRUSION"
+    ],
+    "critical": true,
+    "progress": 0.8773379168316401,
+    "margin": 0.1299267570162482,
+    "distance_m": 113.52558025492864,
+    "min_margin_m": -0.0003823417729990064,
+    "source_manifest_sha256": "b280cf297795ecda5a1f9ba7bc55e4e88fd8ce5f9a6bc225b2e6e7c86c88b0dd"
+  },
+  "receipt_proofs": [
+    {
+      "file": "f835f455/integrated45/20261109-s_curve_right_left_radius45/run-0/run.json",
+      "sha256": "470c4b6f39b678d0eb5bcbc526747dcf4d038e15ddb01bc412689da72e7ffad3",
+      "graph_calls": 258
+    },
+    {
+      "file": "f835f455/integrated45/20261109-s_curve_right_left_radius45/run-1/run.json",
+      "sha256": "ed23eccc8d90a13da502df99998a5a87946d6da0fd6bb4eaf49eff5552a81963",
+      "graph_calls": 258
+    }
+  ],
+  "former_ledger_sha256": "83917ae93e9f1ee13359a0ea218ea7c75b3940c0924c4e75dc958554c4857900",
+  "interrupted": [
+    {
+      "model": "f835f455",
+      "group": "fixed55",
+      "seed": 20261109,
+      "scenario": "s_curve_left_right",
+      "repeats": 2,
+      "interrupted_repeat": 0,
+      "unused_repeat": 1,
+      "model_processes": 1,
+      "graph_calls_confirmed_min": 257,
+      "graph_calls_hard_max": 600,
+      "exit_code": 255,
+      "oom": false,
+      "lifecycle_sha256": "e5ae00bbcf63ea9466e99b4b367d92c635108bb4c8269dbe029c960ae9f28c93"
+    },
+    {
+      "model": "96459b27",
+      "group": "integrated45",
+      "seed": 20261109,
+      "scenario": "s_curve_right_left_radius45",
+      "repeats": 2,
+      "interrupted_repeat": 0,
+      "unused_repeat": 1,
+      "model_processes": 1,
+      "graph_calls_confirmed_min": 59,
+      "graph_calls_hard_max": 600,
+      "exit_code": 255,
+      "oom": false,
+      "lifecycle_sha256": "d92a8bd9c27503531f19b53f3fd3d1448835870b2dfe2f7562a390cd2567bcf0"
+    },
+    {
+      "model": "f835f455",
+      "group": "integrated45",
+      "seed": 20261109,
+      "scenario": "s_curve_left_right_radius45",
+      "repeats": 2,
+      "interrupted_repeat": 1,
+      "model_processes": 2,
+      "recovered_first_pass": true,
+      "recovered_first_graph_calls": 291,
+      "graph_calls_confirmed_min": 307,
+      "graph_calls_hard_max": 891,
+      "exit_code": 255,
+      "oom": false,
+      "lifecycle_sha256": "5e847826d201bc2476c862884e96e73f5ecc4e63296751ddb5ea1c7c5c3cdc5a",
+      "partial_manifest_sha256": "94b8c5d89fd7d89b0ab343f632d3485ded70b0149fc229bc9fdb25a8f6c9de04"
+    },
+    {
+      "model": "f835f455",
+      "group": "integrated45",
+      "seed": 20261110,
+      "scenario": "s_curve_left_right_radius45",
+      "repeats": 2,
+      "interrupted_repeat": 0,
+      "unused_repeat": 1,
+      "model_processes": 1,
+      "graph_calls_confirmed_min": 285,
+      "graph_calls_hard_max": 600,
+      "exit_code": 255,
+      "oom": false,
+      "lifecycle_sha256": "70203a7a46211e0be1317d4c3d37495aabc1fc24c513b97fe1534ff3075b9c23",
+      "partial_manifest_sha256": "ecab0ff99f9bf538b369dfb6459378f70a796a558ee538667602b076dc8eec12"
+    }
+  ],
+  "queued": [
+    {
+      "model": "f835f455",
+      "group": "integrated45",
+      "seed": 20261110,
+      "scenario": "s_curve_right_left_radius45",
+      "repeats": 2,
+      "launch_reason": "previously unstarted across recorded boots"
+    },
+    {
+      "model": "f835f455",
+      "group": "ramps",
+      "seed": 20261109,
+      "scenario": "in_ramp",
+      "repeats": 2,
+      "launch_reason": "previously unstarted across recorded boots"
+    },
+    {
+      "model": "f835f455",
+      "group": "ramps",
+      "seed": 20261109,
+      "scenario": "out_ramp",
+      "repeats": 2,
+      "launch_reason": "previously unstarted across recorded boots"
+    },
+    {
+      "model": "f835f455",
+      "group": "ramps",
+      "seed": 20261110,
+      "scenario": "in_ramp",
+      "repeats": 2,
+      "launch_reason": "previously unstarted across recorded boots"
+    },
+    {
+      "model": "f835f455",
+      "group": "ramps",
+      "seed": 20261110,
+      "scenario": "out_ramp",
+      "repeats": 2,
+      "launch_reason": "previously unstarted across recorded boots"
+    },
+    {
+      "model": "f835f455",
+      "group": "longitudinal",
+      "seed": 20261109,
+      "scenario": "lead_brake",
+      "repeats": 1,
+      "launch_reason": "previously unstarted across recorded boots"
+    },
+    {
+      "model": "f835f455",
+      "group": "longitudinal",
+      "seed": 20261109,
+      "scenario": "stop_go",
+      "repeats": 1,
+      "launch_reason": "previously unstarted across recorded boots"
+    },
+    {
+      "model": "f835f455",
+      "group": "longitudinal",
+      "seed": 20261109,
+      "scenario": "cut_in",
+      "repeats": 1,
+      "launch_reason": "previously unstarted across recorded boots"
+    }
+  ],
+  "maximum_new_processes": 13,
+  "aggregate_process_cap": 105
+}
