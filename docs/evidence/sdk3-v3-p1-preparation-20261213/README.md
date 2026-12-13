@@ -30,3 +30,9 @@ python -B "$tool/prepare.py" "$final_v2_evidence" "$work/inventory.json" "$work/
 ```
 
 계획에는 카메라 검사에서 통과하지 못한 조건의 사유와 모델별 반복 번호를 기록합니다. 실행 전 별도 검증 대상은 동결 SDK3·ONNX 입력 계약, 각 조건의 실제 카메라와 도로, 가용 자원, 이전에 실행한 이력입니다. 계획 생성 도구에는 모델 실행 기능이 없습니다.
+
+## 카메라 조건과 시험 설정 연결
+
+커밋 894db1e7bd42be74c2a90e6848626b03d3c22ff3의 S자 시작 함수에 기존 계획을 연결할 때 T4·T6의 도로 생성 번호가 개별 조건에 없음을 확인했습니다. [연결 코드](camera_settings.py)는 두 무모델 보고서의 생성 번호 20261109를 대조하고 원본과 반복 조건에 함께 기록합니다. 속도, 도로 반경, 카메라 정합, 앞차 움직임과 끼어들기 간격도 대조합니다. 사전검사를 통과하지 못한 조건은 차단 상태를 유지합니다.
+
+저장소 루트에서 Python 3.11과 NumPy로 `PYTHONPATH=. python -B -m unittest discover -s docs/evidence/sdk3-v3-p1-preparation-20261213 -p test_camera_settings.py -v`를 실행합니다. [시험 3개](camera-tests.txt)는 최초 T4 검사와 T6 8개 원본을 사용했습니다. 이때 차단한 T4 7개 중 4개는 아직 독립 검사를 기다립니다. 모델 실행과 ONNX 호출은 0회입니다.

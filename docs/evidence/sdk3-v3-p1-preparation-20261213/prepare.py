@@ -6,6 +6,7 @@ import json
 import math
 from pathlib import Path
 import sys
+from camera_settings import bind
 from zipfile import ZipFile
 
 EVIDENCE = Path(__file__).resolve().parents[1]
@@ -137,7 +138,7 @@ def prepare(v2, catalog):
     isolated = read(P0 / "t4-isolated-20261211/isolated-camera-results.json")
     cases = p0_cases(t4, t6, isolated)
     check(all(type(r["passed"]) is bool for r in cases), "Missing explicit P0 decisions")
-    plan = build(scores, inventory, cases)
+    plan = bind(build(scores, inventory, cases), cases, t4["seed"], t6["seed"])
     check(plan["selected_new_model"] == model, "Planner selection mismatch")
     reasons = {r["id"]: r.get("error", "camera_alignment_or_geometry") for r in cases if not r["passed"]}
     counts = Counter(r["status"] for r in plan["planned"])
