@@ -14,6 +14,7 @@
 - [v3.0 시범 지표 검증 및 v2.0 공개 원본 46조건 대조](docs/evidence/sdk3-v3-p1-metrics-20261213/README.md)
 - [v3.0 P1 시험 계획의 입력 검증](docs/evidence/sdk3-v3-p1-preparation-20261213/README.md)
 - [v3.0 P1 시뮬레이터 주행 시작과 첫 입력 검산](docs/evidence/sdk3-v3-p1-native-20261214/README.md)
+- [v3.0 P1 후속 대기열과 시험 규칙](docs/evidence/sdk3-v3-p1-followup-20261214/README.md) · [종료 검증 기록](docs/evidence/sdk3-v3-p1-runs-20261214/README.md)
 - [v3.0 S자 시험의 출발·조향 지연·경계 이탈 검증](docs/evidence/sdk3-v3-s-curve-components-20261213/README.md)
 - [14개 모델 상세 PDF](docs/evidence/sdk3-research-closeout-20261208/model-evaluation-model-profiles-ko.pdf) · [시험 요약 PDF](docs/evidence/sdk3-research-closeout-20261208/model-evaluation-overview-ko.pdf) · [Excel 점수표](docs/evidence/sdk3-research-closeout-20261208/model-scorecard-v2-20261208.xlsx)
 - [시험 실행과 결과 재현](docs/SDK3_BENCHMARK_COMPARISON.md) · [이전 네 모델의 원본 비교판](docs/evidence/sdk3-model-comparison-20261125/README.md) · [공식 모델 목록 스냅샷](docs/evidence/sdk3-research-closeout-20261208/official-catalog-coverage.json)
