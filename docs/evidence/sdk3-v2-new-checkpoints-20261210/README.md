@@ -35,3 +35,5 @@
 [12월 13일 두 번째 속행](resume-checkpoint-20261213b/README.md)에 새 검증과 보류 조건, 재개 범위를 기록했습니다.
 
 [추가 주행 원본 1조건](live-checkpoint-20261213T100428Z/README.md)의 독립 검증 결과를 보존합니다.
+
+[추가 주행 원본 1조건](live-checkpoint-20261213T105217Z/README.md)의 독립 검증 결과를 보존합니다.
