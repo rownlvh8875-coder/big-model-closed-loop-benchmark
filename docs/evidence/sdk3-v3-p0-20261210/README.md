@@ -14,3 +14,5 @@
 [후속 T4 무모델 영수증](t4-model-free.json)에 조건별 자격, 미실행·실패 사유와 SDK 원본을 기록했습니다.
 
 [독립 T4 카메라 검사](t4-isolated-20261211/README.md)에 프로세스 상태 오류가 난 4조건의 재검증 근거와 실행 명령을 기록했습니다.
+
+이 네 조건이 포함된 P1 계획을 만들 때는 `p1_matrix.py`에 `--t4-isolated t4-isolated-20261211/isolated-camera-results.json`을 전달합니다. 계획기는 원래 T4 보고서의 봉인과 대조한 뒤, 종료와 결과가 검증된 독립 카메라 기록을 사용합니다. 250m 조건의 기존 판정도 계획에 반영합니다. 저장소 루트에서 `python -B -m unittest discover -s docs/evidence/sdk3-v3-p0-20261210/tools -p test_p1_matrix.py -v`로 모델 없이 검증할 수 있습니다.

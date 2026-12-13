@@ -11,6 +11,7 @@ from scenarios import T4, T6, SEED
 
 ROUTE_DIRECTIONS=('left_right','right_left')
 COMMON=('cd210','1365126a')
+SHARED_RENDERER_ERROR='ValueError: unexpected active bin configuration for the SDK3 candidate'
 
 
 def matrix():
@@ -40,12 +41,44 @@ def select(v2_results,new_ids):
     return min(verified,key=lambda r:(-r['points'],r['id']))['id']
 
 
+def p0_cases(t4, t6, isolated=None):
+    """Use the independent receipts only for cases blocked by shared renderer state."""
+    original = t4['cases']
+    pending = {row['id']: row for row in original if row.get('error') == SHARED_RENDERER_ERROR}
+    if not pending and isolated is None:
+        return [*original, *t6['cases']]
+    if isolated is None:
+        raise ValueError('T4 cases affected by shared renderer state require independent results')
+    if (isolated['prior_shared_worker_manifest_sha256'] != t4['source_manifest_sha256']
+            or isolated['manager_exit'] != 0
+            or isolated['model_processes'] != 0 or isolated['graph_calls'] != 0):
+        raise ValueError('Independent T4 results must bind to the original model-free camera report')
+    results = isolated['cases']
+    if len(results) != len(pending) or {row['case'] for row in results} != set(pending):
+        raise ValueError('Independent T4 results must cover exactly the affected cases')
+    replacements = {}
+    for result in results:
+        case_id = result['case']
+        if (result['status'] != 'VERIFIED'
+                or result['launcher_exit'] != 0 or result['docker_exit'] != 0
+                or result['owner_finalized_before_display_stop'] is not True
+                or result['model_processes'] != 0 or result['graph_calls'] != 0):
+            raise ValueError(f'Missing verified independent camera receipt for {case_id}')
+        receipt = result['receipt']
+        keys = ('id', 'track', 'radius_m', 'speed_mps')
+        if (any(receipt[key] != pending[case_id][key] for key in keys)
+                or type(receipt['passed']) is not bool or result['qualified'] is not receipt['passed']):
+            raise ValueError(f'Independent T4 receipt differs from the registered case {case_id}')
+        replacements[case_id] = receipt
+    return [replacements.get(row['id'], row) for row in original] + t6['cases']
+
+
 def build(v2_results, catalog, p0):
     ids={r['path'][:8] for r in catalog['candidates']}
     selected=select(v2_results,ids)
     reports={r['id']:r for r in p0}
     expected={r['id'] for r in (*T4,*T6)}
-    if set(reports)!=expected:
+    if len(p0)!=len(expected) or set(reports)!=expected:
         raise ValueError('P1 requires adjudicated P0 T4/T6 camera receipts, including explicit failures')
     rows=matrix()
     planned=[]
@@ -70,9 +103,11 @@ if __name__=='__main__':
     p.add_argument('catalog',type=Path)
     p.add_argument('p0',type=Path,nargs=2)
     p.add_argument('out',type=Path)
+    p.add_argument('--t4-isolated',type=Path,help='Verified independent T4 camera results')
     a=p.parse_args()
     load=lambda q:json.loads(q.read_bytes())
-    rows=[row for path in a.p0 for row in load(path)['cases']]
+    t4,t6=map(load,a.p0)
+    rows=p0_cases(t4,t6,load(a.t4_isolated) if a.t4_isolated else None)
     result=build(load(a.v2),load(a.catalog),rows)
     with a.out.open('x') as f:
         json.dump(result,f,indent=2)
