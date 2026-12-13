@@ -45,3 +45,9 @@
 [추가 주행 원본 1조건](live-checkpoint-20261213T130536Z/README.md)의 독립 검증 결과를 보존합니다.
 
 [추가 주행 원본 1조건](live-checkpoint-20261213T133440Z/README.md)의 독립 검증 결과를 보존합니다.
+
+## 종료 기록
+
+원본 검증 조건 53개, 새로 순위에 반영된 모델 1개입니다. [실행 원본 목록과 종료 근거](terminal-evidence.json)
+
+[공식 순위 CSV](v2-ranking.csv) · [조건별 점수와 범위](v2-results.json)
