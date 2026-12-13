@@ -90,3 +90,5 @@ MetaDrive는 별도 렌더링 의존성, Xvfb 및 공식 자산이 필요하며,
 - [CARLA](https://github.com/carla-simulator/carla)
 
 > **프로젝트의 순위는 등록된 가상 주행 조건의 결과입니다. 실제 도로와 차량의 안전성은 별도 검증 범위입니다.**
+
+[v3.0 P1 조건별 시험 계획](docs/evidence/sdk3-v3-p1-plan-20261213/README.md)
