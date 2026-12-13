@@ -1,0 +1,42 @@
+{
+  "classification": "official_sdk3_v2_verified_partial",
+  "registered_source": "eaf3f3ed19a4a99ed9fe654dc45eb877c7ef26b0",
+  "rubric_sha256": "fc3be6f45eb752b4c3594bf90e6741128b3051754d2e895f371007bf61330b85",
+  "recovered_scope_sha256": "9956af25bf0bd0e5552c67cf60c9bfe4cd240015db989b87f377c21cfddb3a5f",
+  "verified_conditions": [
+    {
+      "model": "f835f455",
+      "group": "longitudinal",
+      "seed": 20261109,
+      "scenario": "lead_brake",
+      "repeats": 1,
+      "status": "VERIFIED",
+      "grade": "lead_brake",
+      "points": 9.898764282167935,
+      "graph_calls": 240,
+      "processes": 1,
+      "score": 82.48970235139946,
+      "passed": true,
+      "repeated": null,
+      "outcomes": [
+        "STEP_LIMIT"
+      ],
+      "critical": false,
+      "gap_m": 4.035232680151523,
+      "ttc_s": 1.7622665835925142,
+      "jerk_p95": 2.3046875,
+      "speed_mae": 2.496995787620553,
+      "steps": 240,
+      "first_stop_s": 10.000000000000007,
+      "first_restart_s": null,
+      "run_files": [
+        {
+          "file": "f835f455/longitudinal/20261109-lead_brake/run.json",
+          "sha256": "d196fdcfb0d5a00a89c4d12b9fc65e9e514a7bbc85a7b73fb86fbe4388ecd918",
+          "graph_calls": 240
+        }
+      ],
+      "case_manifest_sha256": "c5b3cf89849696ed4eceb3484650756fb07c976cc994d9c8caeb33e673765474"
+    }
+  ]
+}
