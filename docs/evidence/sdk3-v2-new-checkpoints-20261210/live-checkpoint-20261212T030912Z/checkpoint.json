@@ -1,0 +1,119 @@
+{
+  "classification": "official_sdk3_v2_verified_partial",
+  "registered_source": "eaf3f3ed19a4a99ed9fe654dc45eb877c7ef26b0",
+  "rubric_sha256": "fc3be6f45eb752b4c3594bf90e6741128b3051754d2e895f371007bf61330b85",
+  "recovered_scope_sha256": "669037057f7bc9b3a7eff99b111b4a406ab7c550c767140f3b8eb33f583209d2",
+  "verified_conditions": [
+    {
+      "model": "96459b27",
+      "group": "ramps",
+      "seed": 20261109,
+      "scenario": "out_ramp",
+      "repeats": 2,
+      "status": "VERIFIED",
+      "grade": "out_ramp",
+      "points": 5.733266096738971,
+      "graph_calls": 362,
+      "processes": 2,
+      "score": 91.73225754782354,
+      "passed": true,
+      "repeated": true,
+      "outcomes": [
+        "RAMP_COMPLETED",
+        "RAMP_COMPLETED"
+      ],
+      "critical": false,
+      "progress": 1.0,
+      "margin": 0.17322575478235414,
+      "distance_m": 72.2360229930054,
+      "min_margin_m": 0.10987811960021643,
+      "run_files": [
+        {
+          "file": "96459b27/ramps/20261109-out_ramp/run-0/run.json",
+          "sha256": "8db630a917214e82ee8cb51c54977afc074f69c8c729f56ca006d25e53e3a525",
+          "graph_calls": 181
+        },
+        {
+          "file": "96459b27/ramps/20261109-out_ramp/run-1/run.json",
+          "sha256": "98c8188a446db2779d4438408cce0eed928ab0e27d21536eca574dea9f78f25d",
+          "graph_calls": 181
+        }
+      ],
+      "case_manifest_sha256": "33cc0c077d39fb5e8c62ae860d9fd3e22c520a0417a21ef1e7285efbad646e50"
+    },
+    {
+      "model": "96459b27",
+      "group": "ramps",
+      "seed": 20261110,
+      "scenario": "in_ramp",
+      "repeats": 2,
+      "status": "VERIFIED",
+      "grade": "in_ramp",
+      "points": 1.1167497302050402,
+      "graph_calls": 318,
+      "processes": 2,
+      "score": 17.867995683280643,
+      "passed": false,
+      "repeated": true,
+      "outcomes": [
+        "LANE_INTRUSION",
+        "LANE_INTRUSION"
+      ],
+      "critical": true,
+      "progress": 0.8933997841640322,
+      "margin": 0.19737343076730474,
+      "distance_m": 63.281752656218785,
+      "min_margin_m": -0.024992225470258256,
+      "run_files": [
+        {
+          "file": "96459b27/ramps/20261110-in_ramp/run-0/run.json",
+          "sha256": "9e15f8a3653034be6bf19fd160e102719c9b75a874c8f02d28636a229a480a8e",
+          "graph_calls": 159
+        },
+        {
+          "file": "96459b27/ramps/20261110-in_ramp/run-1/run.json",
+          "sha256": "01e8ab3ee64fb6a66ff4e1fa1d6dc6b7ead0f35533c82f1309a2867a48714c9c",
+          "graph_calls": 159
+        }
+      ],
+      "case_manifest_sha256": "f3eb568fcbf23effef3ced2376a133e4149d933f007dfec38b50301b6dc6987b"
+    },
+    {
+      "model": "96459b27",
+      "group": "ramps",
+      "seed": 20261110,
+      "scenario": "out_ramp",
+      "repeats": 2,
+      "status": "VERIFIED",
+      "grade": "out_ramp",
+      "points": 5.710929544522724,
+      "graph_calls": 350,
+      "processes": 2,
+      "score": 91.37487271236358,
+      "passed": true,
+      "repeated": true,
+      "outcomes": [
+        "RAMP_COMPLETED",
+        "RAMP_COMPLETED"
+      ],
+      "critical": false,
+      "progress": 1.0,
+      "margin": 0.13748727123635762,
+      "distance_m": 69.79212833968509,
+      "min_margin_m": 0.09131868962366096,
+      "run_files": [
+        {
+          "file": "96459b27/ramps/20261110-out_ramp/run-0/run.json",
+          "sha256": "d431a2f8ba4332fd56540c7f880d1b1d03eefcc942db1bc9dbb876fca16dc8b8",
+          "graph_calls": 175
+        },
+        {
+          "file": "96459b27/ramps/20261110-out_ramp/run-1/run.json",
+          "sha256": "9b54c4be119cf36670f08512669faae5c05568e8f496bcb706256ef008a7bd4f",
+          "graph_calls": 175
+        }
+      ],
+      "case_manifest_sha256": "c36b67f72e1c782262ce9e48cf9f8a4781c54cb22affa6f3b5ed32bb38a54054"
+    }
+  ]
+}

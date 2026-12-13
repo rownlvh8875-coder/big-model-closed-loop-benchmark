@@ -1,0 +1,45 @@
+{
+  "classification": "official_sdk3_v2_verified_partial",
+  "registered_source": "eaf3f3ed19a4a99ed9fe654dc45eb877c7ef26b0",
+  "rubric_sha256": "fc3be6f45eb752b4c3594bf90e6741128b3051754d2e895f371007bf61330b85",
+  "recovered_scope_sha256": "9956af25bf0bd0e5552c67cf60c9bfe4cd240015db989b87f377c21cfddb3a5f",
+  "verified_conditions": [
+    {
+      "model": "f835f455",
+      "group": "ramps",
+      "seed": 20261110,
+      "scenario": "out_ramp",
+      "repeats": 2,
+      "status": "VERIFIED",
+      "grade": "out_ramp",
+      "points": 5.674088065877857,
+      "graph_calls": 350,
+      "processes": 2,
+      "score": 90.78540905404572,
+      "passed": true,
+      "repeated": true,
+      "outcomes": [
+        "RAMP_COMPLETED",
+        "RAMP_COMPLETED"
+      ],
+      "critical": false,
+      "progress": 1.0,
+      "margin": 0.07854090540457082,
+      "distance_m": 69.79212833968509,
+      "min_margin_m": 0.037427047317747486,
+      "run_files": [
+        {
+          "file": "f835f455/ramps/20261110-out_ramp/run-0/run.json",
+          "sha256": "740928db8c6d1186ff7eef06d139bc6ecd0b9047d464f7fbb426125c9423188d",
+          "graph_calls": 175
+        },
+        {
+          "file": "f835f455/ramps/20261110-out_ramp/run-1/run.json",
+          "sha256": "6b7fa46e6a30b3c44efd60d39309439b96a24bff2b6293d5c05caf963f4c6473",
+          "graph_calls": 175
+        }
+      ],
+      "case_manifest_sha256": "026fe289a27e2c955dc18e51849e5ab6b87ab83c8ebf238959cad41082ef0593"
+    }
+  ]
+}

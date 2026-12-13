@@ -1,0 +1,130 @@
+{
+  "kind": "official_v2_verified_interim_conditions",
+  "runtime_source_commit": "eaf3f3ed19a4a99ed9fe654dc45eb877c7ef26b0",
+  "rubric_sha256": "fc3be6f45eb752b4c3594bf90e6741128b3051754d2e895f371007bf61330b85",
+  "prior_checkpoint_sha256": "9dd8f072d3865dda3ecd4374b8bae3133ed7fd2bd0b183009a6cf403214ead65",
+  "totals": {
+    "verified_conditions": 10,
+    "closed_processes": 20,
+    "closed_graph_calls": 6394
+  },
+  "new_verified_conditions": [
+    {
+      "model": "c5a2b4de",
+      "group": "integrated55",
+      "seed": 20261109,
+      "scenario": "s_curve_right_left",
+      "repeats": 2,
+      "status": "VERIFIED",
+      "grade": "integrated55",
+      "points": 0.623530673556845,
+      "graph_calls": 500,
+      "processes": 2,
+      "score": 16.627484628182533,
+      "passed": false,
+      "repeated": true,
+      "outcomes": [
+        "LANE_INTRUSION",
+        "LANE_INTRUSION"
+      ],
+      "critical": true,
+      "progress": 0.8313742314091267,
+      "margin": 0.13148852320393234,
+      "distance_m": 120.39920964104361,
+      "min_margin_m": -4.7473132150366304e-05,
+      "case_manifest_sha256": "9defe27969fca3ff03781055a86ede598c51201ce0dd621623eacc57de2bed56",
+      "run_files": [
+        {
+          "file": "c5a2b4de/integrated55/20261109-s_curve_right_left/run-0/run.json",
+          "sha256": "c481a2450aff15eb706bca1932bb6f38d19b45486ea850fc25bde5e51dddd05f",
+          "steps": 250,
+          "outcome": "LANE_INTRUSION"
+        },
+        {
+          "file": "c5a2b4de/integrated55/20261109-s_curve_right_left/run-1/run.json",
+          "sha256": "cf3f3404f78b21eba83ee2e81483795be378789fadf4f6424a20150761b4d67c",
+          "steps": 250,
+          "outcome": "LANE_INTRUSION"
+        }
+      ]
+    },
+    {
+      "model": "c5a2b4de",
+      "group": "integrated55",
+      "seed": 20261110,
+      "scenario": "s_curve_left_right",
+      "repeats": 2,
+      "status": "VERIFIED",
+      "grade": "integrated55",
+      "points": 3.3928523642965867,
+      "graph_calls": 656,
+      "processes": 2,
+      "score": 90.47606304790898,
+      "passed": true,
+      "repeated": true,
+      "outcomes": [
+        "FULL_S_COMPLETED",
+        "FULL_S_COMPLETED"
+      ],
+      "critical": false,
+      "progress": 1.0,
+      "margin": 0.04760630479089779,
+      "distance_m": 144.81951098842043,
+      "min_margin_m": 0.008764562717806235,
+      "case_manifest_sha256": "eafb9cba0f515808503fdc0c9109c4def71202ecb76e342b0154035c1d362978",
+      "run_files": [
+        {
+          "file": "c5a2b4de/integrated55/20261110-s_curve_left_right/run-0/run.json",
+          "sha256": "19a7170730b1433a4bb9a43cd6cf722f52eb2baec4405971b2e66ee417fb4d98",
+          "steps": 328,
+          "outcome": "FULL_S_COMPLETED"
+        },
+        {
+          "file": "c5a2b4de/integrated55/20261110-s_curve_left_right/run-1/run.json",
+          "sha256": "55ac5398e35d9adaac5984e6b82ef387ad6ba328687e329f23748a113374f378",
+          "steps": 328,
+          "outcome": "FULL_S_COMPLETED"
+        }
+      ]
+    },
+    {
+      "model": "c5a2b4de",
+      "group": "integrated55",
+      "seed": 20261110,
+      "scenario": "s_curve_right_left",
+      "repeats": 2,
+      "status": "VERIFIED",
+      "grade": "integrated55",
+      "points": 0.6286308070543154,
+      "graph_calls": 508,
+      "processes": 2,
+      "score": 16.763488188115076,
+      "passed": false,
+      "repeated": true,
+      "outcomes": [
+        "LANE_INTRUSION",
+        "LANE_INTRUSION"
+      ],
+      "critical": true,
+      "progress": 0.8381744094057537,
+      "margin": 0.13040466135038117,
+      "distance_m": 121.38400809314936,
+      "min_margin_m": -0.0018723664689247466,
+      "case_manifest_sha256": "045f20c328579d4b3f9dffe61b1f1d5fb8f54c5b1e4afc0da8a18cf165d6c9bc",
+      "run_files": [
+        {
+          "file": "c5a2b4de/integrated55/20261110-s_curve_right_left/run-0/run.json",
+          "sha256": "d1eb02f753f1856197725b46b7d454cdb08b28059a69cd15e9bf18c4850d256e",
+          "steps": 254,
+          "outcome": "LANE_INTRUSION"
+        },
+        {
+          "file": "c5a2b4de/integrated55/20261110-s_curve_right_left/run-1/run.json",
+          "sha256": "edf59418a703fe999d970cd7382402a637c9f3ef2305aaa02733f916dac70431",
+          "steps": 254,
+          "outcome": "LANE_INTRUSION"
+        }
+      ]
+    }
+  ]
+}

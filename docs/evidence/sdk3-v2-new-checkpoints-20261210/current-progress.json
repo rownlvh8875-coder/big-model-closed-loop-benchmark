@@ -1,0 +1,91 @@
+{
+  "observed_at": "2026-12-10T11:34:17.728397+00:00",
+  "completed_v2_conditions_verified": 0,
+  "official_models": 3,
+  "planned_max_processes": 105,
+  "planned_max_graph_calls": 59640,
+  "model_processes_lower": 1,
+  "graph_call_bounds": [
+    78,
+    78
+  ],
+  "receipts": [
+    {
+      "case": "96459b27/fixed55/20261109-s_curve_left_right/run-0",
+      "model_process_bounds": [
+        0,
+        0
+      ],
+      "inference_bounds": [
+        0,
+        0
+      ],
+      "failed_stage_message": "RuntimeError: local SDK3 model memory prerequisite unmet",
+      "ort": null,
+      "providers": null,
+      "lifecycle_sha256": "0b88094fac993f57f8e63a3141037fb610d8af143f4efbff43cbd3ed159532a5"
+    },
+    {
+      "case": "96459b27/fixed55/20261109-s_curve_left_right/run-1",
+      "model_process_bounds": [
+        0,
+        0
+      ],
+      "inference_bounds": [
+        0,
+        0
+      ],
+      "failed_stage_message": "RuntimeError: local SDK3 model memory prerequisite unmet",
+      "ort": null,
+      "providers": null,
+      "lifecycle_sha256": "d5b60a50efecad18aa00429266cef92e4fcd60d3c3b561ef67343fd64468b39a"
+    },
+    {
+      "case": "96459b27/fixed55/20261109-s_curve_right_left/run-0",
+      "model_process_bounds": [
+        0,
+        0
+      ],
+      "inference_bounds": [
+        0,
+        0
+      ],
+      "failed_stage_message": "RuntimeError: local SDK3 model memory prerequisite unmet",
+      "ort": null,
+      "providers": null,
+      "lifecycle_sha256": "3231b96a40d383bc8e33b0be6f1be0d9cfc874f11c0d47adc67eb640b5a3ec6c"
+    },
+    {
+      "case": "96459b27/fixed55/20261109-s_curve_right_left/run-1",
+      "model_process_bounds": [
+        0,
+        0
+      ],
+      "inference_bounds": [
+        0,
+        0
+      ],
+      "failed_stage_message": "RuntimeError: local SDK3 model memory prerequisite unmet",
+      "ort": null,
+      "providers": null,
+      "lifecycle_sha256": "a6210e840fefcffa910f1658fed8a2b0f3bb3402052e44abb443814c22d3bea1"
+    },
+    {
+      "case": "96459b27/fixed55/20261110-s_curve_left_right/run-0",
+      "model_process_bounds": [
+        1,
+        1
+      ],
+      "inference_bounds": [
+        78,
+        78
+      ],
+      "failed_stage_message": null,
+      "ort": "1.20.1",
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "lifecycle_sha256": "e3b4d32a889c1aac4fc63dd103c5c8c88b4980a52b890c4cb12d3c8501d3f42c"
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "classification": "official_sdk3_v2_verified_partial",
+  "registered_source": "eaf3f3ed19a4a99ed9fe654dc45eb877c7ef26b0",
+  "rubric_sha256": "fc3be6f45eb752b4c3594bf90e6741128b3051754d2e895f371007bf61330b85",
+  "recovered_scope_sha256": "669037057f7bc9b3a7eff99b111b4a406ab7c550c767140f3b8eb33f583209d2",
+  "verified_conditions": [
+    {
+      "model": "96459b27",
+      "group": "longitudinal",
+      "seed": 20261109,
+      "scenario": "lead_brake",
+      "repeats": 1,
+      "status": "VERIFIED",
+      "grade": "lead_brake",
+      "points": 9.90869335269253,
+      "graph_calls": 240,
+      "processes": 1,
+      "score": 82.5724446057711,
+      "passed": true,
+      "repeated": null,
+      "outcomes": [
+        "STEP_LIMIT"
+      ],
+      "critical": false,
+      "gap_m": 4.139795367491757,
+      "ttc_s": 1.7645687033676503,
+      "jerk_p95": 2.28515625,
+      "speed_mae": 2.488281442324326,
+      "steps": 240,
+      "first_stop_s": 11.500000000000028,
+      "first_restart_s": null,
+      "run_files": [
+        {
+          "file": "96459b27/longitudinal/20261109-lead_brake/run.json",
+          "sha256": "f6747c40fad69e6702fd89abd9aaa0a13f1335bc6edb94e03decf3d80839c542",
+          "graph_calls": 240
+        }
+      ],
+      "case_manifest_sha256": "45c8e8c186da2cfea937e25a86273d1de03965fdcdd2d952927833bf6a70c25b"
+    },
+    {
+      "model": "96459b27",
+      "group": "longitudinal",
+      "seed": 20261109,
+      "scenario": "stop_go",
+      "repeats": 1,
+      "status": "VERIFIED",
+      "grade": "stop_go",
+      "points": 10.695575298688802,
+      "graph_calls": 240,
+      "processes": 1,
+      "score": 89.12979415574002,
+      "passed": true,
+      "repeated": null,
+      "outcomes": [
+        "STEP_LIMIT"
+      ],
+      "critical": false,
+      "gap_m": 6.262818450927725,
+      "ttc_s": 2.324878518500255,
+      "jerk_p95": 1.5625,
+      "speed_mae": 3.1701928234100296,
+      "steps": 240,
+      "first_stop_s": null,
+      "first_restart_s": null,
+      "run_files": [
+        {
+          "file": "96459b27/longitudinal/20261109-stop_go/run.json",
+          "sha256": "6a0f068d505d9a6c5e207b2dd0f4c0dfa14f62cf5979da02d4196aa5de37e445",
+          "graph_calls": 240
+        }
+      ],
+      "case_manifest_sha256": "d8eca01e9f87274ab4651d36f96c60b4bb6897f8f49fbefd781317a7a8dcdfa2"
+    },
+    {
+      "model": "96459b27",
+      "group": "longitudinal",
+      "seed": 20261109,
+      "scenario": "cut_in",
+      "repeats": 1,
+      "status": "VERIFIED",
+      "grade": "cut_in",
+      "points": 10.51502192453585,
+      "graph_calls": 200,
+      "processes": 1,
+      "score": 95.59110840487136,
+      "passed": true,
+      "repeated": null,
+      "outcomes": [
+        "STEP_LIMIT"
+      ],
+      "critical": false,
+      "gap_m": 4.180774497985965,
+      "ttc_s": 2.988032389509333,
+      "jerk_p95": 2.24609375,
+      "speed_mae": 1.9391848921775725,
+      "steps": 200,
+      "first_stop_s": null,
+      "first_restart_s": null,
+      "run_files": [
+        {
+          "file": "96459b27/longitudinal/20261109-cut_in/run.json",
+          "sha256": "e26535b90b770db86a2da486c4a13d71781d919315db9b4d098372db8b1e9860",
+          "graph_calls": 200
+        }
+      ],
+      "case_manifest_sha256": "eef6009ace7e65d61cb80730f40090e04c773b62cd2218288d9fcc1e5bfe01ac"
+    }
+  ]
+}

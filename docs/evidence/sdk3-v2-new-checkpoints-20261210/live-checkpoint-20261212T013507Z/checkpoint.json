@@ -1,0 +1,119 @@
+{
+  "classification": "official_sdk3_v2_verified_partial",
+  "registered_source": "eaf3f3ed19a4a99ed9fe654dc45eb877c7ef26b0",
+  "rubric_sha256": "fc3be6f45eb752b4c3594bf90e6741128b3051754d2e895f371007bf61330b85",
+  "recovered_scope_sha256": "669037057f7bc9b3a7eff99b111b4a406ab7c550c767140f3b8eb33f583209d2",
+  "verified_conditions": [
+    {
+      "model": "96459b27",
+      "group": "integrated45",
+      "seed": 20261110,
+      "scenario": "s_curve_left_right_radius45",
+      "repeats": 2,
+      "status": "VERIFIED",
+      "grade": "integrated45",
+      "points": 3.416007479196754,
+      "graph_calls": 596,
+      "processes": 2,
+      "score": 91.0935327785801,
+      "passed": true,
+      "repeated": true,
+      "outcomes": [
+        "FULL_S_COMPLETED",
+        "FULL_S_COMPLETED"
+      ],
+      "critical": false,
+      "progress": 1.0,
+      "margin": 0.10935327785800968,
+      "distance_m": 129.39778171779852,
+      "min_margin_m": 0.08964304104573839,
+      "run_files": [
+        {
+          "file": "96459b27/integrated45/20261110-s_curve_left_right_radius45/run-0/run.json",
+          "sha256": "386e4c21fb9e7eff8efefc3a89b3d586a31e3096e6c3d5bdae207605071c1adb",
+          "graph_calls": 298
+        },
+        {
+          "file": "96459b27/integrated45/20261110-s_curve_left_right_radius45/run-1/run.json",
+          "sha256": "e01885bdf7e0f09679ea3e09ee183dbdf1a04de461d1f5b07d8994b6c7c34406",
+          "graph_calls": 298
+        }
+      ],
+      "case_manifest_sha256": "06f0362d16285b9daefd3c8f518408419810273d5e74855aa7f496c3f8d6d734"
+    },
+    {
+      "model": "96459b27",
+      "group": "integrated45",
+      "seed": 20261110,
+      "scenario": "s_curve_right_left_radius45",
+      "repeats": 2,
+      "status": "VERIFIED",
+      "grade": "integrated45",
+      "points": 0.6478489877746648,
+      "graph_calls": 510,
+      "processes": 2,
+      "score": 17.275973007324396,
+      "passed": false,
+      "repeated": true,
+      "outcomes": [
+        "LANE_INTRUSION",
+        "LANE_INTRUSION"
+      ],
+      "critical": true,
+      "progress": 0.8637986503662197,
+      "margin": 0.14593708555665996,
+      "distance_m": 111.77362920821706,
+      "min_margin_m": -0.004732132406795153,
+      "run_files": [
+        {
+          "file": "96459b27/integrated45/20261110-s_curve_right_left_radius45/run-0/run.json",
+          "sha256": "16f93652ed6578abb22eee672552b13a3ca12eb97081d98f06a15bdab0a37d64",
+          "graph_calls": 255
+        },
+        {
+          "file": "96459b27/integrated45/20261110-s_curve_right_left_radius45/run-1/run.json",
+          "sha256": "7fa0cf92abd9f9a4802d791be987534d2be5fbd76607c47f3091a6bb0647b90e",
+          "graph_calls": 255
+        }
+      ],
+      "case_manifest_sha256": "3bb4131197d1ec59a03a46aae85e96cb02a45370f17a55083f27436027dd8a80"
+    },
+    {
+      "model": "96459b27",
+      "group": "ramps",
+      "seed": 20261109,
+      "scenario": "in_ramp",
+      "repeats": 2,
+      "status": "VERIFIED",
+      "grade": "in_ramp",
+      "points": 1.1291232680627639,
+      "graph_calls": 334,
+      "processes": 2,
+      "score": 18.065972289004222,
+      "passed": false,
+      "repeated": true,
+      "outcomes": [
+        "LANE_INTRUSION",
+        "LANE_INTRUSION"
+      ],
+      "critical": true,
+      "progress": 0.9032986144502111,
+      "margin": 0.1941470696927067,
+      "distance_m": 66.4915101610374,
+      "min_margin_m": -0.022151541244266437,
+      "run_files": [
+        {
+          "file": "96459b27/ramps/20261109-in_ramp/run-0/run.json",
+          "sha256": "655dcad7cdc50a649ff1fe727018381fbad3a5bc1f48b7567d9234d691a3b623",
+          "graph_calls": 167
+        },
+        {
+          "file": "96459b27/ramps/20261109-in_ramp/run-1/run.json",
+          "sha256": "02610157032c34087c845cd597a53e585116590566dea596dda7c11cb85bcefb",
+          "graph_calls": 167
+        }
+      ],
+      "case_manifest_sha256": "bf35d6fea30d8fbd375195a2ff20b185b2e6b89f03b9f8f7dc58fe340e731be5"
+    }
+  ]
+}

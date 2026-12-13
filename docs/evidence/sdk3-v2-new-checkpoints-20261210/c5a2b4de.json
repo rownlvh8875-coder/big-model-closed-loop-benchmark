@@ -1,0 +1,160 @@
+{
+  "id": "c5a2b4de",
+  "hf_revision": "0b9d74164b782e17056581933a59d93c8f483498",
+  "source": "https://huggingface.co/commaai/openpilot_driving_models/blob/0b9d74164b782e17056581933a59d93c8f483498/c5a2b4de-7dd6-407d-bb01-051c67e1716e/24576/big_driving_supercombo.onnx",
+  "checkpoint": "c5a2b4de-7dd6-407d-bb01-051c67e1716e/24576",
+  "sha256": "4372a461bf5f28e4b85d9e9c9606f7c4d20430e195e4bba87b3db7d76c1f776d",
+  "nbytes": 766137036,
+  "input_shapes": {
+    "new_img": [
+      2,
+      6,
+      128,
+      256
+    ],
+    "desire": [
+      8
+    ],
+    "traffic_convention": [
+      1,
+      2
+    ],
+    "action_t": [
+      1,
+      2
+    ],
+    "state_img_q": [
+      2,
+      5,
+      6,
+      128,
+      256
+    ],
+    "state_desire_q": [
+      132,
+      1,
+      8
+    ],
+    "state_feat_q": [
+      128,
+      1,
+      16384
+    ]
+  },
+  "input_dtypes": {
+    "new_img": "UINT8",
+    "desire": "FLOAT",
+    "traffic_convention": "FLOAT",
+    "action_t": "FLOAT",
+    "state_img_q": "UINT8",
+    "state_desire_q": "FLOAT",
+    "state_feat_q": "FLOAT"
+  },
+  "output_shapes": {
+    "outputs": [
+      1,
+      18452
+    ],
+    "next_state_img_q": [
+      2,
+      5,
+      6,
+      128,
+      256
+    ],
+    "next_state_desire_q": [
+      132,
+      1,
+      8
+    ],
+    "next_state_feat_q": [
+      128,
+      1,
+      16384
+    ]
+  },
+  "output_dtypes": {
+    "outputs": "FLOAT",
+    "next_state_img_q": "UINT8",
+    "next_state_desire_q": "FLOAT",
+    "next_state_feat_q": "FLOAT"
+  },
+  "output_slices": {
+    "lane_lines": [
+      0,
+      528
+    ],
+    "lane_lines_prob": [
+      528,
+      536
+    ],
+    "road_edges": [
+      536,
+      800
+    ],
+    "meta": [
+      800,
+      855
+    ],
+    "desire_pred": [
+      855,
+      887
+    ],
+    "pose": [
+      887,
+      899
+    ],
+    "wide_from_device_euler": [
+      899,
+      905
+    ],
+    "road_transform": [
+      905,
+      917
+    ],
+    "plan": [
+      917,
+      1907
+    ],
+    "lead": [
+      1907,
+      2051
+    ],
+    "lead_prob": [
+      2051,
+      2054
+    ],
+    "desire_state": [
+      2054,
+      2062
+    ],
+    "action": [
+      2062,
+      2066
+    ],
+    "hidden_state": [
+      2066,
+      18450
+    ],
+    "pad": [
+      18450,
+      18452
+    ]
+  },
+  "frame_skip": 4,
+  "frame_skip_basis": "https://github.com/ajouatom/openpilot/blob/e318f767ff7dc96d25a3bcc2b46f9f3daf6e9e42/openpilot/selfdrive/modeld/modeld.py",
+  "graph_inspection_only": true,
+  "action_frame": "MODEL_BODY_FRD",
+  "action_basis": "https://github.com/ajouatom/openpilot/blob/e318f767ff7dc96d25a3bcc2b46f9f3daf6e9e42/openpilot/selfdrive/modeld/modeld.py",
+  "matched_registered_layouts": [
+    "md-v3",
+    "light-speed",
+    "light-speed-2",
+    "fairy-tale",
+    "8d736683",
+    "6b5b705f"
+  ],
+  "registered_v2_layout": true,
+  "added_inputs": [],
+  "missing_inputs": []
+}
