@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-14T18:11:20.989260+00:00",
-  "stage": "RUNNING",
+  "as_of_utc": "2026-12-14T22:57:04.351707+00:00",
+  "stage": "RUNNING_ONE_HELD",
   "verified_model_processes": 42,
   "planned": 132,
   "preflight_blocked": 9,
@@ -109,5 +109,24 @@
       "outcomes": {}
     }
   },
-  "incomplete": []
+  "incomplete": [
+    {
+      "model": "1365126a",
+      "id": "t2-upstream_straight_30m-6",
+      "container_exit": 255,
+      "lifecycle_status": "INTERRUPTED_WITHOUT_TERMINAL_REPORT",
+      "recorded_steps": 23,
+      "last_bounds": [
+        23,
+        23
+      ],
+      "model_bounds": [
+        1,
+        1
+      ],
+      "score": null,
+      "automatic_retry": false
+    }
+  ],
+  "three_model_comparison": "WITHHELD"
 }
