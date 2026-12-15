@@ -1,0 +1,521 @@
+{
+  "scope": "Exploratory SDK3 v3.0 P1, no v2.0 score changes",
+  "source": "eaf3f3ed19a4a99ed9fe654dc45eb877c7ef26b0",
+  "image": "sha256:b9d673de93f1857e4dfa5ed6a48330d568ef96fce7f3cc975f0c688877e6e26e",
+  "sdk_sha256": "27cd80fb1c06feaa7da8b5658cce918d1e3ab71c304a0c0ce42e30688ac008f3",
+  "plan_sha256": "8baf110f7ae1b45e6861022b4c8edd5acd7ccac9210650946d4aba33734e2c94",
+  "original_progress_commit": "79d828de0dd9dd3cf51efefe21bb575ec65fd562",
+  "correction_commit": "def9a52479ced20a3814ab68d67324e4a2faf694",
+  "boot_changed": true,
+  "cause": "UNDETERMINED",
+  "budget": 132,
+  "camera_blocked": 9,
+  "eligible": 123,
+  "verified_runs": 42,
+  "verified_calls": 13468,
+  "verified_by_model": {
+    "1365126a": {
+      "verified": 21,
+      "calls": 6593,
+      "outcomes": {
+        "ROUTE_END": 17,
+        "FULL_DEPARTURE": 4
+      }
+    },
+    "c5a2b4de": {
+      "verified": 21,
+      "calls": 6875,
+      "outcomes": {
+        "ROUTE_END": 18,
+        "FULL_DEPARTURE": 3
+      }
+    },
+    "cd210": {
+      "verified": 0,
+      "calls": 0,
+      "outcomes": {}
+    }
+  },
+  "interrupted": {
+    "model": "1365126a",
+    "id": "t2-upstream_straight_30m-6",
+    "container_exit": 255,
+    "lifecycle_status": "INTERRUPTED_WITHOUT_TERMINAL_REPORT",
+    "recorded_steps": 23,
+    "last_bounds": [
+      23,
+      23
+    ],
+    "model_bounds": [
+      1,
+      1
+    ],
+    "score": null,
+    "automatic_retry": false,
+    "slot": 43,
+    "launcher_exit": null,
+    "driver_result": null,
+    "oom_killed": false,
+    "restart_count": 0,
+    "started_utc": "2026-12-14T18:11:49.282798709Z",
+    "docker_finished_utc": "2026-12-14T22:52:00.957047972Z",
+    "terminal_report": false,
+    "slot_max_calls": 1200,
+    "last_lifecycle_status": "RUNNING",
+    "private_record_sha256": {
+      "admission.json": "8ddde465220214cfe77689bfc2b317473b0bec8192711bcb573aafacb4603ac6",
+      "command.json": "84b8a1a7c7e03285fa9e981772cefe590909c1ede462330ed423b23a5c400bab",
+      "container-id.txt": "7410621f37475cca1c303464a3c7fbfff82490f1720a8fd6a48818bb3fe8328c",
+      "gate.json": "b30a182d7c05c2b54906a36348cdccff905847be5d34221c685b4991e76f926e",
+      "lifecycle.json": "e5f0930d89978f0482db289b0f9ff4c94e531e5858dda46fa140c9e61c80eac7",
+      "native-child.json": "0b712f0791e137b07eeddcd7d1c10734d660d544bf7e441ec051c98539fdddf5",
+      "plan-row.json": "c1a9efee7de2142cbe09f96e9d30f578d97b1186c8686d903f94d1bbd7cecf65",
+      "stderr.log": "47f0f5f98e4cfd04dd644f3e130913f99fda6b815f4aaaa497d255af6352ee85",
+      "stdout.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "steps.jsonl": "2a4874ed05fcf5c62cf7bf86e59300233fba7a8e09684261a7b5874a71aae969",
+      "xvfb.log": "0bac115c5580e35921d81254a7da3faf4a2bcbffe9063af638a27e97a1471a01"
+    },
+    "private_audit_manifest_sha256": "92e399e23391890e19ee95e29e949527357ee97c3b7e4ed8fc95d34ca0ec540b"
+  },
+  "continuation": {
+    "first_slot": 44,
+    "remaining_s": 16,
+    "remaining_aux": 64,
+    "last_slot": 123,
+    "new_model_processes_at_sample": 1,
+    "sampled_calls": 5,
+    "first_five_only": true,
+    "first_case": {
+      "id": "t2-upstream_straight_30m-6",
+      "track": "T2",
+      "pose": "upstream_straight_30m",
+      "perturbation": {
+        "initial_offset_m": 0.0,
+        "initial_heading_deg": 2.0
+      },
+      "seed": 20261109,
+      "model": "c5a2b4de",
+      "max_steps": 1200,
+      "repeat_of": null,
+      "status": "PENDING_RUNTIME_ADMISSION"
+    },
+    "first_frame_matches_probe": true,
+    "started_utc": "2026-12-14T22:55:48.926522+00:00",
+    "renderer": "llvmpipe",
+    "provider": [
+      "CPUExecutionProvider"
+    ],
+    "ort": "1.20.1",
+    "memory_at_admission_bytes": {
+      "host_available_bytes": 17807753216,
+      "effective_available_bytes": 14693998592,
+      "free_disk_bytes": 8745574400
+    },
+    "camera_manifest_sha256": "f72a0fbbff8ad2c3b20b55ddd4055f87128c4763877b4db0d9038ca19ee17e49",
+    "active_publication_extractor_sha256": "4cc69e1e4e9ad8e9485972bf826a98c69d29ecd6145167f6bea533dd6cb99686",
+    "review_sha256": "6d0b946e9e0d8cc7dd270211ee4223ee365800fbfde21a65c3afc1eccec25e47"
+  },
+  "analysis": "THREE_MODEL_TOTAL_HELD",
+  "remaining_order": [
+    {
+      "slot": 44,
+      "model": "c5a2b4de",
+      "id": "t2-upstream_straight_30m-6"
+    },
+    {
+      "slot": 45,
+      "model": "1365126a",
+      "id": "t2-first_curve_entry-1"
+    },
+    {
+      "slot": 46,
+      "model": "c5a2b4de",
+      "id": "t2-first_curve_entry-1"
+    },
+    {
+      "slot": 47,
+      "model": "1365126a",
+      "id": "t2-first_curve_entry-2"
+    },
+    {
+      "slot": 48,
+      "model": "c5a2b4de",
+      "id": "t2-first_curve_entry-2"
+    },
+    {
+      "slot": 49,
+      "model": "1365126a",
+      "id": "t2-first_curve_entry-3"
+    },
+    {
+      "slot": 50,
+      "model": "c5a2b4de",
+      "id": "t2-first_curve_entry-3"
+    },
+    {
+      "slot": 51,
+      "model": "1365126a",
+      "id": "t2-first_curve_entry-4"
+    },
+    {
+      "slot": 52,
+      "model": "c5a2b4de",
+      "id": "t2-first_curve_entry-4"
+    },
+    {
+      "slot": 53,
+      "model": "1365126a",
+      "id": "t2-first_curve_entry-5"
+    },
+    {
+      "slot": 54,
+      "model": "c5a2b4de",
+      "id": "t2-first_curve_entry-5"
+    },
+    {
+      "slot": 55,
+      "model": "1365126a",
+      "id": "t2-first_curve_entry-6"
+    },
+    {
+      "slot": 56,
+      "model": "c5a2b4de",
+      "id": "t2-first_curve_entry-6"
+    },
+    {
+      "slot": 57,
+      "model": "1365126a",
+      "id": "t2-upstream_straight_30m-2-repeat"
+    },
+    {
+      "slot": 58,
+      "model": "1365126a",
+      "id": "t2-first_curve_entry-1-repeat"
+    },
+    {
+      "slot": 59,
+      "model": "c5a2b4de",
+      "id": "t2-first_curve_entry-1-repeat"
+    },
+    {
+      "slot": 60,
+      "model": "cd210",
+      "id": "t1-fixed55-left_right"
+    },
+    {
+      "slot": 61,
+      "model": "cd210",
+      "id": "t1-fixed55-right_left"
+    },
+    {
+      "slot": 62,
+      "model": "cd210",
+      "id": "t1-integrated55-left_right"
+    },
+    {
+      "slot": 63,
+      "model": "cd210",
+      "id": "t1-integrated55-right_left"
+    },
+    {
+      "slot": 64,
+      "model": "cd210",
+      "id": "t1-integrated45-left_right"
+    },
+    {
+      "slot": 65,
+      "model": "cd210",
+      "id": "t1-integrated45-right_left"
+    },
+    {
+      "slot": 66,
+      "model": "cd210",
+      "id": "t1-fixed55-left_right-repeat"
+    },
+    {
+      "slot": 67,
+      "model": "cd210",
+      "id": "t1-integrated45-right_left-repeat"
+    },
+    {
+      "slot": 68,
+      "model": "cd210",
+      "id": "t3-left_right-100ms"
+    },
+    {
+      "slot": 69,
+      "model": "cd210",
+      "id": "t3-left_right-200ms"
+    },
+    {
+      "slot": 70,
+      "model": "cd210",
+      "id": "t3-right_left-100ms"
+    },
+    {
+      "slot": 71,
+      "model": "cd210",
+      "id": "t3-right_left-200ms"
+    },
+    {
+      "slot": 72,
+      "model": "cd210",
+      "id": "t4-r55-v15"
+    },
+    {
+      "slot": 73,
+      "model": "cd210",
+      "id": "t4-r55-v22"
+    },
+    {
+      "slot": 74,
+      "model": "cd210",
+      "id": "t4-r100-v8"
+    },
+    {
+      "slot": 75,
+      "model": "cd210",
+      "id": "t4-r100-v15"
+    },
+    {
+      "slot": 76,
+      "model": "cd210",
+      "id": "t4-r100-v22"
+    },
+    {
+      "slot": 77,
+      "model": "cd210",
+      "id": "t2-upstream_straight_30m-1"
+    },
+    {
+      "slot": 78,
+      "model": "cd210",
+      "id": "t2-upstream_straight_30m-2"
+    },
+    {
+      "slot": 79,
+      "model": "cd210",
+      "id": "t2-upstream_straight_30m-3"
+    },
+    {
+      "slot": 80,
+      "model": "cd210",
+      "id": "t2-upstream_straight_30m-4"
+    },
+    {
+      "slot": 81,
+      "model": "cd210",
+      "id": "t2-upstream_straight_30m-5"
+    },
+    {
+      "slot": 82,
+      "model": "cd210",
+      "id": "t2-upstream_straight_30m-6"
+    },
+    {
+      "slot": 83,
+      "model": "cd210",
+      "id": "t2-first_curve_entry-1"
+    },
+    {
+      "slot": 84,
+      "model": "cd210",
+      "id": "t2-first_curve_entry-2"
+    },
+    {
+      "slot": 85,
+      "model": "cd210",
+      "id": "t2-first_curve_entry-3"
+    },
+    {
+      "slot": 86,
+      "model": "cd210",
+      "id": "t2-first_curve_entry-4"
+    },
+    {
+      "slot": 87,
+      "model": "cd210",
+      "id": "t2-first_curve_entry-5"
+    },
+    {
+      "slot": 88,
+      "model": "cd210",
+      "id": "t2-first_curve_entry-6"
+    },
+    {
+      "slot": 89,
+      "model": "cd210",
+      "id": "t2-first_curve_entry-5-repeat"
+    },
+    {
+      "slot": 90,
+      "model": "cd210",
+      "id": "t5-in_ramp"
+    },
+    {
+      "slot": 91,
+      "model": "1365126a",
+      "id": "t5-in_ramp"
+    },
+    {
+      "slot": 92,
+      "model": "c5a2b4de",
+      "id": "t5-in_ramp"
+    },
+    {
+      "slot": 93,
+      "model": "cd210",
+      "id": "t5-out_ramp"
+    },
+    {
+      "slot": 94,
+      "model": "1365126a",
+      "id": "t5-out_ramp"
+    },
+    {
+      "slot": 95,
+      "model": "c5a2b4de",
+      "id": "t5-out_ramp"
+    },
+    {
+      "slot": 96,
+      "model": "c5a2b4de",
+      "id": "t5-in_ramp-repeat"
+    },
+    {
+      "slot": 97,
+      "model": "cd210",
+      "id": "t6-brake-2"
+    },
+    {
+      "slot": 98,
+      "model": "1365126a",
+      "id": "t6-brake-2"
+    },
+    {
+      "slot": 99,
+      "model": "c5a2b4de",
+      "id": "t6-brake-2"
+    },
+    {
+      "slot": 100,
+      "model": "cd210",
+      "id": "t6-brake-4"
+    },
+    {
+      "slot": 101,
+      "model": "1365126a",
+      "id": "t6-brake-4"
+    },
+    {
+      "slot": 102,
+      "model": "c5a2b4de",
+      "id": "t6-brake-4"
+    },
+    {
+      "slot": 103,
+      "model": "cd210",
+      "id": "t6-brake-6"
+    },
+    {
+      "slot": 104,
+      "model": "1365126a",
+      "id": "t6-brake-6"
+    },
+    {
+      "slot": 105,
+      "model": "c5a2b4de",
+      "id": "t6-brake-6"
+    },
+    {
+      "slot": 106,
+      "model": "cd210",
+      "id": "t6-brake-8"
+    },
+    {
+      "slot": 107,
+      "model": "1365126a",
+      "id": "t6-brake-8"
+    },
+    {
+      "slot": 108,
+      "model": "c5a2b4de",
+      "id": "t6-brake-8"
+    },
+    {
+      "slot": 109,
+      "model": "cd210",
+      "id": "t6-stopped-v15"
+    },
+    {
+      "slot": 110,
+      "model": "1365126a",
+      "id": "t6-stopped-v15"
+    },
+    {
+      "slot": 111,
+      "model": "c5a2b4de",
+      "id": "t6-stopped-v15"
+    },
+    {
+      "slot": 112,
+      "model": "cd210",
+      "id": "t6-stopped-v22"
+    },
+    {
+      "slot": 113,
+      "model": "1365126a",
+      "id": "t6-stopped-v22"
+    },
+    {
+      "slot": 114,
+      "model": "c5a2b4de",
+      "id": "t6-stopped-v22"
+    },
+    {
+      "slot": 115,
+      "model": "cd210",
+      "id": "t6-cut-in-8"
+    },
+    {
+      "slot": 116,
+      "model": "1365126a",
+      "id": "t6-cut-in-8"
+    },
+    {
+      "slot": 117,
+      "model": "c5a2b4de",
+      "id": "t6-cut-in-8"
+    },
+    {
+      "slot": 118,
+      "model": "cd210",
+      "id": "t6-cut-in-12"
+    },
+    {
+      "slot": 119,
+      "model": "1365126a",
+      "id": "t6-cut-in-12"
+    },
+    {
+      "slot": 120,
+      "model": "c5a2b4de",
+      "id": "t6-cut-in-12"
+    },
+    {
+      "slot": 121,
+      "model": "cd210",
+      "id": "t6-brake-8-repeat"
+    },
+    {
+      "slot": 122,
+      "model": "1365126a",
+      "id": "t6-stopped-v15-repeat"
+    },
+    {
+      "slot": 123,
+      "model": "c5a2b4de",
+      "id": "t6-stopped-v15-repeat"
+    }
+  ]
+}

@@ -11,6 +11,14 @@
 - [연구 진행 기록과 최신 순위](docs/evidence/sdk3-research-closeout-20261208/README.md)
 - [진입 램프와 고정 55m S자 재검산](docs/evidence/sdk3-trajectory-audit-20261209/README.md) · [작업 결과 게시 지침](AGENTS.md)
 - [세부 평가 방법 확장안 (시험 계획)](docs/evidence/sdk3-evaluation-roadmap-20261210/README.md)
+- [v3.0 시범 지표 검증 및 v2.0 공개 원본 46조건 대조](docs/evidence/sdk3-v3-p1-metrics-20261213/README.md)
+- [v3.0 P1 시험 계획의 입력 검증](docs/evidence/sdk3-v3-p1-preparation-20261213/README.md)
+- [v3.0 P1 시뮬레이터 주행 시작과 첫 입력 검산](docs/evidence/sdk3-v3-p1-native-20261214/README.md)
+- [v3.0 P1 후속 대기열과 시험 규칙](docs/evidence/sdk3-v3-p1-followup-20261214/README.md) · [종료 검증 기록](docs/evidence/sdk3-v3-p1-runs-20261214/README.md)
+- [v3.0 P1 통계 검산과 완료 조건](docs/evidence/sdk3-v3-p1-analysis-20261214/README.md)
+- [v3.0 고정속도 S자 첫 네 건의 침범 깊이와 게시 복구](docs/evidence/sdk3-v3-p1-publication-fix-20261214/README.md)
+- [v3.0 P1 중단 1건과 미시작 80건의 속행 검증](docs/evidence/sdk3-v3-p1-interruption-20261214/README.md)
+- [v3.0 S자 시험의 출발·조향 지연·경계 이탈 검증](docs/evidence/sdk3-v3-s-curve-components-20261213/README.md)
 - [14개 모델 상세 PDF](docs/evidence/sdk3-research-closeout-20261208/model-evaluation-model-profiles-ko.pdf) · [시험 요약 PDF](docs/evidence/sdk3-research-closeout-20261208/model-evaluation-overview-ko.pdf) · [Excel 점수표](docs/evidence/sdk3-research-closeout-20261208/model-scorecard-v2-20261208.xlsx)
 - [시험 실행과 결과 재현](docs/SDK3_BENCHMARK_COMPARISON.md) · [이전 네 모델의 원본 비교판](docs/evidence/sdk3-model-comparison-20261125/README.md) · [공식 모델 목록 스냅샷](docs/evidence/sdk3-research-closeout-20261208/official-catalog-coverage.json)
 
@@ -87,3 +95,5 @@ MetaDrive는 별도 렌더링 의존성, Xvfb 및 공식 자산이 필요하며,
 - [CARLA](https://github.com/carla-simulator/carla)
 
 > **프로젝트의 순위는 등록된 가상 주행 조건의 결과입니다. 실제 도로와 차량의 안전성은 별도 검증 범위입니다.**
+
+[v3.0 P1 조건별 시험 계획](docs/evidence/sdk3-v3-p1-plan-20261213/README.md)

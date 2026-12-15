@@ -1,0 +1,132 @@
+{
+  "as_of_utc": "2026-12-15T00:37:46.632371+00:00",
+  "stage": "RUNNING_ONE_HELD",
+  "verified_model_processes": 45,
+  "planned": 132,
+  "preflight_blocked": 9,
+  "verified_graph_calls": 14665,
+  "results": {
+    "1365126a": {
+      "v2": {
+        "name": "MD-v3",
+        "points": 50.412867945578604,
+        "rank": 12
+      },
+      "completed": 22,
+      "eligible": 41,
+      "camera_blocked": 3,
+      "repeat_checks": [
+        {
+          "id": "t4-r55-v15",
+          "status": "MATCH",
+          "first_frame": null
+        },
+        {
+          "id": "t2-upstream_straight_30m-2",
+          "status": "MISSING"
+        },
+        {
+          "id": "t2-first_curve_entry-1",
+          "status": "MISSING"
+        },
+        {
+          "id": "t6-stopped-v15",
+          "status": "MISSING"
+        }
+      ],
+      "steps": 6967,
+      "calls": 6967,
+      "outcomes": {
+        "ROUTE_END": 18,
+        "FULL_DEPARTURE": 4
+      }
+    },
+    "c5a2b4de": {
+      "v2": {
+        "name": "c5a2b4de",
+        "points": 59.56458934294716,
+        "rank": 5
+      },
+      "completed": 23,
+      "eligible": 41,
+      "camera_blocked": 3,
+      "repeat_checks": [
+        {
+          "id": "t5-in_ramp",
+          "status": "MISSING"
+        },
+        {
+          "id": "t3-left_right-100ms",
+          "status": "MATCH",
+          "first_frame": null
+        },
+        {
+          "id": "t2-first_curve_entry-1",
+          "status": "MISSING"
+        },
+        {
+          "id": "t6-stopped-v15",
+          "status": "MISSING"
+        }
+      ],
+      "steps": 7698,
+      "calls": 7698,
+      "outcomes": {
+        "ROUTE_END": 20,
+        "FULL_DEPARTURE": 3
+      }
+    },
+    "cd210": {
+      "v2": {
+        "name": "CD210",
+        "points": 68.54,
+        "rank": null,
+        "category": "small_reference"
+      },
+      "completed": 0,
+      "eligible": 41,
+      "camera_blocked": 3,
+      "repeat_checks": [
+        {
+          "id": "t1-fixed55-left_right",
+          "status": "MISSING"
+        },
+        {
+          "id": "t6-brake-8",
+          "status": "MISSING"
+        },
+        {
+          "id": "t1-integrated45-right_left",
+          "status": "MISSING"
+        },
+        {
+          "id": "t2-first_curve_entry-5",
+          "status": "MISSING"
+        }
+      ],
+      "steps": 0,
+      "calls": 0,
+      "outcomes": {}
+    }
+  },
+  "incomplete": [
+    {
+      "model": "1365126a",
+      "id": "t2-upstream_straight_30m-6",
+      "container_exit": 255,
+      "lifecycle_status": "INTERRUPTED_WITHOUT_TERMINAL_REPORT",
+      "recorded_steps": 23,
+      "last_bounds": [
+        23,
+        23
+      ],
+      "model_bounds": [
+        1,
+        1
+      ],
+      "score": null,
+      "automatic_retry": false
+    }
+  ],
+  "three_model_comparison": "WITHHELD"
+}
