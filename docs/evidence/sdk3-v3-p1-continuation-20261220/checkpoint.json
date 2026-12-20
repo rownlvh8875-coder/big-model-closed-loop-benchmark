@@ -1,0 +1,525 @@
+{
+  "scope": "Exploratory v3.0 P1 continuation, no v2.0 score changes",
+  "record_commit": "68e4a32bcca92c1eab7cf689bc1e079fa689e3b1",
+  "source": "eaf3f3ed19a4a99ed9fe654dc45eb877c7ef26b0",
+  "image": "sha256:b9d673de93f1857e4dfa5ed6a48330d568ef96fce7f3cc975f0c688877e6e26e",
+  "sdk_sha256": "27cd80fb1c06feaa7da8b5658cce918d1e3ab71c304a0c0ce42e30688ac008f3",
+  "plan_sha256": "8baf110f7ae1b45e6861022b4c8edd5acd7ccac9210650946d4aba33734e2c94",
+  "ort": "1.20.1",
+  "provider": [
+    "CPUExecutionProvider"
+  ],
+  "planned": 132,
+  "preflight_held": 9,
+  "verified": 45,
+  "verified_calls": 14665,
+  "outcomes": {
+    "1365126a": {
+      "ROUTE_END": 18,
+      "FULL_DEPARTURE": 4
+    },
+    "c5a2b4de": {
+      "ROUTE_END": 20,
+      "FULL_DEPARTURE": 3
+    }
+  },
+  "held": [
+    {
+      "slot": 43,
+      "model": "1365126a",
+      "id": "t2-upstream_straight_30m-6",
+      "container_exit": 255,
+      "lifecycle_status": "INTERRUPTED_WITHOUT_TERMINAL_REPORT",
+      "recorded_steps": 23,
+      "last_bounds": [
+        23,
+        23
+      ],
+      "model_bounds": [
+        1,
+        1
+      ],
+      "score": null,
+      "automatic_retry": false
+    },
+    {
+      "slot": 47,
+      "model": "1365126a",
+      "id": "t2-first_curve_entry-2",
+      "container_exit": 255,
+      "lifecycle_status": "INTERRUPTED_WITHOUT_TERMINAL_REPORT",
+      "recorded_steps": 0,
+      "last_bounds": [
+        0,
+        0
+      ],
+      "model_bounds": [
+        1,
+        1
+      ],
+      "score": null,
+      "automatic_retry": false
+    }
+  ],
+  "slot47": {
+    "boot_changed": true,
+    "terminal_report": false,
+    "oom_killed": false,
+    "cause": "UNDETERMINED",
+    "docker_exit_utc": "2026-12-15T00:53:19.22893288Z",
+    "recorded_calls": 0,
+    "budget_ceiling": 1200,
+    "private_record_sha256": {
+      "admission.json": "029da3a0c68ee28492e30fb8bcab262c4032941ff3559c27f2ddb574168f3ac6",
+      "command.json": "ae2356e26843afb372339e98ea0ed262d14dacba7aec8ac694b59456fd29db94",
+      "container-id.txt": "d96bdd3d345d65a64232134441c03f924955837dfe8f4f0f2cc33a44ffd2bf6e",
+      "gate.json": "62deab764b30100edb4dd01122e98854b66520480096515141c849e653d474d2",
+      "lifecycle.json": "4284d27955581f019e6a8edad42dc773b4942cc4f9bc772999c8dc83e6a2efae",
+      "native-child.json": "0b712f0791e137b07eeddcd7d1c10734d660d544bf7e441ec051c98539fdddf5",
+      "plan-row.json": "b59589d53257c3b9b1cfa3d022bcc173e2e281955c5f318d5f161ba58c1ce3c0",
+      "stderr.log": "24bd0019ec6bc5d8198d0ac918db2e2c37bab6627318c3426d9064922c5c3380",
+      "stdout.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "steps.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "xvfb.log": "0bac115c5580e35921d81254a7da3faf4a2bcbffe9063af638a27e97a1471a01"
+    },
+    "private_audit_sha256": "04ef8ab94c23cf911b30a295fb40a94131bfd50179d012bb51c0927ee905d8c6"
+  },
+  "remaining": [
+    {
+      "slot": 48,
+      "model": "c5a2b4de",
+      "id": "t2-first_curve_entry-2"
+    },
+    {
+      "slot": 49,
+      "model": "1365126a",
+      "id": "t2-first_curve_entry-3"
+    },
+    {
+      "slot": 50,
+      "model": "c5a2b4de",
+      "id": "t2-first_curve_entry-3"
+    },
+    {
+      "slot": 51,
+      "model": "1365126a",
+      "id": "t2-first_curve_entry-4"
+    },
+    {
+      "slot": 52,
+      "model": "c5a2b4de",
+      "id": "t2-first_curve_entry-4"
+    },
+    {
+      "slot": 53,
+      "model": "1365126a",
+      "id": "t2-first_curve_entry-5"
+    },
+    {
+      "slot": 54,
+      "model": "c5a2b4de",
+      "id": "t2-first_curve_entry-5"
+    },
+    {
+      "slot": 55,
+      "model": "1365126a",
+      "id": "t2-first_curve_entry-6"
+    },
+    {
+      "slot": 56,
+      "model": "c5a2b4de",
+      "id": "t2-first_curve_entry-6"
+    },
+    {
+      "slot": 57,
+      "model": "1365126a",
+      "id": "t2-upstream_straight_30m-2-repeat"
+    },
+    {
+      "slot": 58,
+      "model": "1365126a",
+      "id": "t2-first_curve_entry-1-repeat"
+    },
+    {
+      "slot": 59,
+      "model": "c5a2b4de",
+      "id": "t2-first_curve_entry-1-repeat"
+    },
+    {
+      "slot": 60,
+      "model": "cd210",
+      "id": "t1-fixed55-left_right"
+    },
+    {
+      "slot": 61,
+      "model": "cd210",
+      "id": "t1-fixed55-right_left"
+    },
+    {
+      "slot": 62,
+      "model": "cd210",
+      "id": "t1-integrated55-left_right"
+    },
+    {
+      "slot": 63,
+      "model": "cd210",
+      "id": "t1-integrated55-right_left"
+    },
+    {
+      "slot": 64,
+      "model": "cd210",
+      "id": "t1-integrated45-left_right"
+    },
+    {
+      "slot": 65,
+      "model": "cd210",
+      "id": "t1-integrated45-right_left"
+    },
+    {
+      "slot": 66,
+      "model": "cd210",
+      "id": "t1-fixed55-left_right-repeat"
+    },
+    {
+      "slot": 67,
+      "model": "cd210",
+      "id": "t1-integrated45-right_left-repeat"
+    },
+    {
+      "slot": 68,
+      "model": "cd210",
+      "id": "t3-left_right-100ms"
+    },
+    {
+      "slot": 69,
+      "model": "cd210",
+      "id": "t3-left_right-200ms"
+    },
+    {
+      "slot": 70,
+      "model": "cd210",
+      "id": "t3-right_left-100ms"
+    },
+    {
+      "slot": 71,
+      "model": "cd210",
+      "id": "t3-right_left-200ms"
+    },
+    {
+      "slot": 72,
+      "model": "cd210",
+      "id": "t4-r55-v15"
+    },
+    {
+      "slot": 73,
+      "model": "cd210",
+      "id": "t4-r55-v22"
+    },
+    {
+      "slot": 74,
+      "model": "cd210",
+      "id": "t4-r100-v8"
+    },
+    {
+      "slot": 75,
+      "model": "cd210",
+      "id": "t4-r100-v15"
+    },
+    {
+      "slot": 76,
+      "model": "cd210",
+      "id": "t4-r100-v22"
+    },
+    {
+      "slot": 77,
+      "model": "cd210",
+      "id": "t2-upstream_straight_30m-1"
+    },
+    {
+      "slot": 78,
+      "model": "cd210",
+      "id": "t2-upstream_straight_30m-2"
+    },
+    {
+      "slot": 79,
+      "model": "cd210",
+      "id": "t2-upstream_straight_30m-3"
+    },
+    {
+      "slot": 80,
+      "model": "cd210",
+      "id": "t2-upstream_straight_30m-4"
+    },
+    {
+      "slot": 81,
+      "model": "cd210",
+      "id": "t2-upstream_straight_30m-5"
+    },
+    {
+      "slot": 82,
+      "model": "cd210",
+      "id": "t2-upstream_straight_30m-6"
+    },
+    {
+      "slot": 83,
+      "model": "cd210",
+      "id": "t2-first_curve_entry-1"
+    },
+    {
+      "slot": 84,
+      "model": "cd210",
+      "id": "t2-first_curve_entry-2"
+    },
+    {
+      "slot": 85,
+      "model": "cd210",
+      "id": "t2-first_curve_entry-3"
+    },
+    {
+      "slot": 86,
+      "model": "cd210",
+      "id": "t2-first_curve_entry-4"
+    },
+    {
+      "slot": 87,
+      "model": "cd210",
+      "id": "t2-first_curve_entry-5"
+    },
+    {
+      "slot": 88,
+      "model": "cd210",
+      "id": "t2-first_curve_entry-6"
+    },
+    {
+      "slot": 89,
+      "model": "cd210",
+      "id": "t2-first_curve_entry-5-repeat"
+    },
+    {
+      "slot": 90,
+      "model": "cd210",
+      "id": "t5-in_ramp"
+    },
+    {
+      "slot": 91,
+      "model": "1365126a",
+      "id": "t5-in_ramp"
+    },
+    {
+      "slot": 92,
+      "model": "c5a2b4de",
+      "id": "t5-in_ramp"
+    },
+    {
+      "slot": 93,
+      "model": "cd210",
+      "id": "t5-out_ramp"
+    },
+    {
+      "slot": 94,
+      "model": "1365126a",
+      "id": "t5-out_ramp"
+    },
+    {
+      "slot": 95,
+      "model": "c5a2b4de",
+      "id": "t5-out_ramp"
+    },
+    {
+      "slot": 96,
+      "model": "c5a2b4de",
+      "id": "t5-in_ramp-repeat"
+    },
+    {
+      "slot": 97,
+      "model": "cd210",
+      "id": "t6-brake-2"
+    },
+    {
+      "slot": 98,
+      "model": "1365126a",
+      "id": "t6-brake-2"
+    },
+    {
+      "slot": 99,
+      "model": "c5a2b4de",
+      "id": "t6-brake-2"
+    },
+    {
+      "slot": 100,
+      "model": "cd210",
+      "id": "t6-brake-4"
+    },
+    {
+      "slot": 101,
+      "model": "1365126a",
+      "id": "t6-brake-4"
+    },
+    {
+      "slot": 102,
+      "model": "c5a2b4de",
+      "id": "t6-brake-4"
+    },
+    {
+      "slot": 103,
+      "model": "cd210",
+      "id": "t6-brake-6"
+    },
+    {
+      "slot": 104,
+      "model": "1365126a",
+      "id": "t6-brake-6"
+    },
+    {
+      "slot": 105,
+      "model": "c5a2b4de",
+      "id": "t6-brake-6"
+    },
+    {
+      "slot": 106,
+      "model": "cd210",
+      "id": "t6-brake-8"
+    },
+    {
+      "slot": 107,
+      "model": "1365126a",
+      "id": "t6-brake-8"
+    },
+    {
+      "slot": 108,
+      "model": "c5a2b4de",
+      "id": "t6-brake-8"
+    },
+    {
+      "slot": 109,
+      "model": "cd210",
+      "id": "t6-stopped-v15"
+    },
+    {
+      "slot": 110,
+      "model": "1365126a",
+      "id": "t6-stopped-v15"
+    },
+    {
+      "slot": 111,
+      "model": "c5a2b4de",
+      "id": "t6-stopped-v15"
+    },
+    {
+      "slot": 112,
+      "model": "cd210",
+      "id": "t6-stopped-v22"
+    },
+    {
+      "slot": 113,
+      "model": "1365126a",
+      "id": "t6-stopped-v22"
+    },
+    {
+      "slot": 114,
+      "model": "c5a2b4de",
+      "id": "t6-stopped-v22"
+    },
+    {
+      "slot": 115,
+      "model": "cd210",
+      "id": "t6-cut-in-8"
+    },
+    {
+      "slot": 116,
+      "model": "1365126a",
+      "id": "t6-cut-in-8"
+    },
+    {
+      "slot": 117,
+      "model": "c5a2b4de",
+      "id": "t6-cut-in-8"
+    },
+    {
+      "slot": 118,
+      "model": "cd210",
+      "id": "t6-cut-in-12"
+    },
+    {
+      "slot": 119,
+      "model": "1365126a",
+      "id": "t6-cut-in-12"
+    },
+    {
+      "slot": 120,
+      "model": "c5a2b4de",
+      "id": "t6-cut-in-12"
+    },
+    {
+      "slot": 121,
+      "model": "cd210",
+      "id": "t6-brake-8-repeat"
+    },
+    {
+      "slot": 122,
+      "model": "1365126a",
+      "id": "t6-stopped-v15-repeat"
+    },
+    {
+      "slot": 123,
+      "model": "c5a2b4de",
+      "id": "t6-stopped-v15-repeat"
+    }
+  ],
+  "next_case": {
+    "id": "t2-first_curve_entry-2",
+    "track": "T2",
+    "pose": "first_curve_entry",
+    "perturbation": {
+      "initial_offset_m": -0.3,
+      "initial_heading_deg": 0.0
+    },
+    "seed": 20261109,
+    "model": "c5a2b4de",
+    "max_steps": 1200,
+    "repeat_of": null,
+    "status": "PENDING_RUNTIME_ADMISSION"
+  },
+  "probe_tensor_sha256": "d9df7c6a24654404bfe3a5a00ab4d5a37014f5ff158b52cd86e3e190c243c689",
+  "probe_manifest_sha256": "ab17a395fc5fb6b92dddb114a5aa40772e5cc92d005e2b4b3cffd46e4cd57afc",
+  "next_sample": [
+    {
+      "step": 1,
+      "time_s": 0.05,
+      "input_sha256": "d9df7c6a24654404bfe3a5a00ab4d5a37014f5ff158b52cd86e3e190c243c689",
+      "tensor_sha256": "d9df7c6a24654404bfe3a5a00ab4d5a37014f5ff158b52cd86e3e190c243c689"
+    },
+    {
+      "step": 2,
+      "time_s": 0.1,
+      "input_sha256": "1318316ec1a167f27d15951242c365b75bc5fae0821c201eff937d64f7338fcc",
+      "tensor_sha256": "1318316ec1a167f27d15951242c365b75bc5fae0821c201eff937d64f7338fcc"
+    },
+    {
+      "step": 3,
+      "time_s": 0.15000000000000002,
+      "input_sha256": "6218934d6aa72c856c23b91d4f2e27c179d3ccf8853e1d7e2b33b829515ea2f0",
+      "tensor_sha256": "6218934d6aa72c856c23b91d4f2e27c179d3ccf8853e1d7e2b33b829515ea2f0"
+    },
+    {
+      "step": 4,
+      "time_s": 0.2,
+      "input_sha256": "0da73b9f4fb792f62b611c1618362e8d8a6ebb2c446b463559ab90f1f406fe01",
+      "tensor_sha256": "0da73b9f4fb792f62b611c1618362e8d8a6ebb2c446b463559ab90f1f406fe01"
+    },
+    {
+      "step": 5,
+      "time_s": 0.25,
+      "input_sha256": "8510c5e6294bdf55553422ecf58381f11ed4edccd973071af6df469d6e842654",
+      "tensor_sha256": "8510c5e6294bdf55553422ecf58381f11ed4edccd973071af6df469d6e842654"
+    }
+  ],
+  "first_five_only": true,
+  "new_processes_at_sample": 1,
+  "admission_bytes": {
+    "host_available_bytes": 18051891200,
+    "effective_available_bytes": 15973748736,
+    "free_disk_bytes": 8739225600
+  },
+  "three_model_comparison": "WITHHELD"
+}
