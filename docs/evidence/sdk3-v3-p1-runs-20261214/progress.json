@@ -1,10 +1,10 @@
 {
-  "as_of_utc": "2026-12-22T09:21:53.522229+00:00",
+  "as_of_utc": "2026-12-22T09:59:28.582104+00:00",
   "stage": "RUNNING_THREE_HELD",
-  "verified_model_processes": 54,
+  "verified_model_processes": 55,
   "planned": 132,
   "preflight_blocked": 9,
-  "verified_graph_calls": 18039,
+  "verified_graph_calls": 18413,
   "results": {
     "1365126a": {
       "v2": {
@@ -12,7 +12,7 @@
         "points": 50.412867945578604,
         "rank": 12
       },
-      "completed": 26,
+      "completed": 27,
       "eligible": 41,
       "camera_blocked": 3,
       "repeat_checks": [
@@ -27,17 +27,18 @@
         },
         {
           "id": "t2-first_curve_entry-1",
-          "status": "MISSING"
+          "status": "MATCH",
+          "first_frame": null
         },
         {
           "id": "t6-stopped-v15",
           "status": "MISSING"
         }
       ],
-      "steps": 8466,
-      "calls": 8466,
+      "steps": 8840,
+      "calls": 8840,
       "outcomes": {
-        "ROUTE_END": 22,
+        "ROUTE_END": 23,
         "FULL_DEPARTURE": 4
       }
     },
