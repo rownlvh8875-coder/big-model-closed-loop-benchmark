@@ -1,10 +1,10 @@
 {
-  "as_of_utc": "2026-12-20T07:03:57.620503+00:00",
-  "stage": "RUNNING_TWO_HELD",
-  "verified_model_processes": 53,
+  "as_of_utc": "2026-12-22T09:21:53.522229+00:00",
+  "stage": "RUNNING_THREE_HELD",
+  "verified_model_processes": 54,
   "planned": 132,
   "preflight_blocked": 9,
-  "verified_graph_calls": 17664,
+  "verified_graph_calls": 18039,
   "results": {
     "1365126a": {
       "v2": {
@@ -47,7 +47,7 @@
         "points": 59.56458934294716,
         "rank": 5
       },
-      "completed": 27,
+      "completed": 28,
       "eligible": 41,
       "camera_blocked": 3,
       "repeat_checks": [
@@ -69,10 +69,10 @@
           "status": "MISSING"
         }
       ],
-      "steps": 9198,
-      "calls": 9198,
+      "steps": 9573,
+      "calls": 9573,
       "outcomes": {
-        "ROUTE_END": 24,
+        "ROUTE_END": 25,
         "FULL_DEPARTURE": 3
       }
     },
@@ -140,6 +140,24 @@
       "model_bounds": [
         1,
         1
+      ],
+      "score": null,
+      "automatic_retry": false
+    },
+    {
+      "model": "1365126a",
+      "id": "t2-upstream_straight_30m-2-repeat",
+      "container_exit": null,
+      "lifecycle_status": "ADMISSION_ONLY_EXECUTION_UNKNOWN",
+      "recorded_steps": null,
+      "last_bounds": null,
+      "model_bounds": [
+        0,
+        1
+      ],
+      "budget_call_bounds": [
+        0,
+        1200
       ],
       "score": null,
       "automatic_retry": false
