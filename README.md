@@ -20,6 +20,7 @@
 - [v3.0 P1 중단 1건과 미시작 80건의 속행 검증](docs/evidence/sdk3-v3-p1-interruption-20261214/README.md)
 - [v3.0 P1 완료 45건 검산과 48번부터의 속행](docs/evidence/sdk3-v3-p1-continuation-20261220/README.md)
 - [v3.0 P1 완료 54건 검산과 58번부터의 속행](docs/evidence/sdk3-v3-p1-continuation-20261222/README.md)
+- [v3.0 P1 완료 56건 검산과 MD-v3 중단 3건 재시험](docs/evidence/sdk3-v3-p1-approved-retest-20261222/README.md)
 - [v3.0 S자 시험의 출발·조향 지연·경계 이탈 검증](docs/evidence/sdk3-v3-s-curve-components-20261213/README.md)
 - [14개 모델 상세 PDF](docs/evidence/sdk3-research-closeout-20261208/model-evaluation-model-profiles-ko.pdf) · [시험 요약 PDF](docs/evidence/sdk3-research-closeout-20261208/model-evaluation-overview-ko.pdf) · [Excel 점수표](docs/evidence/sdk3-research-closeout-20261208/model-scorecard-v2-20261208.xlsx)
 - [시험 실행과 결과 재현](docs/SDK3_BENCHMARK_COMPARISON.md) · [이전 네 모델의 원본 비교판](docs/evidence/sdk3-model-comparison-20261125/README.md) · [공식 모델 목록 스냅샷](docs/evidence/sdk3-research-closeout-20261208/official-catalog-coverage.json)
