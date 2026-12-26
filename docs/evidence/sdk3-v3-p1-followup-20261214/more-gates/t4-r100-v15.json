@@ -1,0 +1,107 @@
+{
+  "geometry": [
+    {
+      "lane_id": "('>>>', '1C0_0_', 1)",
+      "length_m": 82.03047484373349,
+      "start": [
+        60.00000000000001,
+        0.0
+      ],
+      "end": [
+        133.13537016191705,
+        31.800163993750147
+      ],
+      "start_heading_rad": 0.0,
+      "end_heading_rad": 0.8203047484373349,
+      "width_m": 3.5,
+      "curvature_1pm": 0.010000000000000009,
+      "lane_class": "metadrive.component.lane.circular_lane.CircularLane",
+      "shape": {
+        "kind": "circular",
+        "center": [
+          60.0,
+          100.0
+        ],
+        "radius": 100.0,
+        "start_phase": -1.5707963267948966,
+        "end_phase": -0.7504915783575616,
+        "direction": 1
+      }
+    },
+    {
+      "lane_id": "('1C0_0_', '1C0_1_', 1)",
+      "length_m": 60.00000000000001,
+      "start": [
+        133.13537016191705,
+        31.800163993750147
+      ],
+      "end": [
+        174.05527176566696,
+        75.68138609090039
+      ],
+      "start_heading_rad": 0.8203047484373351,
+      "end_heading_rad": 0.8203047484373351,
+      "width_m": 3.5,
+      "curvature_1pm": 0.0,
+      "lane_class": "metadrive.component.lane.straight_lane.StraightLane",
+      "shape": {
+        "kind": "straight",
+        "direction": [
+          0.6819983600624984,
+          0.7313537016191706
+        ],
+        "lateral_direction": [
+          0.7313537016191706,
+          -0.6819983600624984
+        ]
+      }
+    },
+    {
+      "lane_id": "('1C0_1_', '2C0_0_', 1)",
+      "length_m": 82.03047484373349,
+      "start": [
+        174.05527176566696,
+        75.6813860909004
+      ],
+      "end": [
+        247.190641927584,
+        107.48155008465055
+      ],
+      "start_heading_rad": 0.8203047484373349,
+      "end_heading_rad": 0.0,
+      "width_m": 3.5,
+      "curvature_1pm": -0.010000000000000009,
+      "lane_class": "metadrive.component.lane.circular_lane.CircularLane",
+      "shape": {
+        "kind": "circular",
+        "center": [
+          247.190641927584,
+          7.48155008465055
+        ],
+        "radius": 100.0,
+        "start_phase": 2.3911010752322315,
+        "end_phase": 1.5707963267948966,
+        "direction": -1
+      }
+    }
+  ],
+  "driver": {
+    "renderer": "llvmpipe (LLVM 20.1.2, 256 bits)",
+    "vendor": "Mesa",
+    "version": "4.5 (Compatibility Profile) Mesa 25.2.8-0ubuntu0.24.04.4",
+    "physical_device_binding_verified": false,
+    "actual_msaa_samples": null
+  },
+  "first": {
+    "source_sha256": {
+      "road": "8e2ac101db24ce90290218208c6ad4f758af34ddebf06a4d2ee44156f4f39e9d",
+      "wide": "307d56c8ca52af0b41e018c32bd476f81b6a9ce612bd00c56569d5afac88089d"
+    },
+    "canvas_sha256": [
+      "7f2ff3f3663247a5a42433402c97cd7cfa3d88cf8ab92f7592b1ac7c608d00a5",
+      "e5d9f3a77b5917c70ae6cd690cec6ae60de3d2b1eb0324c2648a177192b6260c"
+    ],
+    "actual_tensor_sha256": "be42f9115bc6868a0b97d5fcbe7fa136cf32fb5eaaaec921a8cad96eca4e4324"
+  },
+  "source_sha256": "0ac6586f0f64a049b8bebcda94226380e03c4860ae42fcf61b22321331598e34"
+}

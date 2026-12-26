@@ -1,0 +1,89 @@
+{
+  "kind": "exploratory_v3_p1_in_progress",
+  "observed_utc": "2026-12-13T20:13:55.146521+00:00",
+  "baseline": "6f1337560955becd3456e5303690acd8c1f9c559",
+  "registry": "eaf3f3ed19a4a99ed9fe654dc45eb877c7ef26b0",
+  "image": "sha256:b9d673de93f1857e4dfa5ed6a48330d568ef96fce7f3cc975f0c688877e6e26e",
+  "plan_sha256": "8baf110f7ae1b45e6861022b4c8edd5acd7ccac9210650946d4aba33734e2c94",
+  "allowed": 132,
+  "camera_blocked": 9,
+  "eligible": 123,
+  "queued_large_S": 59,
+  "finished_slots": 0,
+  "camera_probe": {
+    "first": {
+      "source_sha256": {
+        "road": "d09c9bf2d39b1bdf43db00e2961fffe7b06e8b251e7acdd826b16fef6b70f231",
+        "wide": "50990e8be77efdec2437da623b4fb59d1c0b0a24c16042f4c94cf7699f788f5f"
+      },
+      "canvas_sha256": [
+        "59212fc51edb12ad475aaf612705c8c1c883b574fd9ee2fe68747cb6dd1d7a12",
+        "d1eded92c09e9e9c61259010a65d750ae67b5e40c6e346c6ac4e5f9aabe51ffe"
+      ],
+      "actual_tensor_sha256": "0f78c9ed00fcef3840fa993e23866aaf1f9319d7f43f04d7546d8cc15c24b577"
+    },
+    "exit_code": 0,
+    "child_exit": 0,
+    "server_exit": 0,
+    "graph_calls": [
+      0,
+      0
+    ],
+    "processes": [
+      0,
+      0
+    ],
+    "manifest_sha256": "42a039717c09d6ce3175c669d1bfa370e832411363ad34a58d019ad4cc0c97f9",
+    "verification_recovered": true
+  },
+  "model": {
+    "id": "t1-fixed55-left_right",
+    "model": "1365126a",
+    "track": "T1",
+    "model_sha256": "35976b11be3904eb78e32f7dc55a6abf8e9433ac5aa391a1998f1e9ce001b199",
+    "model_spec_sha256": "689f4d80082070b08ff35920e37d7070e811dfb42a279909751f79e900c735e2",
+    "status": "RUNNING",
+    "official_model_process_bounds": [
+      1,
+      1
+    ],
+    "official_inference_bounds": [
+      13,
+      14
+    ],
+    "ort": "1.20.1",
+    "providers": [
+      "CPUExecutionProvider"
+    ],
+    "first": {
+      "source_sha256": {
+        "road": "d09c9bf2d39b1bdf43db00e2961fffe7b06e8b251e7acdd826b16fef6b70f231",
+        "wide": "50990e8be77efdec2437da623b4fb59d1c0b0a24c16042f4c94cf7699f788f5f"
+      },
+      "canvas_sha256": [
+        "59212fc51edb12ad475aaf612705c8c1c883b574fd9ee2fe68747cb6dd1d7a12",
+        "d1eded92c09e9e9c61259010a65d750ae67b5e40c6e346c6ac4e5f9aabe51ffe"
+      ],
+      "actual_tensor_sha256": "0f78c9ed00fcef3840fa993e23866aaf1f9319d7f43f04d7546d8cc15c24b577"
+    },
+    "sdk_sha256": "27cd80fb1c06feaa7da8b5658cce918d1e3ab71c304a0c0ce42e30688ac008f3",
+    "core_sha256": "8b0372f1df91a930f18b2551f7fde5d5687e21bc79dee9ecd0dd2018cba72490",
+    "driver": {
+      "renderer": "llvmpipe (LLVM 20.1.2, 256 bits)",
+      "vendor": "Mesa",
+      "version": "4.5 (Compatibility Profile) Mesa 25.2.8-0ubuntu0.24.04.4",
+      "physical_device_binding_verified": false,
+      "actual_msaa_samples": null
+    },
+    "variant": "source_yuv_nearest_even",
+    "initial_state": {
+      "t": 0.0,
+      "x": 65.4052721645879,
+      "y": 0.26625325426066837,
+      "heading": 0.09843656981248028,
+      "speed": 8.0
+    },
+    "confirmed_steps": 13,
+    "score": null
+  }
+}
