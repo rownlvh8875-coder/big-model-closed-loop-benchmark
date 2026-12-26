@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-12-22T18:15:53.307995+00:00",
-  "stage": "RUNNING_THREE_HELD",
+  "as_of_utc": "2026-12-26T08:20:19.255113+00:00",
+  "stage": "ACTIVE_WITH_CD210_SLOT_74_HELD",
   "verified_model_processes": 70,
   "planned": 132,
   "preflight_blocked": 9,
@@ -168,7 +168,28 @@
       ],
       "score": null,
       "automatic_retry": false
+    },
+    {
+      "slot": 74,
+      "model": "cd210",
+      "id": "t4-r100-v8",
+      "container_exit": 255,
+      "recorded_steps": 269,
+      "model_bounds": [
+        1,
+        1
+      ],
+      "last_bounds": [
+        538,
+        538
+      ],
+      "max_calls": 2400,
+      "lifecycle_status": "INTERRUPTED_WITHOUT_TERMINAL_REPORT",
+      "automatic_retry": false,
+      "score": null,
+      "oom_killed": false
     }
   ],
+  "combined_results": "../sdk3-v3-p1-approved-retest-20261222/verified/progress.json",
   "three_model_comparison": "WITHHELD"
 }

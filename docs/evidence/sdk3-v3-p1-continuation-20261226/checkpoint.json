@@ -1,0 +1,334 @@
+{
+  "kind": "exploratory P1, continuation after boot change",
+  "as_of": "2026-12-26T08:18:59.880158+00:00",
+  "base_commit": "209aaae31a1d46dce976804d2870b407e3d9db0f",
+  "source": "eaf3f3ed19a4a99ed9fe654dc45eb877c7ef26b0",
+  "sdk_sha256": "27cd80fb1c06feaa7da8b5658cce918d1e3ab71c304a0c0ce42e30688ac008f3",
+  "plan_sha256": "8baf110f7ae1b45e6861022b4c8edd5acd7ccac9210650946d4aba33734e2c94",
+  "image": "sha256:b9d673de93f1857e4dfa5ed6a48330d568ef96fce7f3cc975f0c688877e6e26e",
+  "mdv3_sha256": "35976b11be3904eb78e32f7dc55a6abf8e9433ac5aa391a1998f1e9ce001b199",
+  "audit_sha256": "e69ff701a86acbe5d3e9381b2fbfbb7adb9a0376feead44ff712cada67bb582e",
+  "results": {
+    "1365126a": {
+      "v2": {
+        "name": "MD-v3",
+        "points": 50.412867945578604,
+        "rank": 12
+      },
+      "completed": 27,
+      "eligible": 41,
+      "camera_blocked": 3,
+      "repeat_checks": [
+        {
+          "id": "t4-r55-v15",
+          "status": "MATCH",
+          "first_frame": null
+        },
+        {
+          "id": "t2-upstream_straight_30m-2",
+          "status": "MISSING"
+        },
+        {
+          "id": "t2-first_curve_entry-1",
+          "status": "MATCH",
+          "first_frame": null
+        },
+        {
+          "id": "t6-stopped-v15",
+          "status": "MISSING"
+        }
+      ],
+      "steps": 8840,
+      "calls": 8840,
+      "outcomes": {
+        "ROUTE_END": 23,
+        "FULL_DEPARTURE": 4
+      }
+    },
+    "c5a2b4de": {
+      "v2": {
+        "name": "c5a2b4de",
+        "points": 59.56458934294716,
+        "rank": 5
+      },
+      "completed": 29,
+      "eligible": 41,
+      "camera_blocked": 3,
+      "repeat_checks": [
+        {
+          "id": "t5-in_ramp",
+          "status": "MISSING"
+        },
+        {
+          "id": "t3-left_right-100ms",
+          "status": "MATCH",
+          "first_frame": null
+        },
+        {
+          "id": "t2-first_curve_entry-1",
+          "status": "MATCH",
+          "first_frame": null
+        },
+        {
+          "id": "t6-stopped-v15",
+          "status": "MISSING"
+        }
+      ],
+      "steps": 9947,
+      "calls": 9947,
+      "outcomes": {
+        "ROUTE_END": 26,
+        "FULL_DEPARTURE": 3
+      }
+    },
+    "cd210": {
+      "v2": {
+        "name": "CD210",
+        "points": 68.54,
+        "rank": null,
+        "category": "small_reference"
+      },
+      "completed": 14,
+      "eligible": 41,
+      "camera_blocked": 3,
+      "repeat_checks": [
+        {
+          "id": "t1-fixed55-left_right",
+          "status": "MATCH",
+          "first_frame": null
+        },
+        {
+          "id": "t6-brake-8",
+          "status": "MISSING"
+        },
+        {
+          "id": "t1-integrated45-right_left",
+          "status": "MATCH",
+          "first_frame": null
+        },
+        {
+          "id": "t2-first_curve_entry-5",
+          "status": "MISSING"
+        }
+      ],
+      "steps": 5033,
+      "calls": 10066,
+      "outcomes": {
+        "ROUTE_END": 12,
+        "FULL_DEPARTURE": 2
+      }
+    }
+  },
+  "verified_model_processes": 70,
+  "verified_graph_calls": 28853,
+  "prior_attempts": [
+    {
+      "model": "1365126a",
+      "id": "t2-upstream_straight_30m-6",
+      "container_exit": 255,
+      "lifecycle_status": "INTERRUPTED_WITHOUT_TERMINAL_REPORT",
+      "recorded_steps": 23,
+      "last_bounds": [
+        23,
+        23
+      ],
+      "model_bounds": [
+        1,
+        1
+      ],
+      "score": null,
+      "automatic_retry": false
+    },
+    {
+      "model": "1365126a",
+      "id": "t2-first_curve_entry-2",
+      "container_exit": 255,
+      "lifecycle_status": "INTERRUPTED_WITHOUT_TERMINAL_REPORT",
+      "recorded_steps": 0,
+      "last_bounds": [
+        0,
+        0
+      ],
+      "model_bounds": [
+        1,
+        1
+      ],
+      "score": null,
+      "automatic_retry": false
+    },
+    {
+      "model": "1365126a",
+      "id": "t2-upstream_straight_30m-2-repeat",
+      "container_exit": null,
+      "lifecycle_status": "ADMISSION_ONLY_EXECUTION_UNKNOWN",
+      "recorded_steps": null,
+      "last_bounds": null,
+      "model_bounds": [
+        0,
+        1
+      ],
+      "budget_call_bounds": [
+        0,
+        1200
+      ],
+      "score": null,
+      "automatic_retry": false
+    }
+  ],
+  "interrupted": {
+    "slot": 74,
+    "model": "cd210",
+    "id": "t4-r100-v8",
+    "container_exit": 255,
+    "recorded_steps": 269,
+    "model_bounds": [
+      1,
+      1
+    ],
+    "last_bounds": [
+      538,
+      538
+    ],
+    "max_calls": 2400,
+    "lifecycle_status": "INTERRUPTED_WITHOUT_TERMINAL_REPORT",
+    "automatic_retry": false,
+    "score": null,
+    "oom_killed": false
+  },
+  "unclaimed_replacements": [
+    43,
+    47,
+    57
+  ],
+  "untouched": [
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123
+  ],
+  "order": [
+    43,
+    47,
+    57,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123
+  ],
+  "maximum_verified": 122,
+  "preflight_blocked": 9,
+  "eligible": 123,
+  "maximum_processes": 126,
+  "checkpoint_43": {
+    "steps": 2,
+    "calls": 2,
+    "call_bounds": [
+      2,
+      2
+    ],
+    "processes": 1,
+    "match_first": true,
+    "gate_sha256": "b30a182d7c05c2b54906a36348cdccff905847be5d34221c685b4991e76f926e",
+    "input_manifest_sha256": "184fa4fdb520052302ab215b9e7c0f8df344301b184ae5b44f3bd51eb570d644"
+  },
+  "resources_before": {
+    "host_available_bytes": 17902772224,
+    "effective_available_bytes": 16528982016,
+    "free_disk_bytes": 5181747200
+  },
+  "resources_after": {
+    "host_available_bytes": 17960935424,
+    "effective_available_bytes": 16735338496,
+    "free_disk_bytes": 8760799232
+  }
+}

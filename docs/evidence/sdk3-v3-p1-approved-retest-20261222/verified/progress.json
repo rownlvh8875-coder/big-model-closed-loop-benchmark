@@ -1,0 +1,174 @@
+{
+  "verified_slots": [],
+  "verified_model_processes": 70,
+  "verified_graph_calls": 28853,
+  "results": {
+    "1365126a": {
+      "v2": {
+        "name": "MD-v3",
+        "points": 50.412867945578604,
+        "rank": 12
+      },
+      "completed": 27,
+      "eligible": 41,
+      "camera_blocked": 3,
+      "repeat_checks": [
+        {
+          "id": "t4-r55-v15",
+          "status": "MATCH",
+          "first_frame": null
+        },
+        {
+          "id": "t2-upstream_straight_30m-2",
+          "status": "MISSING"
+        },
+        {
+          "id": "t2-first_curve_entry-1",
+          "status": "MATCH",
+          "first_frame": null
+        },
+        {
+          "id": "t6-stopped-v15",
+          "status": "MISSING"
+        }
+      ],
+      "steps": 8840,
+      "calls": 8840,
+      "outcomes": {
+        "ROUTE_END": 23,
+        "FULL_DEPARTURE": 4
+      }
+    },
+    "c5a2b4de": {
+      "v2": {
+        "name": "c5a2b4de",
+        "points": 59.56458934294716,
+        "rank": 5
+      },
+      "completed": 29,
+      "eligible": 41,
+      "camera_blocked": 3,
+      "repeat_checks": [
+        {
+          "id": "t5-in_ramp",
+          "status": "MISSING"
+        },
+        {
+          "id": "t3-left_right-100ms",
+          "status": "MATCH",
+          "first_frame": null
+        },
+        {
+          "id": "t2-first_curve_entry-1",
+          "status": "MATCH",
+          "first_frame": null
+        },
+        {
+          "id": "t6-stopped-v15",
+          "status": "MISSING"
+        }
+      ],
+      "steps": 9947,
+      "calls": 9947,
+      "outcomes": {
+        "ROUTE_END": 26,
+        "FULL_DEPARTURE": 3
+      }
+    },
+    "cd210": {
+      "v2": {
+        "name": "CD210",
+        "points": 68.54,
+        "rank": null,
+        "category": "small_reference"
+      },
+      "completed": 14,
+      "eligible": 41,
+      "camera_blocked": 3,
+      "repeat_checks": [
+        {
+          "id": "t1-fixed55-left_right",
+          "status": "MATCH",
+          "first_frame": null
+        },
+        {
+          "id": "t6-brake-8",
+          "status": "MISSING"
+        },
+        {
+          "id": "t1-integrated45-right_left",
+          "status": "MATCH",
+          "first_frame": null
+        },
+        {
+          "id": "t2-first_curve_entry-5",
+          "status": "MISSING"
+        }
+      ],
+      "steps": 5033,
+      "calls": 10066,
+      "outcomes": {
+        "ROUTE_END": 12,
+        "FULL_DEPARTURE": 2
+      }
+    }
+  },
+  "original_attempts": [
+    {
+      "slot": 43,
+      "model": "1365126a",
+      "id": "t2-upstream_straight_30m-6",
+      "container_exit": 255,
+      "lifecycle_status": "INTERRUPTED_WITHOUT_TERMINAL_REPORT",
+      "recorded_steps": 23,
+      "last_bounds": [
+        23,
+        23
+      ],
+      "model_bounds": [
+        1,
+        1
+      ],
+      "score": null,
+      "automatic_retry": false
+    },
+    {
+      "slot": 47,
+      "model": "1365126a",
+      "id": "t2-first_curve_entry-2",
+      "container_exit": 255,
+      "lifecycle_status": "INTERRUPTED_WITHOUT_TERMINAL_REPORT",
+      "recorded_steps": 0,
+      "last_bounds": [
+        0,
+        0
+      ],
+      "model_bounds": [
+        1,
+        1
+      ],
+      "score": null,
+      "automatic_retry": false
+    },
+    {
+      "slot": 57,
+      "model": "1365126a",
+      "id": "t2-upstream_straight_30m-2-repeat",
+      "container_exit": null,
+      "lifecycle_status": "ADMISSION_ONLY_EXECUTION_UNKNOWN",
+      "recorded_steps": null,
+      "last_bounds": null,
+      "model_bounds": [
+        0,
+        1
+      ],
+      "budget_call_bounds": [
+        0,
+        1200
+      ],
+      "score": null,
+      "automatic_retry": false
+    }
+  ],
+  "three_model_comparison": "WITHHELD"
+}
